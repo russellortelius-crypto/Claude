@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-28",
+  "title": "Persian Gulf hostilities - 24-hour summary - November 28, 2026",
+  "window": "6:00 AM PT Nov 27 to 6:00 AM PT Nov 28, 2026",
+  "generated_at": "2026-11-28T06:05:00-08:00",
+  "top_line": "Italian Foreign Minister Antonio Tajani said Kuwaiti investigators found that the drone that killed two Italian technicians in Kuwait was made in Iran, but stressed that this does not show who launched it. Kuwait summoned Iran's ambassador, and Italy said it will move its remaining troops out of Kuwait. Saudi Arabia said it shot down a Houthi cruise missile aimed at Riyadh, CENTCOM said US forces disabled a ship trying to run the blockade of Iranian ports, and the IRGC claimed two more tankers hit mines near Hormuz.",
+  "launches_and_strikes": [
+    {
+      "label": "Riyadh",
+      "text": "Saudi-led coalition spokesman Turki al-Maliki said Saudi forces intercepted and destroyed a Houthi cruise missile launched toward the Riyadh region early Saturday. He gave no other details (CBS News, Khaleej Times)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The Houthi news agency Saba reported a Saudi strike on Sanaa that it said damaged eight homes and three shops in the Bir Abu Shamlah area of Al-Tahrir district. The coalition has not commented on the report (CBS News)."
+    },
+    {
+      "label": "Kuwait drone",
+      "text": "Tajani said Kuwaiti investigations established that the drone used in Thursday's attack was made in Iran. He said this does not prove that Iranian forces launched it or that it came from Iranian territory, and noted that several Iran-backed groups in the region operate Iranian-made drones (Arab Times, citing ANSA; Al Jazeera)."
+    },
+    {
+      "label": null,
+      "text": "No source reported a US or Israeli strike on Iran in the window. This run again could not retrieve JINSA's Nov 25 update, so the chart total remains at least 677 Iranian missiles and drones launched since July 7 (as of Nov 20)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Blockade",
+      "text": "CENTCOM said a US aircraft fired precision munitions into the stern of the Palau-flagged M/V Pacific Archer in the Gulf of Oman on Thursday, after the ship left Bandar Abbas and tried to run the US blockade despite multiple warnings. CENTCOM said the strike disabled the ship's propulsion and did not harm the civilian crew. It said US forces have now disabled six ships and redirected 158 others under the blockade (CBS News, RTE, ABC News)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "The IRGC said early Saturday that two oil tankers hit mines and caught fire, one at the entrance to Oman's Khasab port and one in the eastern part of the strait on a route Tehran has not authorized. It named neither ship and said both had switched off their transponders. No maritime authority has confirmed the claim. The sources do not make clear whether it covers the single tanker the IRGC said hit a mine north of Ghanem Island on Friday (Trend, Al Jazeera, Jerusalem Post)."
+    },
+    {
+      "label": "Traffic",
+      "text": "Ship-tracking firm Kpler said Hormuz transits fell to 147 a week as of Nov 23, from 217 at the start of November (CBS News)."
+    },
+    {
+      "label": null,
+      "text": "This run found no new IMO figure. The chart keeps 139 confirmed incidents and 25 seafarer deaths as of Nov 17."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": null,
+      "text": "Sources reported no new deaths in the window. CENTCOM said the Pacific Archer's crew was unharmed, and the Saba report on the Sanaa strike gave no casualty figures (CBS News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Kuwait",
+      "text": "Kuwait's foreign ministry summoned Iran's ambassador on Friday and handed him a protest note over Iranian attacks, including Thursday's drone strike. Deputy Foreign Minister Hamad Sulaiman Al-Mashaan called the attack a flagrant violation of Kuwait's sovereignty, held Iran fully responsible and said Kuwait has the right to self-defense (CBS News, Arab Times)."
+    },
+    {
+      "label": "Italy",
+      "text": "Defense Minister Guido Crosetto told Parliament that Italy will move its troops out of Kuwait under Operation Inherent Resolve, some of them to Saudi Arabia. Tajani said Iran has offered to join a commission of inquiry with Italy and Kuwait (Arab Times, Al Jazeera)."
+    },
+    {
+      "label": "UN",
+      "text": "Secretary-General Antonio Guterres condemned the Kuwait drone attack, urged all parties to exercise restraint and said the continued escalation deeply concerns him (CBS News)."
+    },
+    {
+      "label": "Saudi allies",
+      "text": "Pakistan and Turkey pledged to support Saudi Arabia against Houthi attacks after three-way talks on Friday under the Joint Mecca Defense Agreement. Pakistani Foreign Minister Ishaq Dar called the pact defensive and not aimed at Iran. Turkish officials said Ankara is weighing military help but would not send troops to fight in Yemen (CBS News)."
+    },
+    {
+      "label": "Israel",
+      "text": "Foreign Minister Gideon Sa'ar condemned what he called Iranian aggression against Kuwait (Arab Times)."
+    }
+  ],
+  "chart_updates": [],
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "Saudi-led coalition intercepts, destroys Houthi cruise missile targeting Riyadh",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-28-2026"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: US military disables vessel while enforcing blockade",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+    },
+    {
+      "outlet": "RTE (AFP)",
+      "title": "US military says it fired on ship violating Iran blockade",
+      "url": "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-iran/"
+    },
+    {
+      "outlet": "Arab Times (ANSA)",
+      "title": "Iran-made drone killed two Italian technicians in Kuwait",
+      "url": "https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/"
+    },
+    {
+      "outlet": "Trend",
+      "title": "Two oil tankers hit naval mines and catch fire near Strait of Hormuz",
+      "url": "https://www.trend.az/iran/4251628.html"
+    },
+    {
+      "outlet": "Jerusalem Post (Reuters)",
+      "title": "Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says - report",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916328"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: November 19-20, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/11/Iran-War-Update-11.20.26.pdf"
+    }
+  ]
+}
