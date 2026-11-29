@@ -40,5 +40,11 @@
     "confirmed_incidents": 139,
     "seafarer_deaths": 25,
     "source": "IMO highlighted (confirmed) incidents page, correction (reported in the Nov 23 summary; one secondary source cites 138)"
+  },
+  {
+    "date": "2026-11-23",
+    "confirmed_incidents": 141,
+    "seafarer_deaths": 25,
+    "source": "IMO, via The National (Nov 27, 2026)"
   }
 ]

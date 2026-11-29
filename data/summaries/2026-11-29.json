@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-29",
+  "title": "Persian Gulf hostilities - 24-hour summary - November 29, 2026",
+  "window": "6:00 AM PT Nov 28 to 6:00 AM PT Nov 29, 2026",
+  "generated_at": "2026-11-29T06:30:00-08:00",
+  "top_line": "Saudi air defenses shot down three Houthi ballistic missiles aimed at Riyadh and the Eastern Province on Sunday, a day after intercepting five. The Saudi-led coalition said it was carrying out a military response, after telling civilians to leave Yemen's Ras Isa fuel port, and the Houthis threatened to strike Jeddah and other Saudi Red Sea ports. Near Hormuz, the IRGC Navy again said two tankers hit mines, and Iran's army said a US drone struck a fishing boat off Sirik, injuring two people and leaving one missing.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "Coalition spokesman Turki al-Maliki said Saudi air defenses intercepted and destroyed three Houthi ballistic missiles on Sunday, two aimed at the Eastern Province and one at Riyadh. Debris fell in the Eastern Province and injured no civilians. The coalition said it intercepted five Houthi missiles on Saturday, when Civil Defence issued eight emergency alerts across the kingdom (Express Tribune, citing Anadolu; NationPress)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The coalition said it destroyed a ballistic missile launcher in Saada province that it said the Houthis had used to attack Jazan. Al-Maliki said on Saturday evening that the coalition had struck vital assets the Houthis use to target civilians and threaten shipping in the southern Red Sea and Bab al-Mandeb. The coalition told civilians to evacuate Ras Isa, the main fuel import port in Houthi-held Hodeidah, then said it was carrying out a military response without confirming a strike on the port. Houthi-run Al Masirah TV said Saudi Arabia attacked Ras Isa, and Al Arabiya, citing local sources, reported at least three airstrikes on the port (Reuters, RTE, NationPress)."
+    },
+    {
+      "label": "Houthi claims",
+      "text": "The Houthis said they carried out five attacks on key Saudi infrastructure over the past 48 hours. They named no targets (Al Jazeera)."
+    },
+    {
+      "label": "Sirik",
+      "text": "Iran's army said a US drone struck a fishing boat carrying three people off Sirik, on Iran's southern coast, at about 3:30 AM local time Sunday. The US military had not responded to the claim at the time of reporting (Tasnim, Arab Times)."
+    },
+    {
+      "label": null,
+      "text": "This run found no reports of US or Israeli strikes on Iranian territory, or of Iranian launches at Gulf states, in the window. It found no JINSA update newer than Nov 20, so the chart total remains at least 677 Iranian missiles and drones launched since July 7."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "The IRGC Navy said on Sunday that two oil tankers struck mines in the Strait of Hormuz: one carrying more than 2 million barrels of crude north of Oman's Khasab port, and one in the eastern part of the strait as it left the waterway. It named neither ship. No maritime authority has confirmed the claim, and the reports do not make clear whether it repeats the two-tanker claim the IRGC made early Saturday. Al Jazeera ran an EU satellite image, distributed by Reuters, of a ship on fire in the strait off Oman (Middle East Eye, citing Tasnim; Al Jazeera)."
+    },
+    {
+      "label": "Tanker count",
+      "text": "The Joint Maritime Information Center counts 17 tankers struck in the Strait of Hormuz since the start of November (GSM Global News)."
+    },
+    {
+      "label": "Red Sea",
+      "text": "The Houthis told shipping companies to pull their vessels out of Saudi Red Sea ports immediately and told workers and nearby civilians to evacuate (Reuters)."
+    },
+    {
+      "label": "IMO",
+      "text": "The National reported that the IMO had confirmed 141 attacks across the Strait of Hormuz and the wider Middle East, with 25 seafarer deaths, as of Nov 23. The chart now shows 141, up from 139 as of Nov 17."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Iran",
+      "text": "Iran's army said rescuers took two of the three people on the Sirik fishing boat to hospital, and searchers are still looking for the boat's owner (Tasnim, Arab Times)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Yemeni government army spokesman Majed al-Nuzaili accused the Houthis of killing 11 civilians and wounding seven in Taiz with missiles, mortars and drones, and said missile shrapnel wounded two girls in Lahj. He did not say over what period. The coalition gave no casualty figures for its strikes (Express Tribune, citing Anadolu)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "Debris from Sunday's interceptions injured no civilians (Express Tribune)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Houthis",
+      "text": "The Houthis threatened to strike Saudi Red Sea ports, including Jeddah, in retaliation for what they called a Saudi attack on Ras Isa (Reuters, RTE)."
+    },
+    {
+      "label": "Pakistan",
+      "text": "Pakistan's army said on Sunday that it sent troops to Saudi Arabia on Saturday, a day after a Mecca Alliance for Defence meeting in Islamabad, to strengthen Saudi defenses. It gave no troop numbers. Reuters said this was the Pakistani military's first public comment on deployments to Saudi Arabia (The Business Standard, citing Reuters)."
+    },
+    {
+      "label": "Aden",
+      "text": "A coalition spokesperson said Aden remains a red line and that the coalition would take all necessary measures to protect the city (NationPress, citing Al Arabiya)."
+    },
+    {
+      "label": null,
+      "text": "This run found no new US-Iran talks or ceasefire moves in the window."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 139 to 141 confirmed, 25 seafarer deaths (IMO via The National, as of Nov 23)"
+  ],
+  "sources": [
+    {
+      "outlet": "Reuters (via KWSN)",
+      "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
+      "url": "https://kwsn.com/2026/11/29/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation/"
+    },
+    {
+      "outlet": "RTE",
+      "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
+      "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
+    },
+    {
+      "outlet": "Express Tribune (Anadolu)",
+      "title": "Saudi-led coalition says it intercepted three Houthi missiles, vows response",
+      "url": "https://tribune.com.pk/story/2642949/saudi-led-coalition-says-it-intercepted-three-houthi-missiles-vows-response"
+    },
+    {
+      "outlet": "NationPress",
+      "title": "Saudi-led coalition strikes Houthis, says Aden a 'red line'",
+      "url": "https://www.nationpress.com/international/saudi-coalition-hits-houthis-downs-3-missiles"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "LIVE: Iran says US drone struck boat as fighting rages in Yemen",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+    },
+    {
+      "outlet": "Tasnim",
+      "title": "US Drone Strike Hits Iranian Fishing Boat off Sirik Coast",
+      "url": "https://www.tasnimnews.ir/en/news/2026/11/29/3760631/us-drone-strike-hits-iranian-fishing-boat-off-sirik-coast"
+    },
+    {
+      "outlet": "Arab Times",
+      "title": "Iran claims US drone struck fishing boat off southern coast",
+      "url": "https://www.arabtimesonline.com/news/iran-claims-us-drone-struck-fishing-boat-off-southern-coast/"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "Iran says two tankers hit naval mines in Strait of Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "Follow-Up: IRGC Says Two More Tankers Hit Mines in the Strait of Hormuz; Abu Dhabi Imposes 90-Day Tanker Restrictions at Five Export Terminals",
+      "url": "https://gsmglobalnews.com/article/d20261128-hormuzadnoc1.html"
+    },
+    {
+      "outlet": "The Business Standard (Reuters)",
+      "title": "Pakistan deploys troops in Saudi Arabia, army says",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/pakistan-deploys-troops-saudi-arabia-army-says-1617456"
+    },
+    {
+      "outlet": "The National",
+      "title": "Shipping review shows further pain ahead as disruption fuels cost of living crisis",
+      "url": "https://www.thenationalnews.com/news/uae/2026/11/27/shipping-review-shows-further-pain-ahead-as-disruption-fuels-cost-of-living-crisis/"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: November 19-20, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/11/Iran-War-Update-11.20.26.pdf"
+    }
+  ]
+}
