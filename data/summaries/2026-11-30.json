@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "title": "Persian Gulf hostilities - 24-hour summary - November 30, 2026",
+  "window": "6:00 AM PT Nov 29 to 6:00 AM PT Nov 30, 2026",
+  "generated_at": "2026-11-30T06:20:00-08:00",
+  "top_line": "The Saudi-led coalition said it destroyed 40 Houthi targets in Yemen between Sunday evening and early Monday, five of them at the Ras Isa fuel port, after Saudi air defenses intercepted three Houthi cruise missiles and a drone over western Saudi Arabia. Houthi leader Mahdi al-Mashat set out a seven-point ceasefire proposal, which a Houthi official said went to Saudi Arabia through Oman. Near Hormuz, the IRGC said a third tanker hit a mine off Ghanem Island, and CENTCOM said it destroyed an Iranian sea drone trying to lay mines.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition said on Sunday that Saudi air defenses intercepted and destroyed three Houthi cruise missiles and a drone launched toward western Saudi Arabia. It gave no locations or casualty figures. Houthi military spokesman Yahya Saree said the group carried out five operations against military and economic sites in Saudi Arabia, including gas facilities and Jeddah port. Saudi authorities have not confirmed those attacks or reported damage (Yeni Safak, citing Anadolu; Turkiye Today)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Coalition spokesman Turki al-Maliki said late Sunday that the coalition destroyed 19 targets used to launch ballistic missiles and drones, plus five Houthi operational capabilities at Ras Isa port in Hodeidah, after it told civilians to leave the port. Early Monday he said the coalition destroyed 16 more targets in Sanaa, Saada and Amran, including a Saada headquarters that Houthi leaders used. Gulf News reported a total of 41 targets, but its own breakdown adds up to 40. Reuters used satellite imagery to verify the location of coalition footage from Ras Isa but could not establish when the footage was recorded (Sabq; Anadolu; Gulf News; AnewZ, citing Reuters)."
+    },
+    {
+      "label": "Other Yemen strikes",
+      "text": "Houthi media reported an airstrike on Mokha port, and Al Arabiya reported strikes on Houthi positions in al-Hasha district, al-Dhalea. No one has independently confirmed either report (Emra News, citing Al Jazeera and Al Arabiya)."
+    },
+    {
+      "label": "Hormuz",
+      "text": "CENTCOM said that on Nov 29 it watched the IRGC launch an unmanned surface vessel to lay sea mines in the Strait of Hormuz, and that a US military aircraft destroyed it with a precision munition before it laid any mines (ABC News; Khaleej Times)."
+    },
+    {
+      "label": null,
+      "text": "This run found no reports of US or Israeli strikes on Iranian territory, or of Iranian missile or drone launches at Gulf states, in the window. It found no JINSA update newer than Nov 20, so the chart total remains at least 677 Iranian missiles and drones launched since July 7."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "In a statement carried by IRNA, the IRGC said a third oil tanker hit a naval mine on Sunday afternoon about 2 km off Ghanem Island and caught fire, and that its crew abandoned it. The IRGC did not name the ship or give crew details, and called the tanker's route unsafe and unauthorized. The same statement listed the two tankers the IRGC said earlier on Sunday hit mines north of Khasab and in the eastern strait. No maritime authority, shipowner or flag state has confirmed any of the three (National Herald; ABC News)."
+    },
+    {
+      "label": "Red Sea",
+      "text": "This run found no reports of new attacks on merchant ships in the Red Sea or Bab al-Mandeb in the window."
+    },
+    {
+      "label": "IMO",
+      "text": "This run found no IMO count newer than Nov 23, so the chart remains at 141 confirmed incidents and 25 seafarer deaths."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": null,
+      "text": "No source reported deaths or injuries from the window's interceptions, the coalition strikes in Yemen or the claimed mine strikes. The IRGC gave no crew details for the tanker it said hit a mine off Ghanem Island."
+    },
+    {
+      "label": "Yemen",
+      "text": "Yemeni government forces said they repelled Houthi attacks on the al-Aqroud front south of Taiz and in al-Maqatirah district, Lahij, on Monday. Turkiye Today reported that shelling and clashes in Taiz have killed and injured civilians but gave no figures (Turkiye Today)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Houthi proposal",
+      "text": "Mahdi al-Mashat, head of the Houthis' Supreme Political Council, set out a seven-point ceasefire proposal in a video address for Yemen's Independence Day on Monday. It calls for a full ceasefire on land, sea and air, reopened airports and ports in both countries, unrestricted Yemeni oil exports to pay public salaries, and the release of all prisoners. He said Riyadh had not yet responded. A senior Houthi official told Al Jazeera the proposal went to Oman to pass on to Saudi Arabia (Turkiye Today; Emra News, citing Al Jazeera)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "Al-Maliki told Reuters the war could end tomorrow if the Houthis accept the UN-backed roadmap. He said the coalition will keep up military pressure, and he dismissed reports of an interceptor shortage (Gulf News)."
+    },
+    {
+      "label": "Iran and the US",
+      "text": "Foreign Minister Abbas Araghchi said indirect talks with the US had produced no new development and that Tehran's proposal to reopen Hormuz and start peace negotiations remains on the table (Al Jazeera)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "Foreign Ministry spokesman Esmaeil Baqaei on Monday rejected the allegation that Iran carried out last Thursday's drone attack on Kuwait, which Kuwaiti authorities say killed two Italian contractors, and said it may have been a false flag operation (ABC News, citing Mehr and Fars)."
+    },
+    {
+      "label": "Southern Yemen",
+      "text": "In an Independence Day address, Southern Transitional Council leader Aidarus al-Zubaidi said the council remains committed to a sovereign southern state and urged Saudi Arabia to let an STC delegation in the kingdom return home. Presidential Leadership Council chairman Rashad al-Alimi pledged to keep fighting the Houthis (AnewZ, citing Reuters)."
+    }
+  ],
+  "chart_updates": [],
+  "sources": [
+    {
+      "outlet": "Yeni Safak (Anadolu)",
+      "title": "Saudi-led coalition intercepts 3 Houthi cruise missiles, drone",
+      "url": "https://en.yenisafak.com/world/saudi-led-coalition-intercepts-3-houthi-cruise-missiles-drone-3726157"
+    },
+    {
+      "outlet": "A News (Anadolu)",
+      "title": "Saudi-led coalition says it destroyed 16 Houthi military targets in Yemen",
+      "url": "https://www.anews.com.tr/middle-east/2026/11/30/saudi-led-coalition-says-it-destroyed-16-houthi-military-targets-in-yemen"
+    },
+    {
+      "outlet": "Sabq",
+      "title": "Coalition Destroys 19 Houthi Missile and Drone Launch Targets and 5 Targets at Ras Isa Port",
+      "url": "https://sabq.org/en/article/coalition-destroys-19-houthi-missile-and-drone-launch-targets-and-5-targets-at"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Saudi-led coalition intercepts Houthi missiles, destroys 41 military targets in Yemen",
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-intercepts-houthi-missiles-destroys-41-military-targets-in-yemen-1.500765582"
+    },
+    {
+      "outlet": "AnewZ (Reuters)",
+      "title": "Saudi-led coalition strikes Yemen's Ras Isa port as separatists renew independence calls",
+      "url": "https://anewz.tv/region/middle-east/27473/saudi-led-coalition-strikes-yemens-ras-isa-port/news"
+    },
+    {
+      "outlet": "Turkiye Today",
+      "title": "Yemen's Houthis submit ceasefire proposal to Saudi Arabia through Oman",
+      "url": "https://www.turkiyetoday.com/region/yemens-houthis-submit-ceasefire-proposal-to-saudi-arabia-through-oman-3233545"
+    },
+    {
+      "outlet": "Emra News",
+      "title": "Yemen-Houthi conflict escalates as peace proposal reaches Oman",
+      "url": "https://en.emranews.com/174031/"
+    },
+    {
+      "outlet": "National Herald",
+      "title": "Iran's IRGC says third oil tanker hit mine in Strait of Hormuz",
+      "url": "https://www.nationalheraldindia.com/international/irans-revolutionary-guards-say-third-oil-tanker-hit-mine-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "US says it struck Iranian vessel laying sea mines in Strait of Hormuz",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-30-2026"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: November 19-20, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/11/Iran-War-Update-11.20.26.pdf"
+    }
+  ]
+}
