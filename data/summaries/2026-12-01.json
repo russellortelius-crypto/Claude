@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-01",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 1, 2026",
+  "window": "6:00 AM PT Nov 30 to 6:00 AM PT Dec 1, 2026",
+  "generated_at": "2026-12-01T06:20:00-08:00",
+  "top_line": "Saudi air defenses intercepted two Houthi cruise missiles fired toward the Riyadh region and six drones over the Eastern Region early Tuesday, the Saudi-led coalition said, after a Houthi drone started a small fire at a civilian gas facility in Khamis Mushait on Monday evening without injuring anyone. Three Yemeni military sources told AFP that a Houthi missile attack overnight killed 60 Yemeni government soldiers and wounded more than 150 near the Saudi-Yemeni border, and this run found no coalition or Houthi comment on that report.\n\nThe IRGC navy said on Tuesday, in statements carried by Iranian state media, that three oil tankers struck mines while trying to leave the Strait of Hormuz and that the third caught fire north of Oman's Musandam peninsula, and IRGC navy official Ali Mohammadi told Fars that Iran will soon carry out plans to counter the US blockade. This run found no comment on the mine claims from CENTCOM, UKMTO, Oman or any shipowner or flag state, and Reuters noted that maritime security agencies usually report fewer incidents than the IRGC and that their reports do not always match its claims. This run also found no US response to Mohammadi's remarks.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition said early Tuesday that Saudi air defenses intercepted and destroyed two Houthi cruise missiles launched toward the Riyadh region and six drones in the Eastern Region (SPA). Arab News placed the six drones over southern Saudi Arabia instead. On Monday evening a Houthi drone hit a civilian gas facility in Khamis Mushait; the coalition said the attack caused a limited fire, did not affect operations and injured no one. Houthi military spokesman Yahya Saree claimed the attack as retaliation for Saudi strikes on gas stations and civilian sites. Civil Defense issued alerts for Najran and Dhahran al-Janoub (Arab News; GMA News, citing Reuters; Al Jazeera)."
+    },
+    {
+      "label": "Yemen",
+      "text": "This run found no new coalition strike tally for the window. Saree claimed Saudi warplanes carried out 100 air and missile attacks in 24 hours on Sanaa, al-Jawf, Taiz, Amran, Lahij, al-Bayda and Saada. Houthi-run Al-Masirah reported that three drones headed for Sanaa were shot down, without saying by whom. The coalition did not comment on either claim (Al Jazeera)."
+    },
+    {
+      "label": "Yemeni government claims",
+      "text": "Staff Col. Majid Abdullah Al-Nazili said on Monday that government forces carried out 705 operations over a few hours: 27 airstrikes, 611 artillery strikes, 42 drone strikes and 25 rocket-launcher attacks. He said they killed or wounded about 93 Houthi leaders and fighters and destroyed or disabled 81 vehicles and pieces of equipment. No one has independently verified these figures (CBS News)."
+    },
+    {
+      "label": null,
+      "text": "This run found no reports of US or Israeli strikes on Iran, or of Iranian missile or drone launches at Gulf states, in the window. It found no JINSA update newer than Nov 20, so the chart total remains at least 677 Iranian missiles and drones launched since July 7."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "The IRGC navy said on Tuesday that three oil tankers struck mines while trying to leave the Strait of Hormuz on a route Iran considers unauthorized, causing explosions and fires. It said the third caught fire north of Oman's Musandam peninsula. It did not name the ships or their flags and gave no crew details. The reports do not make clear whether these are new incidents or the three the IRGC reported on Sunday, the third of which it placed off Ghanem Island, also north of Musandam. This run found no confirmation from CENTCOM, UKMTO, Oman, any shipowner or any flag state (Insurance Journal and Asharq Al-Awsat, citing Reuters)."
+    },
+    {
+      "label": "Blockade",
+      "text": "Ali Mohammadi, deputy political chief of the IRGC navy, told Fars that Iran has drawn up plans to counter the US naval blockade and will soon carry them out, and that targets could include US military and civilian interests in the Arabian Sea and the Gulf of Oman. Iranian Navy commander Shahram Irani also told Fars that Iran will soon take new actions at sea (BOE Report, citing Reuters; Al Jazeera)."
+    },
+    {
+      "label": "Red Sea",
+      "text": "This run found no reports of new attacks on merchant ships in the Red Sea or Bab al-Mandeb in the window."
+    },
+    {
+      "label": "IMO",
+      "text": "This run found no IMO count newer than Nov 23, so the chart remains at 141 confirmed incidents and 25 seafarer deaths."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent rose 0.24% to $90.66 a barrel early Tuesday (Gulf News). The latest close in the chart data is $91.80 on Nov 24 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Yemeni soldiers",
+      "text": "Three Yemeni military sources told AFP that a Houthi missile attack overnight killed 60 Yemeni government soldiers and wounded more than 150. One source said three missiles hit a military unit at Al-Thuwaylah, a village near the border, and another said hospitals in Saudi Arabia's Asir region took in casualties. Two sources said the soldiers had crossed into Saudi Arabia shortly before the attack. This run found no Houthi or coalition statement on it (Middle East Eye, citing AFP)."
+    },
+    {
+      "label": "Displacement",
+      "text": "The World Food Programme said on Monday that fighting in Yemen has displaced more than 370,000 people, almost 40 percent of them women and children, and that Taiz, Lahij and Aden have taken in the most (Al Jazeera)."
+    },
+    {
+      "label": null,
+      "text": "No source reported casualties from the interceptions over Saudi Arabia, and the coalition said the Khamis Mushait attack injured no one. The IRGC gave no crew details for the tankers it said struck mines."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Qatar",
+      "text": "Qatari foreign ministry official Ibrahim Al Hashmi said on Tuesday that all parties remain in contact to revive US-Iran negotiations, and that Qatar still hopes for a breakthrough (Asharq Al-Awsat; Khaleej Times)."
+    },
+    {
+      "label": "Houthi proposal",
+      "text": "This run found no Saudi response to the Houthis' seven-point ceasefire proposal, which a Houthi official said went to Saudi Arabia through Oman."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition warned that it would respond firmly to any attempt to target civilians (SPA). The Muslim World League condemned the Houthi attacks on Saudi Arabia (Khaleej Times)."
+    }
+  ],
+  "chart_updates": [],
+  "sources": [
+    {
+      "outlet": "Saudi Press Agency",
+      "title": "Coalition: Air Defense Intercepts and Destroys Two Cruise Missiles Launched by Terrorist Houthi Militia toward Riyadh Region",
+      "url": "https://www.spa.gov.sa/en/N2740196"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "Houthi drone attack sparks fire at Saudi gas plant",
+      "url": "https://www.arabnews.jp/en/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3001693"
+    },
+    {
+      "outlet": "GMA News (Reuters)",
+      "title": "Saudi-led coalition says Yemen's Houthis attacked gas facility",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1011255/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility/story/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Iran vows new naval steps to counter US blockade 'soon'",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+    },
+    {
+      "outlet": "Middle East Eye (AFP)",
+      "title": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia: AFP",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+    },
+    {
+      "outlet": "Insurance Journal (Reuters)",
+      "title": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+    },
+    {
+      "outlet": "Asharq Al-Awsat (Reuters)",
+      "title": "Iran Says Three Tankers Hit Naval Mines Near Strait of Hormuz",
+      "url": "https://english.aawsat.com/world/5347654-iran-says-three-tankers-hit-naval-mines-near-strait-hormuz"
+    },
+    {
+      "outlet": "BOE Report (Reuters)",
+      "title": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
+      "url": "https://boereport.com/2026/12/01/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says/"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "Mediator Qatar says efforts ongoing to revive US-Iran talks",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East conflict: Saudi Arabia reports Houthi drone attack on gas plant as oil prices edge higher",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: November 19-20, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/11/Iran-War-Update-11.20.26.pdf"
+    }
+  ]
+}
