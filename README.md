@@ -66,12 +66,28 @@ The daily 6:00 AM PT job does this, and nobody edits HTML:
 
 To check a file without building, run `python build.py --check`.
 
+The top line may run to two paragraphs. Separate them with a blank line in the JSON string (`"First paragraph.\n\nSecond paragraph."`), and the page shows each as its own paragraph. The build rejects a third. When the top line relies on an Iranian source, such as the IRGC, Iranian officials, or IRNA, Fars, Tasnim, Mehr or Press TV, one of the two paragraphs says whether a non-Iranian source confirms the claim, contradicts it, or has not commented. The daily job writes that paragraph; the build cannot check it.
+
 Optional fields, for summaries that don't follow the usual layout (see `2026-11-13.json`):
 
 - `"note"`: a short note shown under the window line, also flagged in the archive (used to mark the Nov 13 manual test run).
 - `"charts": false`: leave out the Charts section, for a summary that had none.
 - `"subitems"` on a bullet: one level of sub-bullets.
 - `casualties_and_damage` may be a list of bullets instead of one paragraph.
+
+## The email's charts
+
+The daily job draws the email's charts with `scripts/email_charts.py`, from the same files the website uses:
+
+```bash
+pip install matplotlib
+```
+
+```bash
+python scripts/email_charts.py data /tmp/gulf/charts
+```
+
+It writes up to eight PNG files and prints a JSON list of them, each with a title and a one-line caption that gives the latest figure. The first five come from the hand-kept chart files. The last three come from the outside data (Brent, Hormuz news coverage and fires, see "Outside data" below), so the email shows the same context as the Charts page. If an outside file is missing, the script skips its chart. Only this script needs matplotlib; the site build does not.
 
 ## Deploy on Cloudflare
 

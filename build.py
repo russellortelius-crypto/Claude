@@ -90,6 +90,8 @@ OPTIONAL_CHART_FILES = {
 DASHES = re.compile("[‒–—―]")  # figure, en, em, horizontal bar
 HTML_TAG = re.compile(r"<\s*[a-zA-Z/!]")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+PARAGRAPH_BREAK = re.compile(r"\n\s*\n")
+TOP_LINE_MAX_PARAGRAPHS = 2
 
 
 class BuildError(Exception):
@@ -173,6 +175,11 @@ def validate_summary(path: Path, s) -> list[str]:
 
     for key in ("title", "window", "top_line"):
         check_text(errors, f"{name}: {key}", s[key])
+    # The top line may run to two paragraphs, separated by a blank line ("\n\n").
+    if isinstance(s["top_line"], str):
+        count = len(paragraphs(s["top_line"]))
+        if count > TOP_LINE_MAX_PARAGRAPHS:
+            errors.append(f"{name}: top_line has {count} paragraphs; the most allowed is {TOP_LINE_MAX_PARAGRAPHS}")
 
     # Usually one paragraph; a list of bullet items is also accepted (the Nov 13 test run used bullets).
     if isinstance(s["casualties_and_damage"], list):
@@ -274,6 +281,11 @@ def generated_display(iso: str) -> str:
 _SENTENCE_END = re.compile(r"[.!?][\"')”’]*(?=\s+[\"'(“‘]*[A-Z0-9])")
 
 
+def paragraphs(text: str) -> list[str]:
+    """Split text on blank lines; a single paragraph comes back as a one-item list."""
+    return [p.strip() for p in PARAGRAPH_BREAK.split(text.strip()) if p.strip()]
+
+
 def first_sentence(text: str) -> str:
     text = text.strip()
     m = _SENTENCE_END.search(text)
@@ -335,7 +347,8 @@ def load_and_validate():
         s["short_date"] = short_date(s["date"])
         s["long_date"] = long_date(s["date"])
         s["generated_display"] = generated_display(s["generated_at"])
-        s["first_sentence"] = first_sentence(s["top_line"])
+        s["top_line_paragraphs"] = paragraphs(s["top_line"])
+        s["first_sentence"] = first_sentence(s["top_line_paragraphs"][0])
         # "Persian Gulf hostilities - 24-hour summary - November 17, 2026" -> kicker + large date
         kicker, sep, main = s["title"].rpartition(" - ")
         s["title_kicker"], s["title_main"] = (kicker, main) if sep else ("", s["title"])

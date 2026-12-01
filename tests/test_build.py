@@ -46,6 +46,16 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(any("missing required field" in e for e in errors_for(s)))
         self.assertTrue(any("must match its date" in e for e in errors_for(SAMPLE, "2026-11-18.json")))
 
+    def test_top_line_paragraphs(self):
+        s = copy.deepcopy(SAMPLE)
+        s["top_line"] = "First paragraph. Second sentence.\n\nIRNA said X. No non-Iranian source has confirmed it."
+        self.assertEqual(errors_for(s), [])
+        self.assertEqual(build.paragraphs(s["top_line"]),
+                         ["First paragraph. Second sentence.", "IRNA said X. No non-Iranian source has confirmed it."])
+        self.assertEqual(build.paragraphs("One paragraph only."), ["One paragraph only."])
+        s["top_line"] = "One.\n\nTwo.\n\nThree."
+        self.assertTrue(any("3 paragraphs" in e for e in errors_for(s)))
+
     def test_optional_formats(self):
         s = copy.deepcopy(SAMPLE)
         s["casualties_and_damage"] = [{"label": None, "text": "None reported."}]
@@ -105,7 +115,8 @@ class PublishFlowTests(unittest.TestCase):
         iso, long = day.isoformat(), f"{day:%B} {day.day}, {day.year}"
         nxt = copy.deepcopy(SAMPLE)
         nxt.update(date=iso, title=f"Persian Gulf hostilities - 24-hour summary - {long}",
-                   generated_at=f"{iso}T06:00:10-08:00", top_line="Test day. Second sentence.")
+                   generated_at=f"{iso}T06:00:10-08:00",
+                   top_line="Test day. Second sentence.\n\nIRNA said X. No other source confirmed it.")
         (self.tmp / f"data/summaries/{iso}.json").write_text(json.dumps(nxt), encoding="utf-8")
 
         self.assertEqual(build.main([]), 0)
@@ -120,6 +131,8 @@ class PublishFlowTests(unittest.TestCase):
         self.assertIn(f'href="/{latest}/" rel="prev"', new)
         self.assertLess(archive.index(iso), archive.index(latest))
         self.assertIn("<p>Test day.</p>", archive)
+        self.assertIn('<p class="lead">Test day. Second sentence.</p>', new)
+        self.assertIn('<p class="lead">IRNA said X. No other source confirmed it.</p>', new)
         self.assertTrue((site / f"data/summaries/{iso}.json").exists())
 
     def test_invalid_summary_stops_build(self):

@@ -61,7 +61,9 @@
       <section class="section section-lead">
 {{ head("01", "Top line") }}
         <div class="section-body">
-          <p class="lead">{{ s.top_line }}</p>
+{% for para in s.top_line_paragraphs %}
+          <p class="lead">{{ para }}</p>
+{% endfor %}
         </div>
       </section>
 {% set n = namespace(i=1) %}
