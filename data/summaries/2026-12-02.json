@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-02",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 2, 2026",
+  "window": "6:00 AM PT Dec 1 to 6:00 AM PT Dec 2, 2026",
+  "generated_at": "2026-12-02T06:30:00-08:00",
+  "top_line": "An unknown projectile struck an LNG tanker sailing out of the Strait of Hormuz on Wednesday, UKMTO said, and the crew is safe but the extent of the damage is unknown. India's shipping minister named the ship as the Liberian-flagged MT Glasgow and said all crew, including two Indian seafarers, are safe (Reuters). President Trump said on Tuesday that the US no longer needs an agreement with Iran and will keep its naval blockade as long as needed, and Secretary of State Rubio said on Wednesday that the US sees no reason for military action against Iran for now but will defend its forces in the Gulf.\n\nThe IRGC navy said, in statements carried by Iranian media, that two more oil tankers struck mines and caught fire overnight, one near Oman's port of Khasab and one in the eastern strait, and parliament speaker Mohammad Bagher Ghalibaf told Tasnim that Iran will not reopen the strait until the US lifts the blockade and that if Iran cannot export oil from the Gulf, no one will. This run found no confirmation of the IRGC's mine claims from CENTCOM, UKMTO, Oman or any shipowner or flag state, and UKMTO's report on the LNG tanker describes a projectile, not a mine, and does not link the two. This run found no US response to Ghalibaf's threat.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "Late Tuesday the coalition said Saudi air defenses intercepted and destroyed a Houthi ballistic missile launched toward the Jazan region. On Wednesday coalition spokesman Maj. Gen. Turki Al-Maliki announced three more drone interceptions: one over the Western Region, one launched toward the Riyadh region and one toward the southern region (SPA; Arab News). Arab News put Tuesday's total at three missiles and 11 drones, which includes the two cruise missiles and six drones covered in yesterday's summary. No source reported damage or casualties."
+    },
+    {
+      "label": "Yemen",
+      "text": "Al-Maliki said coalition forces destroyed two ballistic missile launchers before they could carry out a planned attack, without saying where (Gulf News; Arab News). Houthi media said early Wednesday that Saudi strikes hit Sanaa, the port of Hodeidah and Alturba near Taiz, and the coalition has not confirmed them. Yemeni government forces said they carried out 19 airstrikes on Houthi positions in Taiz and Lahj (The New Arab) and destroyed Houthi warehouses and headquarters at the Mas military camp in northern Marib governorate (Al Jazeera)."
+    },
+    {
+      "label": "Israeli drone claim",
+      "text": "Houthi military spokesman Yahya Saree said on Wednesday that the group shot down an Israeli Orbiter reconnaissance drone over Saada. He offered no imagery, and this run found no Israeli response (Middle East Eye; Tampa Free Press)."
+    },
+    {
+      "label": null,
+      "text": "This run found no reports of US or Israeli strikes on Iran, or of Iranian missile or drone launches at Gulf states, in the window. It found no JINSA update newer than Nov 20, so the chart total remains at least 677 Iranian missiles and drones launched since July 7."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "LNG tanker",
+      "text": "UKMTO warning 229-26, issued about 13:13 UTC on Wednesday, said an unknown projectile struck an LNG tanker as it sailed outbound through the Strait of Hormuz. UKMTO said the crew is safe and that the extent of the damage and any environmental impact remain unknown. It did not name the ship or say who fired. Indian Shipping Minister Sarbananda Sonowal named it as the Liberian-flagged MT Glasgow and said all crew, including two Indian seafarers, are safe. No one has claimed the attack (Gulf News; Devdiscourse, citing Reuters)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "The IRGC navy said two oil tankers that it accused of violating its rules struck mines overnight and caught fire, one a short distance from Khasab and the other in the eastern part of the strait. It did not name the ships or give crew or damage details (TRT World, citing ISNA). These follow the three mine strikes the IRGC claimed on Tuesday, covered in yesterday's summary. This run found no confirmation from CENTCOM, UKMTO, Oman, any shipowner or any flag state."
+    },
+    {
+      "label": "Red Sea",
+      "text": "This run found no reports of new attacks on merchant ships in the Red Sea or Bab al-Mandeb in the window."
+    },
+    {
+      "label": "IMO",
+      "text": "This run found no IMO count newer than Nov 23, so the chart remains at 141 confirmed incidents and 25 seafarer deaths."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent rose 4.68% to $94.67 a barrel by Tuesday evening, UAE time, and The National tied the rise to the IRGC mine claims, Ghalibaf's remarks and Houthi attacks on Saudi energy sites. Brent traded above $96 early Wednesday (Tampa Free Press). The latest close in the chart data remains $91.80 on Nov 24 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Kuwait inquiry",
+      "text": "A US official told AP on Tuesday that an Army investigation found that the Iranian Shahed jet-powered drone that killed six US soldiers at Port Shuaiba, Kuwait, on March 1 evaded all US detection systems. The Army has not yet published the report (Euronews, citing AP)."
+    },
+    {
+      "label": null,
+      "text": "No source reported casualties from the interceptions over Saudi Arabia, and UKMTO said the LNG tanker's crew is safe. The IRGC gave no crew details for the tankers it said struck mines. Neither the coalition, the Yemeni government nor Houthi media gave casualty figures for the strikes in Yemen."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "Speaking at the White House with Azerbaijan's President Ilham Aliyev on Tuesday, Trump said the US is not really looking for an agreement with Iran and no longer needs one, and that Iran has not lived up to its commitments. He said the blockade will continue as long as needed and that the US would be fine if Congress refuses more war funding (CBS News; Gulf News). At NATO headquarters in Brussels on Wednesday, Rubio said the US keeps the right to defend its forces and address any immediate threat in the region, but sees no reason for military action against Iran now because its economy is getting worse every week (BOE Report, citing Reuters)."
+    },
+    {
+      "label": "Iran",
+      "text": "Ghalibaf told a news conference on Tuesday, as reported by Tasnim, that Iran will not reopen the Strait of Hormuz unless the US lifts the blockade, which he called harsher than military warfare, and that Iran will act if the US does not accept its conditions (CBS News). Ali Akbar Velayati, an adviser to Supreme Leader Mojtaba Khamenei, posted on X on Wednesday that Iran seeks peace but will not compromise on its security (Tampa Free Press)."
+    },
+    {
+      "label": "Saudi Arabia and Qatar",
+      "text": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's Minister of State for Defence Affairs, Sheikh Saoud bin Abdulrahman Al Thani, signed a defence cooperation agreement in Riyadh. Sheikh Saoud said on X on Tuesday that the deal will consolidate the two countries' defence partnership and enhance joint coordination (Al Jazeera; Gulf News)."
+    }
+  ],
+  "chart_updates": [],
+  "sources": [
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Maritime security concerns rise as LNG tanker hit in Hormuz",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-maritime-security-concerns-rise-as-lng-tanker-hit-in-hormuz-1.500769118"
+    },
+    {
+      "outlet": "Devdiscourse (Reuters)",
+      "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+      "url": "https://www.devdiscourse.com/article/international/4015316-lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says"
+    },
+    {
+      "outlet": "TRT World",
+      "title": "Two oil tankers explode after hitting naval mines in Strait of Hormuz: report",
+      "url": "https://www.trtworld.com/article/b5b5ac9037ff"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "Saudi air defenses intercept Houthi missiles targeting Riyadh, Jazan regions",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-missiles-targeting-riyadh-jazan-regions-3014821"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "Saudi air defenses intercept Houthi drones targeting Kingdom",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898"
+    },
+    {
+      "outlet": "Defcon Level (SPA)",
+      "title": "Saudi-led Coalition Spokesman Reports Air Defenses Intercepted Drone Launched Toward Riyadh Region",
+      "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-press-agency-saudi-led-coalition-spokesman-reports-air-defenses-intercepted-drone-launched-toward-riyadh-region"
+    },
+    {
+      "outlet": "Defcon Level (SPA)",
+      "title": "Saudi-led Coalition: UAV Launched by Houthi Group Toward Southern Region Intercepted and Destroyed",
+      "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-led-coalition-uav-launched-by-houthi-group-toward-southern-region-intercepted-and-destroyed"
+    },
+    {
+      "outlet": "Defcon Level (SPA)",
+      "title": "Saudi-led Coalition Air Defenses Intercept UAV in Western Region",
+      "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-uav-in-western-region"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East conflict: Trump rules out Iran deal; Saudi Arabia, Qatar deepen defence ties",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-rules-out-iran-deal-saudi-arabia-qatar-deepen-defence-ties-1.500768384"
+    },
+    {
+      "outlet": "The New Arab",
+      "title": "As US-Iran talks uncertain, Yemen war intensifies",
+      "url": "https://www.newarab.com/news/us-iran-talks-uncertain-yemen-war-intensifies"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "LIVE: Houthi warehouse targeted in Yemen; group says 'Israeli' drone downed",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
+      "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "Houthis claim downing of Israeli drone over Yemen's Saada",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-downing-israeli-drone-over-yemens-saada"
+    },
+    {
+      "outlet": "Tampa Free Press",
+      "title": "Oil Rises As Trump Drops Deal Talk And Iran Vows To Break Blockade",
+      "url": "https://www.tampafp.com/oil-rises-as-trump-drops-deal-talk-and-iran-vows-to-break-blockade/"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+      "outlet": "BOE Report (Reuters)",
+      "title": "US will protect troops in Gulf but no need for action against Iran now, Rubio says",
+      "url": "https://boereport.com/2026/12/02/us-will-protect-troops-in-gulf-but-no-need-for-action-against-iran-now-rubio-says/"
+    },
+    {
+      "outlet": "The National",
+      "title": "Oil up nearly 5% on supply concerns amid rising regional tension",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+    },
+    {
+      "outlet": "Euronews (AP)",
+      "title": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
+      "url": "https://euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: November 19-20, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/11/Iran-War-Update-11.20.26.pdf"
+    }
+  ]
+}
