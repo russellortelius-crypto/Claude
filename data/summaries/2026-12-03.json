@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-03",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 3, 2026",
+  "window": "6:00 AM PT Dec 2 to 6:00 AM PT Dec 3, 2026",
+  "generated_at": "2026-12-03T06:45:00-08:00",
+  "top_line": "Saudi air defenses intercepted a Houthi cruise missile over Riyadh early Thursday, and its debris fell on an office tower in the Al-Olaya district and injured four people, Saudi civil defence said. The New York Times, citing unnamed US officials, reported that fighting around the Strait of Hormuz has reached its highest intensity in months and that US forces have taken more damage than the Pentagon has disclosed; Pentagon spokesman Sean Parnell called most of the report inaccurate but gave no details. JINSA's Dec 1-2 update puts Iranian missile and drone launches since July 7 at no fewer than 709, up from 677 on Nov 20.\n\nThe IRGC navy said, in statements carried by Fars, Tasnim and the state broadcaster IRIB, that another oil tanker exploded and caught fire after hitting a mine as it left the strait by the southern route under US air cover, and Iran's army said it downed a reconnaissance drone over the Gulf near the strait. This run found no confirmation of the mine claim from CENTCOM, UKMTO, any shipowner or any flag state, and none of them has named a ship; CENTCOM said in October that Iranian claims of tankers hitting mines were false. This run found no US comment on the drone claim or on armed forces chief Ali Abdollahi's threat, carried by Fars, to destroy the region's oil terminals if anyone attacks Iran's refineries.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The Saudi-led coalition said its air defenses intercepted and destroyed a Houthi cruise missile launched toward Riyadh early Thursday. Coalition spokesman Turki al-Maliki said on X that the relevant authorities were responding at the scene where debris fell on an office tower (Anadolu). Saudi civil defence teams responded at 1:59 a.m. local time (22:59 GMT Wednesday). The coalition did not confirm what caused a loud blast that witnesses heard in Al-Olaya (AFP, via EWN; CBS News)."
+    },
+    {
+      "label": "Hormuz fighting",
+      "text": "The New York Times reported on Wednesday, citing unnamed US officials, that US aircraft have struck Iranian air defense and cruise missile sites along the strait nearly every other day for 10 days, that US forces intercept about a dozen Iranian drones over the strait each day, that Iran downed three US drones in a recent 72-hour period, and that an Iranian drone destroyed the radar of a Patriot battery in Bahrain on Nov 21. Pentagon spokesman Sean Parnell said most of the report was inaccurate but would not say which parts (TIME). No other source has confirmed these figures."
+    },
+    {
+      "label": "Iranian drone claim",
+      "text": "Iranian state media said on Thursday that the army detected and downed a reconnaissance drone over the Gulf near the Strait of Hormuz, and Reuters reported that state media described it as a US drone west of the strait. Iran gave no drone type, and this run found no US response (Al Jazeera; ThePrint, citing Reuters)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi-run Almasirah said a Saudi attack on Sanaa damaged several homes (AFP, via EWN). The Yemeni government said on Wednesday that its forces killed about 109 Houthi fighters and commanders and carried out 854 precision strikes in the past hours. No independent source has verified these claims (CBS News)."
+    },
+    {
+      "label": null,
+      "text": "JINSA's Dec 1-2 update counts six Iranian missiles and drones launched over those two days, for a total of at least 709 since July 7. This run found no official US announcement of new strikes on Iran in the window."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claim",
+      "text": "The IRGC navy said an oil tanker exploded and caught fire after it struck a mine in the eastern part of the strait while using what Iran calls the unauthorised southern route, and said the ship was trying to leave covertly under the protection of US military aircraft. It did not name the ship or give crew details (ThePrint, citing Reuters and Fars; A News, citing Tasnim; Free Press Journal, citing IRIB). This run found no confirmation from CENTCOM, UKMTO, any shipowner or any flag state."
+    },
+    {
+      "label": "LNG tanker",
+      "text": "Marine Insight reported that shipping databases list the MT Glasgow, the Liberian-flagged LNG carrier that a projectile struck on Wednesday, in the GasLog fleet under management by ADNOC Logistics & Services, and that maritime security analysts said it sailed with its AIS transponder off. No update on its damage has appeared, and no one has claimed the attack."
+    },
+    {
+      "label": "IMO",
+      "text": "This run could not open the IMO's incident pages. Marine Insight cited IMO figures of 150 confirmed incidents and 26 seafarer deaths since Feb 28 but gave no as-of date, so the chart stays at 141 incidents and 25 deaths as of Nov 23."
+    },
+    {
+      "label": "Red Sea",
+      "text": "This run found no reports of new attacks on merchant ships in the Red Sea or Bab al-Mandeb in the window."
+    },
+    {
+      "label": "Oil",
+      "text": "Khaleej Times reported that oil prices fell on Thursday as investors weighed rising supply against the Gulf shipping attacks. The latest close in the chart data remains $91.80 on Nov 24 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Riyadh",
+      "text": "The Saudi civil defence agency said the missile debris injured four people, two Saudi nationals and two Egyptian residents, and that the injuries ranged from minor to moderate (AFP, via EWN)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Yemeni government spokesman Majed Al-Nazili said a Houthi drone struck a displaced family's tent in Lahj province, killing four children and wounding six family members. This run found no independent confirmation (AFP, via EWN)."
+    },
+    {
+      "label": null,
+      "text": "The IRGC gave no crew details for the tanker it says struck a mine, and the Times report gave no figures for US casualties."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran",
+      "text": "Armed forces chief Ali Abdollahi said on Wednesday, as reported by Fars, that if anyone attacks Iran's refineries, Iran will destroy the region's oil terminals (CBS News; TIME). Navy commander Shahram Irani said Iran has drawn up plans to counter the US blockade and will carry them out soon, and the Foreign Ministry said Iran has an inherent right to counter the blockade, which it called an act of aggression under international law (TIME). Army spokesman Brig. Gen. Mohammad Akraminia said on Thursday that Iran will meet any enemy aggression with an immediate and extensive response (Free Press Journal, citing IRIB)."
+    },
+    {
+      "label": "United States",
+      "text": "Treasury moved on Wednesday to cut the UAE branches of Pakistan's United Bank Limited off from US correspondent banking and dollar access over alleged Iran sanctions evasion, and sanctioned a UBL employee in the UAE (Just Security, citing Reuters). The State Department issued a security alert on Wednesday for Kuwait and the region, urging Americans to stay alert to Iranian efforts to target US officials and facilities (TIME)."
+    },
+    {
+      "label": "Pakistan",
+      "text": "Khaleej Times reported that Pakistani Prime Minister Shehbaz Sharif will visit Iran on Dec 4. It gave no agenda."
+    }
+  ],
+  "chart_updates": [
+    "Launches: 677 to 709 (JINSA, Dec 2). The jinsa.org home page also lists Nov 25 and Nov 30 updates, which this run could not open, and the Nov 21-23 update gives no running total.",
+    "Ship incidents: the latest IMO count is still 141 as of Nov 23, more than 7 days old. This run could not open the IMO's press briefings or Middle East incidents pages, and searches for December reporting found the undated figure of 150 noted above.",
+    "Casualties: this run found no newer JINSA table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Anadolu Agency",
+      "title": "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower",
+      "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-debris-from-intercepted-houthi-cruise-missile-fell-on-riyadh-office-tower/4146040"
+    },
+    {
+      "outlet": "EWN (AFP)",
+      "title": "Saudi agency says 4 injured by debris from downed Houthi missile",
+      "url": "https://www.ewn.co.za/2026/12/03/saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+      "outlet": "TIME",
+      "title": "Fighting With Iran Appears to Escalate Despite U.S. Claims of Calm",
+      "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+    },
+    {
+      "outlet": "ThePrint (Reuters)",
+      "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+      "url": "https://theprint.in/world/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/3116597/"
+    },
+    {
+      "outlet": "A News (Anadolu)",
+      "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/03/tanker-explodes-after-striking-naval-mine-in-strait-of-hormuz-says-iran"
+    },
+    {
+      "outlet": "Free Press Journal (ANI)",
+      "title": "Oil Tanker Bursts Into Flames In Strait Of Hormuz, Iran Claims Vessel Had US Air Cover",
+      "url": "https://www.freepressjournal.in/world/oil-tanker-bursts-into-flames-in-strait-of-hormuz-iran-claims-vessel-had-us-air-cover"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: IRGC says tanker hit in Hormuz, army downs drone over Gulf",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+    },
+    {
+      "outlet": "Kurdistan24",
+      "title": "Iran Says Burning Tanker Found In Hormuz Restricted Zone, CENTCOM Rejected",
+      "url": "https://www.kurdistan24.net/en/story/947421/iran-says-burning-tanker-found-in-hormuz-restricted-zone-centcom-rejected"
+    },
+    {
+      "outlet": "Marine Insight",
+      "title": "LNG Tanker MT Glasgow With 2 Indian Seafarers Struck by Projectile in Strait of Hormuz",
+      "url": "https://www.marineinsight.com/lng-tanker-mt-glasgow-projectile-strait-of-hormuz-mt-glasgow-lng-tanker-hormuz-i/"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "Live updates, December 3, 2026: Pakistan Prime Minister Sharif to visit Iran on December 4",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
+    },
+    {
+      "outlet": "Just Security",
+      "title": "Early Edition: December 3, 2026",
+      "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 1-2, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.02.26.pdf"
+    }
+  ]
+}
