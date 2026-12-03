@@ -1846,5 +1846,11 @@
     "articles": 69,
     "all_articles": 20209,
     "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-02",
+    "articles": 55,
+    "all_articles": 24292,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
   }
 ]
