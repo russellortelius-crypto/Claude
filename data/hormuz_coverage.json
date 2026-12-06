@@ -1862,7 +1862,13 @@
   {
     "date": "2026-12-04",
     "articles": 58,
-    "all_articles": 12303,
+    "all_articles": 17797,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-05",
+    "articles": 20,
+    "all_articles": 4943,
     "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
   }
 ]
