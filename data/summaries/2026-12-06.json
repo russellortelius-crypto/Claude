@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-06",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 6, 2026",
+  "window": "6:00 AM PT Dec 5 to 6:00 AM PT Dec 6, 2026",
+  "generated_at": "2026-12-06T06:20:00-08:00",
+  "top_line": "Iran's Revolutionary Guards navy said on Saturday that explosions set five tankers on fire in the eastern Strait of Hormuz, and said the ships had used a banned southern route with their positioning systems off to move crude to supertankers. On Sunday, UKMTO said an unknown projectile struck a tanker anchored 13 nautical miles east of Khor Fakkan in the UAE, and that all crew are safe. US officials told CBS News and ABC News that the military is investigating whether friendly fire downed Thursday's F-16, though it has not ruled out an Iranian missile, and the Saudi-led coalition said it intercepted Houthi drones aimed at Riyadh and the south.\n\nNo non-Iranian source has confirmed or contradicted the IRGC's five-tanker claim: the IRGC named no ships, AP said it could not verify the state TV footage, and this run found no comment from CENTCOM, UKMTO, any shipowner or any flag state. Iran's military command and foreign ministry say another US F-16 shot the jet down; ABC News sources said early indications point to friendly fire, possibly from another US fighter, but CENTCOM still says only that the cause is under investigation. CBS News noted that the US has not mentioned losing a sea drone, after the IRGC said it captured one during the pilot rescue.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The Saudi-led coalition said on Sunday that the Houthis launched a drone toward Riyadh, then that it intercepted a second Houthi drone aimed at Riyadh, and later that it destroyed a Houthi drone over the southern region. Khaleej Times put Sunday's total at six drones intercepted. Iran International reported that Saudi air defenses also intercepted a Houthi drone aimed at Riyadh on Saturday. Houthi spokesman Yahya Saree claimed strikes on Farasan Island and Riyadh's financial center on Saturday, threatened Al Faisaliah Tower and Aramco's Riyadh headquarters, and warned airlines that Saudi airspace would not be safe. The coalition told civilians to leave a Yemen Petroleum Company station in Sanaa ahead of a military response; this run found no report of that strike (Khaleej Times; Al Jazeera; CBS News; Iran International)."
+    },
+    {
+      "label": "Iran",
+      "text": "INSS reported that an Iranian relay account described fighter jets over Bandar Abbas, missile launches from Qeshm and Jask, and a blast in Jask on Saturday evening, and that neither CENTCOM nor Iran had confirmed any strikes. This run found no official US announcement of strikes on Iran in the window. Defense Secretary Pete Hegseth said US operations guarantee Iran will never have a nuclear weapon, and IRGC deputy commander Mostafa Izadi said Iran would retaliate against any new attack even on distant shores (INSS; Khaleej Times; Iran International)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The Yemeni government said it carried out eight strikes on the Houthis in Taiz. No independent source has verified this (Khaleej Times)."
+    },
+    {
+      "label": null,
+      "text": "JINSA's latest count remains at least 718 Iranian missiles and drones launched since July 7, as of Dec 4 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "IRGC tanker claim",
+      "text": "The IRGC navy said on Iranian state TV on Saturday that explosions and intense fires struck five \"violating\" oil tankers while they transferred cargo ship to ship to supertankers in the eastern part of the strait. It did not say what caused the blasts and named no ships. State TV aired footage that appears to show parts of tankers on fire, which AP could not verify. Al Jazeera's live blog summary put the number at six (AFP, via Times of Israel; Middle East Eye; Al Jazeera)."
+    },
+    {
+      "label": "Khor Fakkan",
+      "text": "UKMTO said on Sunday that an unknown projectile struck a tanker at anchor 13 nautical miles east of Khor Fakkan, that all crew are safe, that there is no environmental impact, and that authorities are investigating. It gave no name or flag (Reuters, via Arab News)."
+    },
+    {
+      "label": "Saturday morning",
+      "text": "UKMTO issued three warnings on Saturday morning, before this window: a tanker hit by a projectile 18 nautical miles east of Fujairah (India's Desh Viraat, covered yesterday), a tanker at anchor struck 15 nautical miles east of Dibba, and a tanker at anchor about 10 nautical miles east of Fujairah whose condition is unknown. The Sunday Guardian reported no confirmation that these ships are among the five the IRGC described (INSS; Sunday Guardian)."
+    },
+    {
+      "label": "Sea drone claim",
+      "text": "The IRGC said it captured a Saronic Corsair unmanned surface vessel on Friday night during the F-16 pilot rescue and guided it to Iran. CBS News said the US has made no mention of losing a sea drone (CBS News)."
+    },
+    {
+      "label": "IMO",
+      "text": "gCaptain reported that the IMO's incident register, updated Dec 3, lists 151 confirmed incidents since Feb 28 and 26 seafarer deaths (gCaptain)."
+    },
+    {
+      "label": "Oil",
+      "text": "CIA Director John Ratcliffe said on Saturday that Iran will have no oil left to export by the end of December, and that President Trump is exercising strategic patience. Iran International, citing Bloomberg, said Iranian crude held on tankers in Southeast Asian waters has fallen to nearly zero. The latest Brent close in the chart data is $98.28 on Dec 1 (US EIA) (CBS News; Iran International)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Shipping",
+      "text": "UKMTO said all crew on the tanker off Khor Fakkan are safe. The IRGC gave no casualty figures for its five-tanker claim."
+    },
+    {
+      "label": "Iran",
+      "text": "Fars, via Iran International, said an IRGC sapper died on Saturday night of burns he suffered while clearing unexploded ordnance."
+    },
+    {
+      "label": null,
+      "text": "This run found no other new casualty reports in the window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Doha Forum",
+      "text": "Foreign Minister Abbas Araghchi said Iran is prepared for both war and peace and that the choice is up to the US. He met Saudi Foreign Minister Prince Faisal bin Farhan, and Iran's foreign ministry said both sides stressed using every available means to prevent wider insecurity. He also met UN Secretary-General Antonio Guterres, who called for enrichment at treaty levels and full freedom of movement through Hormuz. Qatar's prime minister said mediation faces many challenges and sometimes stalls (Reuters, via ABC News; AFP, via Times of Israel; AP and UN, via CBS News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Araghchi said on Sunday that no one can tell Iran not to defend itself and that US bases are legitimate targets. Foreign ministry spokesman Esmaeil Baqaei rejected the UK intelligence chief's remark that Iran has held the Strait of Hormuz hostage (Khaleej Times)."
+    },
+    {
+      "label": "United States",
+      "text": "Ratcliffe told the Reagan National Defense Forum that the IRGC effectively runs Iran, and CBS News reported him saying Trump does not need to strike a deal (CBS News; Iran International)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: no new row; latest is 718 (JINSA, Dec 4). This run could not fetch jinsa.org or its PDFs, and searches for December updates showed nothing newer than Dec 3-4.",
+    "Ship incidents: no new row; latest is 150 (IMO, Dec 3). gCaptain cites 151 from the same Dec 3 register update; the file already has a Dec 3 row, so this run added nothing.",
+    "Casualties: no newer JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Times of Israel (AFP)",
+      "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz as Araghchi meets Saudi FM",
+      "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "IRGC says five tankers using 'unauthorised route' catch fire in Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    },
+    {
+      "outlet": "Arab News (Reuters)",
+      "title": "Unknown projectile strikes tanker off Khor Fakkan, UAE",
+      "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+    },
+    {
+      "outlet": "The Sunday Guardian",
+      "title": "US-Israel-Iran War Latest Live Updates: Iran Claims Five Oil Tankers Caught Fire In Strait Of Hormuz, UKMTO Reports Three Ships Struck",
+      "url": "https://sundayguardianlive.com/world/us-israel-iran-war-latest-live-updates-iran-claims-five-oil-tankers-caught-fire-in-strait-of-hormuz-after-allegedly-violating-blockade-ukmto-reports-three-ships-struck-332110/"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Initial indications F-16 went down due to friendly fire, sources say",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Live: CIA chief says IRGC effectively runs Iran, could remove Khamenei",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "US-Israel-Iran war live updates, December 6, 2026",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-6-2026"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    {
+      "outlet": "INSS",
+      "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+      "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/"
+    },
+    {
+      "outlet": "gCaptain",
+      "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
+      "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
+    }
+  ]
+}
