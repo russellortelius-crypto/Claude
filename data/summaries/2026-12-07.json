@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-07",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 7, 2026",
+  "window": "6:00 AM PT Dec 6 to 6:00 AM PT Dec 7, 2026",
+  "generated_at": "2026-12-07T06:25:00-08:00",
+  "top_line": "US Central Command said a US military aircraft used precision munitions on Sunday to disable the Angola-flagged tanker Fogas in the Gulf of Oman after its crew repeatedly ignored US orders while trying to run the blockade of Iran, and reported no crew injuries. CENTCOM also said its preliminary assessment is that the F-16 pilot ejected on Dec 4 because another US aircraft targeted the jet by mistake, and UKMTO reported a new incident involving an LPG tanker and military forces off Sohar, Oman. A Houthi drone struck Riyadh's Al Faisaliah Tower on Sunday evening, and Saudi authorities said it caused limited damage and no injuries.\n\nIran's army, in a statement Mehr carried, said late Sunday that its air defenses used electronic warfare to bring down a US MQM-170 drone south of Qeshm Island, while the IRGC said earlier that day that it had seized an MQM-170 intact; this run found no comment from CENTCOM or any other US official on either claim. On the F-16, CENTCOM's finding broadly matches the Iranian military's claim that another US jet brought it down, but CENTCOM has not said that a missile hit the jet, as Iran claims.",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The Saudi-led coalition said on Sunday that it intercepted and destroyed a Houthi drone aimed at the Riyadh region, and Gulf News reported that it also destroyed two Houthi drones headed for the southern region. A Houthi drone struck Al Faisaliah Tower in Riyadh on Sunday evening; Saudi authorities said it caused limited damage and no injuries. Houthi spokesman Yahya Saree called it a precise strike and a response to Saudi strikes in Yemen. The coalition also reported a hit on a power plant on Farasan Island, with no injuries. Bahrain's foreign ministry condemned the attack on the tower (Anadolu; Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Iran's army said late Sunday that its air defenses downed a US MQM-170 drone south of Qeshm Island using electronic warfare and that the drone sank. Earlier on Sunday, the IRGC said its naval forces took control of an MQM-170 south of Qeshm and landed it intact. The two Iranian accounts differ, and no US source has commented on either. Tasnim said Iran has upgraded its Paveh cruise missile to share data in flight for swarm attacks; no independent source has verified this (Anadolu, via A News; Gulf News)."
+    },
+    {
+      "label": "United States",
+      "text": "CENTCOM said the Dec 4 F-16 incident happened amid multiple IRGC-initiated drone and missile threats toward commercial shipping and US forces in and near Hormuz, but gave no numbers. This run found no US announcement of strikes on Iran in the window (ABC News)."
+    },
+    {
+      "label": null,
+      "text": "JINSA's latest count remains at least 718 Iranian missiles and drones launched since July 7, as of Dec 4 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Fogas",
+      "text": "CENTCOM said a US military aircraft disabled the Angola-flagged tanker M/T Fogas with precision munitions in the Gulf of Oman on Sunday, after the ship left an Iranian port and its crew ignored repeated US directions and tried several times to evade US forces. CENTCOM reported no crew injuries and said that since July US forces have redirected 166 commercial vessels and disabled seven. No non-US source has commented (CENTCOM, via Stars and Stripes and ABC News)."
+    },
+    {
+      "label": "Sohar",
+      "text": "UKMTO said that, according to military authorities, an LPG tanker and military forces were involved in a maritime security incident off Sohar, Oman, at 1600 UTC on Sunday. UKMTO reported no casualties, said damage and environmental impact were unknown, and named no ship. UKMTO counts six incidents involving tankers in the region since Friday, five of them classified as attacks (ANI; ABC News)."
+    },
+    {
+      "label": "Iranian mine claim",
+      "text": "Iran's navy said on Sunday, via state media, that a \"rogue\" tanker entered a restricted area east of the strait with its tracking system off, hit a naval mine and caught fire. Iran named no ship, flag or crew, and no non-Iranian source has confirmed it (Marine Insight; Gulf News)."
+    },
+    {
+      "label": "Khor Fakkan",
+      "text": "Marine Insight, citing UKMTO, said the unknown projectile struck the tanker at anchor 13 nautical miles east of Khor Fakkan, covered yesterday, at 0556 UTC on Sunday. No seafarers were hurt, and UKMTO has not named the ship or the attacker (Marine Insight)."
+    },
+    {
+      "label": "Oil",
+      "text": "Reuters, via Gulf News, said oil prices fell for a third session on Monday, with Brent at $91.60. The latest Brent close in the chart data is $98.28 on Dec 1 (US EIA) (Gulf News)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": null,
+      "text": "CENTCOM reported no crew injuries on the Fogas, UKMTO reported no casualties off Sohar, and Saudi authorities reported no injuries at Al Faisaliah Tower or on Farasan Island. CENTCOM said the F-16 pilot remains in good condition. This run found no other new casualty reports in the window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi told Al Araby TV on Sunday that the ball is entirely in the US court on safe shipping through Hormuz, that there is no trust, and that diplomacy is not closed. Spokesman Esmaeil Baqaei said at his weekly briefing on Monday that Iran's proposal to reopen Hormuz stays on the table if the US lifts oil sanctions, unfreezes assets, ends the blockade and stops the war on all fronts. He condemned new US sanctions, called the blockade a crime against humanity, said Iran would not take credit for the F-16, and said a change of government in Israel makes no difference to Iran. Deputy Foreign Minister Saeed Khatibzadeh told the Doha Forum that Iran has had no US reply to a peace proposal it sent with help from Qatar and Pakistan (ABC News; Gulf News)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Tasnim reported that Araghchi will visit Baghdad and the Kurdistan Region on Tuesday (LaPresse; Gulf News)."
+    },
+    {
+      "label": "Region",
+      "text": "UAE diplomatic adviser Anwar Gargash called for dialogue and rejected threats against Gulf states. Turkish Foreign Minister Hakan Fidan said Turkey has given Saudi Arabia air defense support, without details (Gulf News)."
+    },
+    {
+      "label": "Israel",
+      "text": "Gadi Eisenkot's Yashar party said he would support a joint Israeli-US military operation against Iran (Gulf News)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: no new row; latest is 718 (JINSA, Dec 4). jinsa.org lists no update newer than Dec 4, and the Dec 3-4 PDF confirms 718.",
+    "Ship incidents: no new row; latest is 150 (IMO, Dec 3). This run could not open the IMO incidents page, and Al Jazeera's figure of 150 dates from Dec 2, older than the file's latest row.",
+    "Casualties: no newer JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: CENTCOM says it disabled commercial tanker 'trying to violate the naval blockade against Iran'",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+      "outlet": "Stars and Stripes",
+      "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
+    },
+    {
+      "outlet": "ANI, via WebIndia123",
+      "title": "UKMTO reports maritime incident involving LPG tanker off Oman coast",
+      "url": "https://news.webindia123.com/news/Articles/World/20261207/4529248.html"
+    },
+    {
+      "outlet": "A News (Anadolu)",
+      "title": "Iranian army says it downed US drone near Strait of Hormuz",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/07/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+    },
+    {
+      "outlet": "Anadolu Agency",
+      "title": "Saudi-led coalition says it intercepted Houthi drone targeting Riyadh region",
+      "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Houthis strike Riyadh tower; US F-16 downed near Hormuz in friendly fire",
+      "url": "https://gulfnews.com/uae/middle-east-war-houthis-strike-riyadh-tower-as-regional-tensions-rise-2-1.500773622"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East conflict: 10 key developments for UAE residents this evening (December 6, 2026)",
+      "url": "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
+    },
+    {
+      "outlet": "Marine Insight",
+      "title": "Iran's Navy Reports Tanker Hit Naval Mine And Caught Fire After Ignoring Hormuz Warnings",
+      "url": "https://www.marineinsight.com/tanker-naval-mine-fire-strait-of-hormuz-iran/"
+    },
+    {
+      "outlet": "Marine Insight",
+      "title": "Tanker At Anchor Hit By Unknown Projectile Off UAE's Khor Fakkan Days After Fujairah Attacks",
+      "url": "https://www.marineinsight.com/tanker-hit-unknown-projectile-khor-fakkan-uae/"
+    },
+    {
+      "outlet": "LaPresse",
+      "title": "Iran: Araghchi in Iraq tomorrow for talks",
+      "url": "https://uk.lapresse.it/world-en/2026/12/07/iran-araghchi-in-iraq-tomorrow-for-talks/"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: 12/4/26",
+      "url": "https://jinsa.org/jinsa_report/iran-war-update-12-4-26/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war"
+    }
+  ]
+}
