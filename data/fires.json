@@ -2378,5 +2378,12 @@
     "outside_flares": 73,
     "last_year_outside_flares": 32,
     "source": "NASA FIRMS, VIIRS NOAA20 active fire detections (NRT)"
+  },
+  {
+    "date": "2026-12-07",
+    "detections": 542,
+    "outside_flares": 113,
+    "last_year_outside_flares": 19,
+    "source": "NASA FIRMS, VIIRS NOAA20 active fire detections (NRT)"
   }
 ]
