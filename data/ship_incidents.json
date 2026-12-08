@@ -52,5 +52,11 @@
     "confirmed_incidents": 150,
     "seafarer_deaths": 26,
     "source": "IMO figures cited by UN Secretary-General Antonio Guterres at the Security Council, Dec 3, 2026 (The National)"
+  },
+  {
+    "date": "2026-12-03",
+    "confirmed_incidents": 151,
+    "seafarer_deaths": 26,
+    "source": "IMO incident register updated Dec 3, via gCaptain (Dec 3, 2026); correction to the 150 cited at the Security Council"
   }
 ]
