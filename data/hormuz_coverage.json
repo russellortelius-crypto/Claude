@@ -1870,5 +1870,23 @@
     "articles": 20,
     "all_articles": 4943,
     "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-06",
+    "articles": 11,
+    "all_articles": 3299,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-07",
+    "articles": 8,
+    "all_articles": 2896,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-08",
+    "articles": 16,
+    "all_articles": 3965,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
   }
 ]
