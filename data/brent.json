@@ -1163,5 +1163,30 @@
     "date": "2026-12-01",
     "price_usd": 98.28,
     "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
+  },
+  {
+    "date": "2026-12-02",
+    "price_usd": 101.81,
+    "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
+  },
+  {
+    "date": "2026-12-03",
+    "price_usd": 99.52,
+    "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
+  },
+  {
+    "date": "2026-12-04",
+    "price_usd": 96.89,
+    "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
+  },
+  {
+    "date": "2026-12-07",
+    "price_usd": 95.19,
+    "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
+  },
+  {
+    "date": "2026-12-08",
+    "price_usd": 101.36,
+    "source": "US EIA, Europe Brent spot price FOB (RBRTE)"
   }
 ]
