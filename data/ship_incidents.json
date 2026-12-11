@@ -58,5 +58,11 @@
     "confirmed_incidents": 151,
     "seafarer_deaths": 26,
     "source": "IMO incident register updated Dec 3, via gCaptain (Dec 3, 2026); correction to the 150 cited at the Security Council"
+  },
+  {
+    "date": "2026-12-07",
+    "confirmed_incidents": 154,
+    "seafarer_deaths": 26,
+    "source": "IMO figures updated Dec 7, via Cyprus Mail (Dec 8, 2026)"
   }
 ]
