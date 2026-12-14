@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-14",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 14, 2026",
+  "window": "6:00 AM PT Dec 13 to 6:00 AM PT Dec 14, 2026",
+  "generated_at": "2026-12-14T06:05:00-08:00",
+  "top_line": "The IRGC said, in a statement on Iranian state media, that its missile and drone strikes early Monday destroyed a communications center that guides US drones at Kuwait's Ali Al Salem Air Base. The IRGC also said five tankers struck naval mines in the Strait of Hormuz on Sunday, raising its count from three earlier that day. President Trump said after meeting the Saudi defense minister that he might veto a defense bill that restricts operations against Iran, because the US \"may go offensive.\"\n\nKuwait's army said its air defenses intercepted hostile drones overnight, but it did not name their source or report damage, and neither Kuwait nor the US has confirmed the IRGC's claim of a destroyed center. CENTCOM contradicted the mine claim on X, calling it false and saying no ship has ever hit a mine in the strait's recognized traffic lanes. The Joint Maritime Information Center (JMIC) said Iran's mine claims remain unconfirmed, and it counted four tankers struck in the strait since Dec 1.",
+  "launches_and_strikes": [
+    {
+      "label": "Kuwait",
+      "text": "The IRGC Aerospace Force said it carried out heavy missile and drone strikes on Ali Al Salem Air Base early Monday, Kuwait time, and destroyed a center it said guides US drones that support \"oil smuggling\" in the Strait of Hormuz. DroneXL said the IRGC called the attack retaliation for a US strike on a telecom tower on Hengam Island. Kuwait's General Staff said on X that its air defenses were responding to hostile drone threats and that explosions heard in the country came from interceptions. It gave no number of drones, no source and no damage. Arab Times and Khaama Press said Kuwaiti and US officials have not confirmed any damage at the base (Arab Times; Khaama Press; DroneXL; ABC News)."
+    },
+    {
+      "label": "Other IRGC claims",
+      "text": "Iranian media said the IRGC shot down a US MQ-1 drone south of Qeshm Island and captured an MQM-170 target drone near Hengam Island. This run found no US response to either claim (DroneXL, citing Anadolu, IRIB and Tasnim)."
+    },
+    {
+      "label": "Houthis and Marib",
+      "text": "Yemen's government armed forces said the Houthis fired four ballistic missiles at Marib, after an earlier two-missile attack, and called the city crowded with civilians and displaced people. The statement gave no casualties, damage or interception figures (Sabq; Town Press)."
+    },
+    {
+      "label": "Saudi-led strikes in Yemen",
+      "text": "Houthi military spokesman Yahya Saree said on Sunday that the Saudi-led coalition carried out 133 air attacks in Yemen in 24 hours, on Sanaa and eight governorates. No independent source has confirmed the figure (Middle East Eye)."
+    },
+    {
+      "label": "Counts",
+      "text": "No source in the window gave a count of Iranian missiles and drones launched or intercepted. The latest JINSA count in the chart data is at least 746 Iranian missiles and drones launched since July 7, as of Dec 9 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "IRGC mine claim",
+      "text": "The IRGC Navy said five oil tankers struck naval mines and caught fire on Sunday near Ghannam Island, Qeshm Island and other parts of the strait. It named no ships, flags or crews. IRGC spokesman Hossein Mohebbi mocked CENTCOM's denial on X (Middle East Eye; Gulf News; GSM Global News)."
+    },
+    {
+      "label": "CENTCOM and JMIC",
+      "text": "CENTCOM said on X on Sunday that the claim was false, that no ship has ever hit a sea mine in the strait's internationally recognized traffic lanes, and that US forces cleared all primary transit routes of mines earlier this year. In its latest threat assessment, covering March 1 to Dec 13, the JMIC said Iran's mine claims remain unconfirmed by official or national authorities, and it counted four tankers struck in the strait since Dec 1 (Middle East Eye; GSM Global News)."
+    },
+    {
+      "label": "IMO count",
+      "text": "This run could not open the IMO's pages and found no newer dated IMO count, so the chart stays at 154 confirmed incidents and 26 seafarer deaths as of Dec 7."
+    },
+    {
+      "label": "Oil",
+      "text": "The latest Brent close in the chart data is $101.36 on Dec 8 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Yemen",
+      "text": "Anees al-Asbahi, spokesman for the Houthi-run Health Ministry, said an airstrike early Sunday on a house in Sahar district, Saada province, killed at least nine people, including six children. He said a second strike, on a cement factory in Bajil district, Hodeidah, killed at least two and wounded two, and he blamed Saudi Arabia for both. AP could not verify the claims, and Saudi authorities did not respond (AP)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "Neither Kuwait's army nor the IRGC reported casualties from the overnight attack, and Kuwait's army reported no damage."
+    },
+    {
+      "label": null,
+      "text": "The IRGC's mine claim gave no casualty figures, and the Marib statement gave none."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "After a meeting in Florida with Saudi Defense Minister Prince Khalid bin Salman, President Trump said he might veto the defense authorization bill if Congress restricts operations against Iran, saying \"we may go offensive and just finish it all up.\" He called the war one that is almost impossible to lose (ABC News; Town Press)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "Kuwait's Foreign Ministry called the attack a violation of its sovereignty and a dangerous escalation, according to AP as reported by DroneXL (DroneXL)."
+    },
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi met Libya's acting foreign minister, Taher al-Baour, in Tripoli on Sunday and said there is no military solution to the dispute. Al-Baour backed mediation by Qatar and Pakistan and offered Libya as a venue for consultations. Neither the US nor Iran has announced a date, participants or terms for renewed talks (Town Press; AP; Al Jazeera)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: no new row; latest is 746 (JINSA, Dec 9). This run could not open jinsa.org or its PDFs, so it could not check for updates after Dec 9.",
+    "Ship incidents: no new row; latest is 154 (IMO, Dec 7). This run could not open the IMO's pages and found no newer dated IMO count.",
+    "Casualties: unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Arab Times",
+      "title": "IRGC Claims Attack On US Drone Control Center at Kuwait Air Base - Claim Unverified",
+      "url": "https://www.arabtimesonline.com/news/irgc-claims-attack-on-us-drone-control-center-at-kuwait-air-base-claim-unverified/"
+    },
+    {
+      "outlet": "Khaama Press",
+      "title": "Iran's IRGC Claims Attack on US Drone Command Centre at Kuwait Air Base",
+      "url": "https://www.khaama.com/irans-irgc-claims-attack-on-us-drone-command-centre-at-kuwait-air-base/"
+    },
+    {
+      "outlet": "DroneXL",
+      "title": "Iran Claims It Destroyed a US Drone Command Center in Kuwait",
+      "url": "https://dronexl.co/2026/12/14/irgc-claims-kuwait-ali-al-salem-drone-command-center/"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Kuwait's army reports fresh drone attacks",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "Follow-Up: CENTCOM Rejects Claim That Five Tankers Hit Mines in the Strait of Hormuz",
+      "url": "https://gsmglobalnews.com/article/d20261213-gap2142-hormuz2.html"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East conflict: What UAE residents need to know today (Dec. 14, 2026)",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-need-to-know-today-dec-14-2026-1.500782579"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+    },
+    {
+      "outlet": "Sabq",
+      "title": "Yemeni Armed Forces: Houthis Again Target Marib With 4 Ballistic Missiles",
+      "url": "https://sabq.org/en/article/yemeni-armed-forces-houthis-again-target-marib-with-4-ballistic-missiles"
+    },
+    {
+      "outlet": "Town Press",
+      "title": "Libya offers a venue for dialogue as Iran rejects US pressure",
+      "url": "https://townpress.co.za/libya-offers-a-venue-for-dialogue-as-iran-rejects-us-pressure/"
+    },
+    {
+      "outlet": "AP (via KPRC Click2Houston)",
+      "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+      "url": "https://www.click2houston.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen"
+    }
+  ]
+}
