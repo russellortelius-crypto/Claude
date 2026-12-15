@@ -64,5 +64,11 @@
     "confirmed_incidents": 154,
     "seafarer_deaths": 26,
     "source": "IMO figures updated Dec 7, via Cyprus Mail (Dec 8, 2026)"
+  },
+  {
+    "date": "2026-12-11",
+    "confirmed_incidents": 157,
+    "seafarer_deaths": 27,
+    "source": "IMO figures as of Dec 11, via Engine (incidents) and Splash247 (incidents and deaths), Dec 14, 2026"
   }
 ]

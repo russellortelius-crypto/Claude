@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-15",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 15, 2026",
+  "window": "6:00 AM PT Dec 14 to 6:00 AM PT Dec 15, 2026",
+  "generated_at": "2026-12-15T06:11:08-08:00",
+  "top_line": "Unknown projectiles struck two tankers in the Strait of Hormuz within minutes of each other on Monday, UKMTO said: an outbound LNG tanker west of Khasab, Oman, whose engine room caught fire, and a second tanker that sailed on without significant damage. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told state TV on Monday that Iran's General Staff has ordered its forces to start breaking the US naval blockade, and he threatened strikes on US warships that come too close to Iranian vessels. The IRGC Navy said on Tuesday that two more tankers struck naval mines overnight and caught fire.\n\nGulf News reported no immediate US response to Rezaei's claim and no such attack on a US ship as of Tuesday. No non-Iranian source has confirmed the IRGC Navy's new mine claim: CENTCOM called Sunday's claim of five mined tankers false, but this run found no CENTCOM comment on the claims since then. The Saudi-led coalition said it destroyed a Houthi ballistic missile fired at Riyadh early Tuesday and intercepted six Houthi drones, three bound for the Riyadh region and three for western Saudi Arabia.",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "JINSA raised its count to at least 762 Iranian missiles and drones launched since July 7, as of Dec 14, up from 746 as of Dec 9. It put 10 of those on Dec 13 and 14 (JINSA)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "A US official told Fox News on Monday that US forces intercepted every drone the IRGC launched at US forces in Kuwait in recent hours, and that the IRGC's damage claims are false. The IRGC had said its attack on Ali Al Salem Air Base at dawn on Monday destroyed a communications center for US drones. JINSA called it the first reported Iranian attack on Kuwait since November (Fox News; JINSA)."
+    },
+    {
+      "label": "Blockade order",
+      "text": "Rezaei said the General Staff issued \"the first order to break the blockade.\" He said Iran will strike US vessels that come closer than a certain distance to control Iranian ships, but he did not give the distance. He also threatened bases in any country that US or Israeli aircraft use to attack Iran (Al Arabiya, citing Reuters; Euronews; Gulf News)."
+    },
+    {
+      "label": "Houthi attacks on Saudi Arabia",
+      "text": "Coalition spokesman Turki al-Maliki said Saudi air defenses destroyed a ballistic missile fired toward Riyadh early Tuesday and later intercepted six drones. He did not say whether the interceptions caused damage or casualties. On Monday the coalition said it stopped a drone attack on a civilian site in Riyadh, and two residents told AP they heard explosions in the Al Olaya neighborhood (AP; AFP via Dhaka Tribune; Shafaq News)."
+    },
+    {
+      "label": "Saudi-led strikes in Yemen",
+      "text": "The coalition reported 54 airstrikes on Houthi sites on the Sabr front in Taiz on Monday. Houthi spokesman Yahya Saree claimed a higher nationwide total of 174 airstrikes and missile attacks in 24 hours. No independent source has confirmed either figure (Al Jazeera; Shafaq News)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "LNG tanker",
+      "text": "UKMTO said an unknown projectile hit an outbound LNG tanker 11 nautical miles west of Khasab at 17:00 UTC on Monday and started an engine room fire. All crew are safe. UKMTO did not name the ship. Qatar's Nakilat said an unidentified object hit its vessel Al Kharsaah in the strait on Monday, causing damage but no injuries (Reuters via Arab News; Defcon Level)."
+    },
+    {
+      "label": "Second tanker",
+      "text": "UKMTO said an unknown projectile struck a second tanker in the strait near Khasab at 17:07 UTC on Monday. The crew is accounted for, and the ship continued under its own power (investingLive; Defcon Level; AP)."
+    },
+    {
+      "label": "Earlier strike",
+      "text": "Just before this window, at 00:05 UTC on Monday (4:05 PM PT on Sunday), an unknown projectile hit the starboard side of an outbound tanker 11 nautical miles northeast of Limah, Oman, and started a fire. UKMTO reported no casualties. Yesterday's summary did not include this strike (UKMTO)."
+    },
+    {
+      "label": "Iranian mine claims",
+      "text": "Iran's navy said on Monday that three more tankers hit mines east of the strait, which brought Iran's claimed total to eight over Sunday and Monday. The IRGC Navy then claimed two more overnight into Tuesday. The reports this run read name none of the ships. UKMTO attributed the strikes it reported on Monday to projectiles, not mines (Al Jazeera; Reuters via Deccan Herald)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO had confirmed 157 incidents and 27 seafarer deaths as of Dec 11, up from 154 and 26 as of Dec 7. UANI's Dec 14 update cites 160 incidents but gives no as-of date, so the chart stays at 157 (Engine; Splash247; UANI)."
+    },
+    {
+      "label": "Gulf of Aden approaches",
+      "text": "UKMTO said on Tuesday that an unidentified small craft approached a bulk carrier about 98 nautical miles south of Nishtun, Yemen. The crew took refuge in a secure compartment, and UKMTO reported no casualties or damage (Shafaq News)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent futures fell 1.2% to $83.80 by 11:29 AM UK time on Tuesday, near their lowest since early August, as traders weighed a forecast 2027 supply surplus against the tanker attacks. The chart uses a different series, the EIA spot price, and its latest figure is $101.36 on Dec 8 (Invezz; US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Hormuz",
+      "text": "The Indian Embassy in Muscat said two Indian sailors remain missing after an incident on Sunday involving the livestock carrier MSV Emirates 5 off Khasab. Rescuers saved six of the 11 crew, and three injured crew are out of danger. AP, citing the embassy, said a missile hit the vessel. UKMTO and the ship's owner reported no injuries in Monday's two tanker strikes (AP; Gulf News; Reuters via Arab News)."
+    },
+    {
+      "label": "Taiz, Yemen",
+      "text": "Anees al-Asbahi, spokesman for the Houthi-run Health Ministry, said an airstrike on a house in Sabir al-Mawadim district early Tuesday killed three children and a man and wounded nine people. He blamed Saudi Arabia, which did not immediately comment (AP)."
+    },
+    {
+      "label": "Hodeidah, Yemen",
+      "text": "The Houthi-run Health Ministry said a Saudi airstrike hit a hospital on Monday, killing seven people and injuring nine. This run found no independent confirmation (JINSA)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "No source in the window reported casualties from Monday's attack."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "At the G20 summit in Doral, Florida, on Monday, President Trump said \"sometimes you have to go to war to end a war\" and that Iran cannot have a nuclear weapon. He also said he wants a deal with Tehran (Jerusalem Post; Fox News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Rezaei said Tehran is \"no longer optimistic\" about talks and that he has not answered a late-October letter from Vice President Vance. According to Israel's KAN, he said negotiations will not resume and the strait will not reopen unless Washington accepts Iran's conditions (Fox News; Factioz; All Israel News)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "Kuwait's Foreign Ministry condemned \"repeated, heinous Iranian attacks.\" Saudi Arabia, the UAE, Jordan and the Gulf Cooperation Council also condemned the attack on Kuwait (Fox News)."
+    },
+    {
+      "label": "United Kingdom",
+      "text": "Defence Secretary Wes Streeting said in Abu Dhabi that London takes reports of Iranian chemical weapons \"very seriously\" and urged Iran to negotiate. He gave no evidence, and Iran denies the reports (Gulf News)."
+    },
+    {
+      "label": "Houthis",
+      "text": "Saree called Jeddah port a \"legitimate target\" on Monday and urged workers and ships to leave at once, citing Saudi strikes on Yemen's Ras Isa port (Middle East Monitor)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: 746 to 762 (JINSA, Dec 14). JINSA also published a Dec 11 update, but this run could not open the PDF, so the chart has no row for that date.",
+    "Ship incidents: 154 to 157 confirmed incidents, and 26 to 27 seafarer deaths (IMO, Dec 11, via Engine and Splash247).",
+    "Casualties: JINSA's Dec 12-14 update has no casualty table; unchanged."
+  ],
+  "sources": [
+    {"outlet": "JINSA", "title": "Iran War Update: December 12-14, 2026", "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.14.26.pdf"},
+    {"outlet": "Reuters (via Arab News)", "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says", "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"},
+    {"outlet": "Reuters (via Deccan Herald)", "title": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines in Strait of Hormuz", "url": "https://www.deccanherald.com/world/west-asia/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines-in-strait-of-hormuz-4254909"},
+    {"outlet": "Defcon Level", "title": "Projectiles Strike Two Tankers in Strait of Hormuz Near Khasab", "url": "https://www.defconlevel.com/alert/2026-12-15-projectiles-strike-two-tankers-in-strait-of-hormuz-near-khasab"},
+    {"outlet": "investingLive", "title": "Another tanker hit in the Strait of Hormuz, but this one keeps sailing", "url": "https://investinglive.com/commodities/another-tanker-hit-in-the-strait-of-hormuz-but-this-one-keeps-sailing/"},
+    {"outlet": "UKMTO", "title": "Warning 241-26 - Attack", "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e"},
+    {"outlet": "AP (via ClickOnDetroit)", "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news", "url": "https://www.clickondetroit.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"},
+    {"outlet": "AFP (via Dhaka Tribune)", "title": "Saudi led coalition says forces intercept 6 drones fired by Houthis", "url": "https://www.dhakatribune.com/world/middle-east/427626/saudi-led-coalition-says-forces-intercept-6-drones"},
+    {"outlet": "Shafaq News", "title": "Saudi Arabia intercepts six Houthi drones, strikes hit Yemen", "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-six-Houthi-drones-strikes-hit-Yemen"},
+    {"outlet": "Al Arabiya English", "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says", "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says"},
+    {"outlet": "Gulf News", "title": "Iran Orders Forces to Break US Naval Blockade in 'First Step': Rezaei", "url": "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"},
+    {"outlet": "Euronews", "title": "Iran threatens US warships as it says blockade-breaking has begun", "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"},
+    {"outlet": "Factioz", "title": "Iran Says Blockade-Breaking Has Begun, Threatens US Warships and Bases as CENTCOM Reports 170 Redirected Vessels", "url": "https://factioz.com/news/iran-says-blockade-breaking-has-begun-threatens-us-warships-and-bases-as-centcom-reports-170-redirected-vessels"},
+    {"outlet": "All Israel News", "title": "Senior Iranian official threatens to strike bases used by US or Israeli aircraft to attack Iran", "url": "https://allisraelnews.com/brief/senior-iranian-official-threatens-to-strike-bases-used-by-us-or-israeli-aircraft-to-attack-iran"},
+    {"outlet": "Fox News (via Yahoo)", "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack", "url": "https://www.yahoo.com/news/us/articles/us-fends-off-iran-strike-222654430.html"},
+    {"outlet": "Al Jazeera", "title": "Iran war live: Rezaei threatens to hit 'any location' used for US attacks", "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"},
+    {"outlet": "Al Jazeera", "title": "Why has Iran struck Kuwait's airbase again?", "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"},
+    {"outlet": "Al Jazeera", "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front", "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front"},
+    {"outlet": "Engine", "title": "Middle East war: Fresh strikes hit ships around Strait of Hormuz", "url": "https://www.engine.online/news/middle-east-war-fresh-strikes-hit-ships-around-strait-of-hormuz-8570"},
+    {"outlet": "Splash247", "title": "No respite for tankers in Hormuz", "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"},
+    {"outlet": "UANI", "title": "Iran Shipping Update - December 14, 2026", "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-14-2026"},
+    {"outlet": "Gulf News", "title": "US-Iran Conflict: Key Updates UAE Residents Should Know Today (Dec. 15, 2026)", "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-15-2026-1.500784089"},
+    {"outlet": "Gulf News", "title": "UK Warns of Iran's Chemical Weapons Threat Amid Escalating Gulf Attacks", "url": "https://gulfnews.com/world/europe/uk-warns-over-iran-chemical-weapons-reports-as-gulf-attacks-escalate-1.500784183"},
+    {"outlet": "Jerusalem Post", "title": "Trump says US reached understanding on F-35s for Turkey, says Iran 'can't have a nuclear weapon'", "url": "https://www.jpost.com/middle-east/article-918185"},
+    {"outlet": "Middle East Monitor", "title": "Houthis call for 'immediate' evacuation of Saudi Arabia's Jeddah port", "url": "https://middleeastmonitor.com/20261214-houthis-call-for-immediate-evacuation-of-saudi-arabias-jeddah-port"},
+    {"outlet": "Invezz", "title": "Oil price today: Brent hits lowest since early August as surplus fears bite", "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"}
+  ]
+}
