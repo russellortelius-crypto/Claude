@@ -70,5 +70,17 @@
     "confirmed_incidents": 157,
     "seafarer_deaths": 27,
     "source": "IMO figures as of Dec 11, via Engine (incidents) and Splash247 (incidents and deaths), Dec 14, 2026"
+  },
+  {
+    "date": "2026-12-14",
+    "confirmed_incidents": 160,
+    "seafarer_deaths": null,
+    "source": "IMO's latest figures, via Cyprus Mail (Dec 16, 2026); UANI also cited 160 on Dec 14"
+  },
+  {
+    "date": "2026-12-15",
+    "confirmed_incidents": 163,
+    "seafarer_deaths": null,
+    "source": "IMO's latest figures, via Cyprus Mail (Dec 16, 2026)"
   }
 ]
