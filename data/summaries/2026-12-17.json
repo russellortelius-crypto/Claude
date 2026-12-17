@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-17",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 17, 2026",
+  "window": "6:00 AM PT Dec 16 to 6:00 AM PT Dec 17, 2026",
+  "generated_at": "2026-12-17T06:10:01-08:00",
+  "top_line": "A Saudi-linked tanker, the Lilac, sank in the Gulf of Aden on Wednesday after an unidentified projectile struck it, according to UKMTO. Djibouti's presidency said rescuers saved 19 of the 26 people aboard and seven are missing; other sources put the missing at four. UKMTO also said projectiles struck two tankers in the Strait of Hormuz, one late on Wednesday and one on Thursday, while the IRGC Navy claimed that four tankers caught fire in the strait on Wednesday and that two more hit naval mines there by Thursday.\n\nNo non-Iranian source has confirmed the IRGC Navy's claims: Reuters could not verify them, and this run found no comment on them from CENTCOM, a shipowner or a flag state. CENTCOM said on Sunday that no ship has ever hit a mine in the internationally recognized lanes. Saudi Arabia said it destroyed two Houthi ballistic missiles fired at its eastern region early Thursday, after a Houthi projectile hit a power plant in Jazan on Wednesday.",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "JINSA raised its count to at least 775 Iranian missiles and drones launched since July 7, as of Dec 16, up from 762 as of Dec 14. It put 17 of those on Dec 14 to 16 (JINSA)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of new Iranian launches at Gulf states' territory, or of US strikes on Iran, in this window. Critical Threats listed nothing significant under US operations as of 2:00 PM ET on Wednesday."
+    },
+    {
+      "label": "Houthi missiles",
+      "text": "Coalition spokesman Maj. Gen. Turki al-Maliki said Saudi air defenses destroyed two ballistic missiles that the Houthis fired at the eastern part of the kingdom early Thursday. He gave no further details (AP)."
+    },
+    {
+      "label": "Jazan power plant",
+      "text": "Al-Maliki said a Houthi projectile hit a power plant in Jazan, in southern Saudi Arabia, on Wednesday, and he warned of a response. The Saudi Energy Ministry said a limited number of customers lost power and nobody was hurt (AP; Gulf News)."
+    },
+    {
+      "label": "Strikes in Yemen",
+      "text": "The Yemeni military said Saudi Arabia carried out 58 airstrikes on Houthi positions on Wednesday. The Houthis' Al Masirah TV reported overnight strikes on a market in Sanaa and on the ports of Hodeidah and Ras Issa. No independent source has confirmed either account (Critical Threats; AP)."
+    },
+    {
+      "label": "US drone claim",
+      "text": "Iran's army said on Thursday that it used electronic warfare to bring down a US MQM-170 drone south of Qeshm Island. IntelliNews said it could not verify the claim, and this run found no US response (IntelliNews; Trend)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Lilac sinking",
+      "text": "UKMTO said the projectile hit the tanker about 33 nautical miles northeast of Djibouti at 13:37 UTC on Wednesday, caused multiple casualties and sank it. The Dominica-flagged Lilac had unloaded at Djibouti and was bound for Fujairah, and Lloyd's List says a company controlled by Saudi Arabia's Bakri Group operates it. Nobody has claimed the attack. Critical Threats assesses that the Houthis probably did it, but Djibouti's finance minister called any speculation premature (gCaptain; AP)."
+    },
+    {
+      "label": "Hormuz strikes",
+      "text": "UKMTO said an unknown projectile struck an outbound tanker in the strait late on Wednesday, at about midnight UAE time, and all crew are safe. It said another projectile hit the starboard side of a tanker at 09:11 UTC on Thursday. It did not name either ship (Gulf News; Iran International)."
+    },
+    {
+      "label": "Hormuz debris",
+      "text": "UKMTO said on Wednesday that debris from unknown projectiles fell on several ships near the strait and caused minor damage (Gulf News)."
+    },
+    {
+      "label": "Iranian claims",
+      "text": "The IRGC Navy said two of the four tankers exploded on Wednesday during ship-to-ship transfers east of the strait and two hit mines in the west. It said Thursday's two were also transferring crude, had switched off their tracking systems and were under US air cover. Iran's regular navy separately claimed that one tanker hit a mine in the east. Neither force named a ship (Reuters via WHBL; The Defense Post)."
+    },
+    {
+      "label": "Iraqi waters",
+      "text": "Drones hit two tankers 7 to 8 km west of Basra's port on Wednesday and set one on fire; both crews evacuated. A drone also targeted a third tanker, carrying Iraqi crude, more than 100 nautical miles offshore. Iraq condemned the attacks and has not said who launched the drones, while Critical Threats assesses that Iran probably did. Yesterday's summary did not include these strikes (Reuters via Jerusalem Post; NewsCord; Critical Threats)."
+    },
+    {
+      "label": "Off Saudi Arabia",
+      "text": "A projectile hit the Hong Kong-flagged supertanker Mulberry 96 nautical miles east of Ras Al Khafji on Wednesday morning and started an engine room fire. Three seafarers are missing. Yesterday's summary did not include this strike (UKMTO via Jerusalem Post; Splash247; The Maritime Executive)."
+    },
+    {
+      "label": "Fujairah, UAE",
+      "text": "Drones damaged the supertankers Ocean Loyalty and Plata Singapore near the Fujairah anchorage on Wednesday. The security firm Marisks said a drone also reportedly hit a third tanker, the Mooni, and started a fire. Sinokor, which manages the two supertankers, did not immediately comment, and this run found no UAE government statement (Splash247; Daily Ittehad)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO register listed 167 confirmed incidents and 27 seafarer deaths on Wednesday, up from 163 incidents as of Dec 15. Its latest entry is dated Dec 14, so it does not yet include Wednesday's attacks (UANI; CTOL Digital)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent futures rose 3.1% to $88.83 by 1314 GMT on Thursday, after a gain of about 3% on Wednesday. The chart uses a different series, the EIA spot price, and its latest figure is $83.33 on Dec 15 (Clash Report, citing Reuters; Business Recorder; US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Lilac",
+      "text": "Djibouti's presidency counts seven missing from 26 aboard, made up of 23 sailors and three security guards. India's shipping minister and the security firm Vanguard put the missing at four; the minister said two are Indian. AP said it is unclear whether the lower count includes the guards. Two survivors are injured (AP; gCaptain)."
+    },
+    {
+      "label": "Other ships",
+      "text": "Three Mulberry crew are missing, and one Ocean Loyalty crew member is injured. Iraqi officials reported no casualties in the strikes off Basra (Splash247; Reuters via Jerusalem Post)."
+    },
+    {
+      "label": "Al-Dhale, Yemen",
+      "text": "The Houthi-run health ministry raised its toll from a claimed Saudi strike on tents to 15 dead, including nine children and five women. AFP could not verify it, and yesterday's summary noted that three residents told Reuters there were no airstrikes (Gulf News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran on talks",
+      "text": "President Masoud Pezeshkian said on Wednesday that Iran is ready for dialogue with the US but \"will never bow to them\" (Gulf News; Daily Times)."
+    },
+    {
+      "label": "Iran on the strait",
+      "text": "The IRGC Navy declared a \"new phase\" of management and control of the strait on Wednesday. Army spokesman Mohammad Akraminia said on Thursday that shipowners must coordinate with Iran's armed forces and get a permit from its Persian Gulf Strait Authority (Reuters via WHBL)."
+    },
+    {
+      "label": "Iran on the blockade",
+      "text": "Foreign Ministry spokesman Esmaeil Baghaei said any party that helps the US blockade will bear direct responsibility (Daily Beirut)."
+    },
+    {
+      "label": "United States",
+      "text": "Treasury Secretary Scott Bessent said on Wednesday that Iran's \"regime is dead, but now they know it\" and urged allies to act. President Trump told Reuters that China's Xi Jinping would like the war to end and does not want Iran to have a nuclear weapon (Gulf News; Al Jazeera)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran negotiations. Critical Threats listed nothing significant on them on Wednesday."
+    }
+  ],
+  "chart_updates": [
+    "Launches: 762 to 775 (JINSA, Dec 16).",
+    "Ship incidents: 163 to 167 confirmed incidents, with 27 seafarer deaths (IMO register as read on Dec 16, via UANI and CTOL Digital). This run could not open the IMO's own page.",
+    "Casualties: JINSA's Dec 15-16 update has no casualty table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "AP (via News4JAX)",
+      "title": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news",
+      "url": "https://www.news4jax.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/"
+    },
+    {
+      "outlet": "AP (via WSB-TV)",
+      "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+      "url": "https://www.wsbtv.com/news/business/saudi-linked-oil/ZK3QVR3EJY3G5FXRDGH5ELKWT4/"
+    },
+    {
+      "outlet": "gCaptain",
+      "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+    },
+    {
+      "outlet": "Splash247",
+      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
+      "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/"
+    },
+    {
+      "outlet": "The Maritime Executive",
+      "title": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
+      "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+    },
+    {
+      "outlet": "Reuters (via WHBL)",
+      "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+      "url": "https://whbl.com/2026/12/17/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/"
+    },
+    {
+      "outlet": "The Defense Post",
+      "title": "Iran's Guards Declare New Phase of Control Over Hormuz Shipping",
+      "url": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/"
+    },
+    {
+      "outlet": "Reuters (via Jerusalem Post)",
+      "title": "Drones strike two oil tankers near Iraq's Basra port, setting one ablaze as crews evacuate",
+      "url": "https://www.jpost.com/middle-east/article-918429"
+    },
+    {
+      "outlet": "NewsCord",
+      "title": "Unidentified Drones Target Three Oil Tankers Near Iraq",
+      "url": "https://newscord.org/article/unidentified-drones-target-three-oil-tankers-near-iraq--Story_20261216_15ca8975"
+    },
+    {
+      "outlet": "Daily Ittehad",
+      "title": "Drones attack three tankers near UAE's Fujairah port",
+      "url": "https://dailyittehad.com.pk/news/2026/12/17/drones-attack-three-tankers-near-uaes-fujairah-port"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Saudi Arabia intercepts two Houthi ballistic missiles as drones hit tankers off Iraq",
+      "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Iran renews Hormuz threats as Iraq moves against Tehran-backed militia",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+      "outlet": "Critical Threats",
+      "title": "Iran Update, December 16, 2026",
+      "url": "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 15-16, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf"
+    },
+    {
+      "outlet": "UANI",
+      "title": "Iran Shipping Update - December 16, 2026",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-16-2026"
+    },
+    {
+      "outlet": "CTOL Digital",
+      "title": "Oil jumps over 3% as tanker attacks reach the transfer hubs keeping Gulf crude moving",
+      "url": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/"
+    },
+    {
+      "outlet": "IntelliNews",
+      "title": "Iran's army says it shot down US MQM-170 drone near Qeshm",
+      "url": "https://www.intellinews.com/irans-army-says-it-shot-down-us-mqm-170-drone-near-qeshm/"
+    },
+    {
+      "outlet": "Trend",
+      "title": "Iran says army neutralizes US MQM-170 drone near Qeshm Island",
+      "url": "https://www.trend.az/iran/4259065.html"
+    },
+    {
+      "outlet": "Daily Times",
+      "title": "Pezeshkian says Iran ready for talks, but will not bow to pressure",
+      "url": "https://dailytimes.com.pk/1597297/pezeshkian-says-iran-ready-for-talks-but-will-not-bow-to-pressure/"
+    },
+    {
+      "outlet": "Daily Beirut",
+      "title": "Iran Warns 'Participants' in US Blockade; Announces 'New Phase' of Hormuz Navigation Management",
+      "url": "https://dailybeirut.com/en/world/iran-warns-participants-us-blockade-announces-new-phase-hormuz-navigation-manage/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+    },
+    {
+      "outlet": "Clash Report",
+      "title": "Iran Says Tankers Hit Mines as Hormuz Ban on Israeli-Port Ships Nears",
+      "url": "https://clashreport.com/world/articles/iran-hormuz-israeli-ports-ban-tankers-mines-gyrdrhsnr85"
+    },
+    {
+      "outlet": "Reuters (via Business Recorder)",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns"
+    }
+  ]
+}
