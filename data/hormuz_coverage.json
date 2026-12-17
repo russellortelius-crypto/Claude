@@ -1910,7 +1910,25 @@
   {
     "date": "2026-12-13",
     "articles": 8,
-    "all_articles": 1460,
+    "all_articles": 3494,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-14",
+    "articles": 11,
+    "all_articles": 2812,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-15",
+    "articles": 8,
+    "all_articles": 3080,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-16",
+    "articles": 8,
+    "all_articles": 8983,
     "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
   }
 ]
