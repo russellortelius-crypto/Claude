@@ -88,5 +88,11 @@
     "confirmed_incidents": 167,
     "seafarer_deaths": 27,
     "source": "IMO register as read Dec 16 (latest entry dated Dec 14), via UANI and CTOL Digital (Dec 16, 2026)"
+  },
+  {
+    "date": "2026-12-17",
+    "confirmed_incidents": 169,
+    "seafarer_deaths": 27,
+    "source": "IMO update of Dec 17, via Seatrade Maritime and UANI (Dec 17, 2026)"
   }
 ]

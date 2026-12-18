@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-18",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 18, 2026",
+  "window": "6:00 AM PT Dec 17 to 6:00 AM PT Dec 18, 2026",
+  "generated_at": "2026-12-18T06:10:00-08:00",
+  "top_line": "Reuters, citing maritime security sources, reported that attackers struck at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the war began in February. UKMTO logged three tanker attacks on Thursday and three on Wednesday, and the security firm Vanguard named one of Thursday's targets as the Liberia-flagged Diamond Shine, which caught fire after an unknown projectile hit it in the Strait of Hormuz. On Thursday evening the IRGC Navy said four tankers using unauthorized routes had exploded after hitting mines, two of them north of Oman's Khasab, and Iranian state TV aired what it called the first footage of IRGC speedboats laying mines in the strait.\n\nNo non-Iranian source has confirmed the IRGC Navy's mine claims or the footage, and this run found no comment on them from CENTCOM, a shipowner or a flag state; the UKMTO and Vanguard reports this run found describe projectile hits, not mines, and CENTCOM said on Dec 13 that the main lanes were clear of mines. In the Gulf of Aden, UKMTO said early Friday that the Saudi-linked tanker Lilac was still on fire with four crew missing, after first reporting that it sank; Djibouti still counts seven of the 26 people aboard as unaccounted for.",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "JINSA has published no update since its Dec 15-16 report, which put Iranian missile and drone launches since July 7 at no fewer than 775 (JINSA)."
+    },
+    {
+      "label": "Anti-ship missiles",
+      "text": "Euronews said some monitoring sources reported that Iran fired several anti-ship cruise missiles on Wednesday and Thursday. It gave no count and said no one has independently confirmed the reports (Euronews)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of new Iranian launches at Gulf states' territory, or of US strikes on Iran, in this window."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi-run Al Masirah said Saudi forces struck a power station in Bajil district, Hodeidah province, on Friday, after it reported strikes on the ports of Hodeidah and Ras Issa on Thursday. Saudi Arabia has not confirmed either report, and the Saudi-led coalition has vowed to respond to Houthi attacks on civilian sites (Anadolu via A News)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Record day",
+      "text": "Reuters, citing maritime security sources, counted at least eight oil tankers hit in 24 hours, six of them carrying crude, the most in one day since the war began. Iranian officials did not respond to Reuters' requests for comment (The Defense Post, citing Reuters)."
+    },
+    {
+      "label": "UKMTO tally",
+      "text": "UKMTO issued six notices over Wednesday and Thursday, covering three tanker attacks on each day in the strait, the Gulf and the Gulf of Oman (Euronews). Al Jazeera said UKMTO has recorded 10 attacks on ships across the Gulf, the Arabian Sea and the Red Sea since Sunday, eight of them on oil tankers, and 33 in the past month (Al Jazeera)."
+    },
+    {
+      "label": "Diamond Shine",
+      "text": "Vanguard said an unknown projectile hit the starboard side of the Liberia-flagged tanker on Thursday morning as it transited the strait, starting a fire in its accommodation block. The strike injured no one and caused no pollution, and the master said the ship was continuing its voyage. UKMTO's matching report did not name the ship, and yesterday's summary reported this strike without a name (Seatrade Maritime; Splash247)."
+    },
+    {
+      "label": "Navig8 Prestige JKB",
+      "text": "Vanguard said the Singapore-flagged tanker suffered an engine room fire after a strike during a Hormuz transit on Wednesday. A UKMTO warning on Thursday that matched it said all crew were safe and reported no pollution (Seatrade Maritime)."
+    },
+    {
+      "label": "Iranian claims",
+      "text": "The IRGC Navy said on Thursday evening that four tankers had exploded after hitting mines while using \"unauthorized\" routes, and said two of them caught fire north of Khasab. It said it would monitor ship-to-ship crude transfers more closely. It named no ships (Euronews; Gulf News)."
+    },
+    {
+      "label": "Mine footage",
+      "text": "Iranian state TV showed IRGC speedboats laying mines in the strait, and an unnamed commander compared the number of mines to the number of fish in the strait. The footage does not show how many mines Iran has laid or where, and the US Navy says it has cleared the main shipping routes (Gulf News)."
+    },
+    {
+      "label": "Sinokor",
+      "text": "Iran's Persian Gulf Strait Authority blacklisted the fleet of Sinokor, which manages the supertankers Ocean Loyalty and Plata Singapore that drones damaged off Fujairah on Wednesday (Splash247; Euronews)."
+    },
+    {
+      "label": "Lilac",
+      "text": "UKMTO said in an update early Friday that the tanker remained on fire and four crew were missing, after it first reported that the ship sank. The risk firm Ambrey also said the Lilac had not foundered (Gulf News; Seatrade Maritime)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO's Dec 17 update put confirmed incidents in the Gulf, the Strait of Hormuz and the Gulf of Oman at 169, up from 167, with 27 seafarer deaths. The Lilac attack falls outside that area (Seatrade Maritime; UANI)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent traded at $89.40 early Friday in Asia, down 0.29% (Gulf News). The chart uses the EIA spot price, whose latest figure is $83.33 on Dec 15 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Lilac",
+      "text": "Djibouti says seven of the 26 people aboard, including three security guards, remain unaccounted for, while UKMTO's latest update puts the missing at four crew (Seatrade Maritime; Gulf News)."
+    },
+    {
+      "label": "Other ships",
+      "text": "Diamond Shine reported no injuries, and UKMTO said Navig8 Prestige JKB's crew are safe (Seatrade Maritime)."
+    },
+    {
+      "label": "Ibb, Yemen",
+      "text": "Xinhua reported 15 people killed, nine of them children, in a Saudi strike on Bedouin tents in Ar Radmah district of Ibb province, a toll that Houthi health officials called nearly final. This appears to be the strike that yesterday's summary placed in Al-Dhale. A Yemeni military source told Xinhua that airstrikes hit Houthi sites in Ibb (China Daily)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "This run found no new reports of casualties in Gulf states in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Araghchi",
+      "text": "Foreign Minister Abbas Araghchi told Iranian state TV on Thursday evening that Iran and the US are exchanging messages through intermediaries but are not in serious negotiations, and that Iran is in no hurry to resume them. He said any deal must include lifting sanctions and the naval blockade and restoring pre-war conditions, and that the war will end when the US admits defeat (Asharq Al-Awsat, citing IRNA; Al Jazeera)."
+    },
+    {
+      "label": "Other Iranian officials",
+      "text": "Lawmaker Ebrahim Azizi said on Thursday that Iran has not closed the door to negotiations. Mohammad Saleh Jokar said on Friday that Iran's geography makes an indefinite blockade impossible (Asharq Al-Awsat)."
+    },
+    {
+      "label": "United States",
+      "text": "President Trump told a US business forum by video link on Thursday that the US has \"total control\" of Hormuz and is winning. This run found no new CENTCOM statement in this window (Asharq Al-Awsat)."
+    },
+    {
+      "label": "Qatar",
+      "text": "Qatar's prime minister urged restraint and said Doha's mediation continues (Gulf News)."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 167 to 169 confirmed incidents, with 27 seafarer deaths (IMO update of Dec 17, via Seatrade Maritime and UANI). This run could not open the IMO's own pages.",
+    "Launches: unchanged at 775 (Dec 16); jinsa.org lists no newer Iran War Update.",
+    "Casualties: no new JINSA casualty table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "The Defense Post",
+      "title": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report",
+      "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+    },
+    {
+      "outlet": "Splash247",
+      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
+      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+      "url": "https://euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+      "outlet": "Seatrade Maritime",
+      "title": "Flurry of attacks may mark record day in Middle East conflict",
+      "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+    },
+    {
+      "outlet": "UANI",
+      "title": "Iran Shipping Update - December 17, 2026",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-17-2026"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns",
+      "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "US/Israel-Iran war: What UAE residents need to know today (Dec. 18)",
+      "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Iran seeks dignified end to war, will not back down, says FM",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    },
+    {
+      "outlet": "Asharq Al-Awsat",
+      "title": "Araghchi: No Serious Talks with Washington, No Rush to Resume Them",
+      "url": "https://english.aawsat.com/world/5354176-araghchi-no-serious-talks-washington-no-rush-resume-them"
+    },
+    {
+      "outlet": "Anadolu (via A News)",
+      "title": "Yemen's Houthis report Saudi strike on power station in Al Hudaydah province",
+      "url": "https://www.anews.com.tr/world/2026/12/18/yemens-houthis-report-saudi-strike-on-power-station-in-al-hudaydah-province"
+    },
+    {
+      "outlet": "China Daily",
+      "title": "Houthi-Saudi attacks escalate",
+      "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b248a76e4b03ebf851a3082.html"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 15-16, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf"
+    }
+  ]
+}
