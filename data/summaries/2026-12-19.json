@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-19",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 19, 2026",
+  "window": "6:00 AM PT Dec 18 to 6:00 AM PT Dec 19, 2026",
+  "generated_at": "2026-12-19T06:20:00-08:00",
+  "top_line": "The IRGC Navy said early Saturday that two more tankers using \"unauthorized\" routes exploded and caught fire after hitting naval mines, one north of Oman's Umm al-Ghanam island and one in the eastern Strait of Hormuz, and that their crews abandoned both ships. On Friday the navy of Iran's regular army said two tankers had caught fire after hitting mines east of the strait, and Iranian military figures now say explosions or fires have hit about 30 tankers since the start of December. Neither force named a ship or gave casualty figures.\n\nNo non-Iranian source has confirmed either claim: this run found no matching report from UKMTO, CENTCOM, a shipowner or a flag state, and Al Jazeera says no one has independently verified the claims. CENTCOM said on Dec 13 that the main transit routes remain free of mines, and BIMCO's Jakob Larsen said the damage on attacked ships points to drones and missiles, not mines (Newscord). UKMTO's weekly report counted 12 attacks on ships in the seven days to Friday, eight of them in the strait, and Brent futures traded near $90 on Friday, on course for a weekly gain of more than 6% (Reuters).",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "JINSA's website lists an Iran War Update dated Dec 18, but this run could not open it, so the latest count this run can confirm is still at least 775 Iranian missile and drone launches since July 7, as of Dec 16 (JINSA)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of new Iranian missile or drone launches at Gulf states, or of US strikes on Iran, in this window."
+    },
+    {
+      "label": "Yemen",
+      "text": "This run found no new report of Houthi launches at Saudi Arabia or of Saudi strikes in Yemen in this window."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "IRGC mine claim",
+      "text": "The IRGC Navy said on Saturday that two tankers on \"unauthorized\" routes struck mines early that morning, one north of Umm al-Ghanam island off Oman and one in the eastern strait, and that their crews abandoned both ships, which were still burning. It warned shipowners that ignoring its warnings exposes them to serious and irreversible dangers, and it called CENTCOM's reporting selective. It named no ships and said nothing about the crews (Press TV; Shafaq News; APA)."
+    },
+    {
+      "label": "Army navy claim",
+      "text": "The navy of Iran's regular army said on Friday that two tankers caught fire and stopped after hitting mines in a restricted area east of the strait, and said both had switched off their tracking systems. The IRGC had reported on Thursday night that two tankers exploded there, so this claim may overlap with the IRGC claims in yesterday's summary (Morung Express, citing IANS and Xinhua)."
+    },
+    {
+      "label": "No confirmation",
+      "text": "This run found no UKMTO, CENTCOM, owner or flag-state report that matches either claim. Newscord, summarizing other outlets, said an AFP review of about 200 attack reports found none that mentioned a mine strike, and an analyst at Orbital Risk Intelligence said there is \"absolutely no evidence\" of one (Newscord; Al Jazeera)."
+    },
+    {
+      "label": "Ship-to-ship transfers",
+      "text": "The IRGC said on Friday that it would monitor ship-to-ship crude transfers more closely, \"without any limitation\" (Al Jazeera). Iran's Persian Gulf Strait Authority has given ships that crossed without its approval until Dec 31 to take remedial steps (Morung Express)."
+    },
+    {
+      "label": "UKMTO weekly report",
+      "text": "UKMTO counted 12 attacks in the seven days to Friday: eight in the strait, three in the Gulf and one in the Gulf of Oman. Four ships needed help, the fate of three is unknown, and none sank. UKMTO verified 174 transits in the week to Dec 16, about 80% below pre-war levels, while the US said it facilitated 209 (Al Jazeera)."
+    },
+    {
+      "label": "Anchorages",
+      "text": "The ship-tracking firm Windward counted 10 attacks at anchorages off Fujairah, Khor Fakkan and Dibba in the past month, up from one the month before (Al Jazeera)."
+    },
+    {
+      "label": "AFP tally",
+      "text": "An AFP tally published on Friday counts at least 200 confirmed attacks on merchant ships in and around Hormuz since Feb 28, two-thirds of them on oil tankers (Shafaq News)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent futures rose 27 cents to $89.93 a barrel at 1355 GMT on Friday, on course for a weekly gain of more than 6%. The chart uses the EIA spot price, whose latest figure is $83.33 on Dec 15 (Reuters via Lufkin Daily News; US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Claimed mine strikes",
+      "text": "The Iranian statements gave no casualty figures for the tankers they said hit mines."
+    },
+    {
+      "label": "Seafarers",
+      "text": "Shafaq News, citing the IMO, put seafarer casualties since the war began at no fewer than 27 killed, more than 60 injured and five missing."
+    },
+    {
+      "label": "Lilac",
+      "text": "This run found no update on the Lilac's missing crew since UKMTO's report early Friday."
+    },
+    {
+      "label": "Gulf states",
+      "text": "This run found no new reports of casualties in Gulf states in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran",
+      "text": "Iranian state media said intelligence forces seized nearly 500 smuggled weapons over the past month, and Tehran accused the US of arming dissidents (Al Jazeera, citing Iranian state media)."
+    },
+    {
+      "label": "United States",
+      "text": "Al Jazeera reported that President Trump says he needs Congress to pass a defense bill that lets his administration complete its war on Iran. US officials at a meeting in London urged shipping firms to send more ships through Hormuz but offered no extra military support (Al Jazeera, citing Reuters). This run found no new CENTCOM statement in this window."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16). jinsa.org lists an Iran War Update dated Dec 18, but this run could not open it, so it added no row.",
+    "Ship incidents: unchanged at 169 (IMO, Dec 17). This run found no newer IMO count and could not open the IMO's press briefings page.",
+    "Casualties: no new JINSA casualty table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Press TV",
+      "title": "Two more trespassing oil tankers hit naval mines in Strait of Hormuz, go up in flames: IRGC Navy",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
+    },
+    {
+      "outlet": "Shafaq News",
+      "title": "IRGC: Two tankers hit mines in Hormuz",
+      "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz"
+    },
+    {
+      "outlet": "APA",
+      "title": "IRGC: Two more oil tankers hit by explosions in Strait of Hormuz",
+      "url": "https://en.apa.az/asia/irgc-two-more-oil-tankers-hit-by-explosions-in-strait-of-hormuz-543196"
+    },
+    {
+      "outlet": "Morung Express (IANS)",
+      "title": "Iran's Army says two 'violating' tankers ablaze east of Hormuz Strait",
+      "url": "https://www.morungexpress.com/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait"
+    },
+    {
+      "outlet": "Newscord",
+      "title": "Two Tankers Catch Fire in Hormuz as IRGC Claims Mine Strikes: 10 outlets compared",
+      "url": "https://newscord.org/article/two-tankers-catch-fire-in-hormuz-as-irgc-claims-mine-strikes--Story_20261219_IRGCNavyTwoViolating6b8f40e3"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran targets ship-to-ship transfers - can it drive down Hormuz shipping?",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+    },
+    {
+      "outlet": "Reuters (via Lufkin Daily News)",
+      "title": "Oil set for weekly gain on Middle East tanker attacks",
+      "url": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 15-16, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf"
+    }
+  ]
+}
