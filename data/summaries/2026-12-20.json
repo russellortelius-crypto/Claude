@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-20",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 20, 2026",
+  "window": "6:00 AM PT Dec 19 to 6:00 AM PT Dec 20, 2026",
+  "generated_at": "2026-12-20T06:10:00-08:00",
+  "top_line": "The IRGC said on Saturday that two more tankers exploded and caught fire during ship-to-ship crude transfers east of the Strait of Hormuz, which raises its count for the day to four, after two it said hit mines at dawn. It named no ships and gave no casualty figures. In Yemen, the Houthis declared Jeddah and Saudi Arabia's other Red Sea ports targets and told workers and ships to leave, after the Saudi-led coalition said it acted against three vessels smuggling supplies to the Houthi-held port of Ras Isa (Reuters; The Defense Post).\n\nNo non-Iranian source has confirmed the IRGC's tanker claims: this run found no matching report from UKMTO, CENTCOM, a shipowner or a flag state, and The Defense Post said it could not verify them. CENTCOM rejected earlier, similar claims on Dec 13, saying no ship has ever hit a sea mine in internationally recognized traffic lanes. Secretary of State Rubio told Fox News that the US is no closer to ending the war, but that Hormuz energy flows are back to about 80% even though Iran still fires on shipping every night or every couple of nights (Iran International).",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "This run could not open jinsa.org or its Iran War Update PDFs, so the latest count it can confirm is still at least 775 Iranian missile and drone launches since July 7, as of Dec 16 (JINSA)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of new Iranian missile or drone launches at Gulf states, or of US strikes on Iran, in this window. Rubio said Iran still fires on shipping, but gave no figures (Iran International)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The Saudi-led coalition said its air defenses destroyed a cruise missile and a drone launched toward the Riyadh region on Saturday. The Houthis claimed strikes on the Sabya, Al-Madaya and Al-Ausaila power stations and on two military camps in Jazan, which Saudi authorities had not confirmed. The Houthi military also claimed 130 Saudi air strikes on Sanaa and six provinces in 24 hours, while the coalition reported no strikes on Sanaa (The Defense Post)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "IRGC tanker claims",
+      "text": "The IRGC Navy said two tankers on unauthorized routes hit mines early Saturday, one north of Umm al-Ghanam island and one in the eastern strait, and that their crews abandoned both ships (covered in yesterday's summary). In a later statement it said two more tankers exploded and caught fire while transferring crude from ship to ship east of the strait, four for the day. It gave no ship names, no cause for the later blasts and no casualty figures (The Defense Post, citing Tasnim; Al Mayadeen)."
+    },
+    {
+      "label": "No confirmation",
+      "text": "This run found no UKMTO, CENTCOM, owner or flag-state report that matches any of the four claims. Iran International noted that an AFP review of about 200 attack reports found none that cited a mine strike, and BIMCO's Jakob Larsen said ships are not hitting mines (Iran International; The Defense Post)."
+    },
+    {
+      "label": "Traffic",
+      "text": "Rubio said 20 to 30 ships carrying oil and other energy products leave the Gulf each night, and that the only oil not getting out is Iranian. Iran International, citing CNN and Vortexa, said crude flows fell to about 60%, or 8.6 million barrels a day, in the first week of December. The Defense Post, citing Anadolu, reported that Iran suspended traffic through the strait from Saturday evening to Sunday morning because of the weather (Iran International; Turkiye Today; The Defense Post)."
+    },
+    {
+      "label": "Red Sea",
+      "text": "Saudi-led coalition spokesman Turki al-Malki said the coalition acted against three ships that entered Yemeni waters without permits and bypassed the UN inspection mechanism on their way to Ras Isa. He gave no details of the action. Houthi military spokesman Yahya Saree told shipping companies to pull their ships out of Saudi Red Sea ports immediately (Reuters via gCaptain; The Defense Post)."
+    },
+    {
+      "label": "Oil",
+      "text": "The latest EIA Brent spot price is still $83.33 on Dec 15 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Tankers",
+      "text": "The IRGC gave no casualty figures for the four tankers it says exploded on Saturday."
+    },
+    {
+      "label": "Yemen",
+      "text": "The Houthi health ministry said Saudi aircraft struck a main road and a gas station north of Sanaa, killing 10 people and wounding 33; the coalition reported no strikes on Sanaa. The Houthis also claimed that their Jazan strikes killed or wounded dozens of Saudi soldiers, which Saudi Arabia has not confirmed (The Defense Post)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "This run found no new reports of casualties in Gulf states in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "Asked on Fox News whether the US was closer to resolving the war, Rubio said no. Turkiye Today reported that President Trump will meet Israeli Prime Minister Gadi Eisenkot in Florida on Tuesday, Dec 22 (Iran International; Turkiye Today)."
+    },
+    {
+      "label": "Iran",
+      "text": "Iran's armed forces chief of staff, Ali Abdollahi, warned in a message to Americans that US troops would face greater risk if the war resumes (Al Jazeera)."
+    },
+    {
+      "label": "Saudi-led coalition",
+      "text": "Al-Malki said the coalition will act against any ship that violates the UN mechanism or enters Yemeni ports without authorization (The Defense Post)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16). This run could not open jinsa.org or the JINSA PDFs, so it added no row.",
+    "Ship incidents: unchanged at 169 (IMO, Dec 17). This run found no newer IMO count and could not open the IMO's press briefings page or incident register.",
+    "Casualties: no new JINSA casualty table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "The Defense Post",
+      "title": "Iran's Guards Say Four More Tankers Exploded in Hormuz in One Day",
+      "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    },
+    {
+      "outlet": "Al Mayadeen",
+      "title": "IRGC Navy: Two more tankers explode in eastern Hormuz, total four",
+      "url": "https://english.almayadeen.net/news/politics/irgc-navy-two-more-tankers-explode-in-eastern-hormuz-total-f"
+    },
+    {
+      "outlet": "Reuters (via gCaptain)",
+      "title": "Yemen's Houthis Threaten Saudi Ports After Ras Isa Operation",
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
+    {
+      "outlet": "The Defense Post",
+      "title": "Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation",
+      "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Rubio says Hormuz energy flows restored to 80% despite Iranian attacks",
+      "url": "https://www.iranintl.com/en/202612201465"
+    },
+    {
+      "outlet": "Turkiye Today",
+      "title": "Rubio says US no closer to resolving Iran war",
+      "url": "https://www.turkiyetoday.com/world/rubio-says-us-no-closer-to-resolving-iran-war-3234888"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Tehran warns US of greater risks if fighting resumes",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 15-16, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf"
+    }
+  ]
+}
