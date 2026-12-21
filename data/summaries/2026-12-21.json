@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-21",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 21, 2026",
+  "window": "6:00 AM PT Dec 20 to 6:00 AM PT Dec 21, 2026",
+  "generated_at": "2026-12-21T06:12:00-08:00",
+  "top_line": "Unknown projectiles hit a bulk carrier and a tanker in the Strait of Hormuz late Sunday and set both on fire, UKMTO said; it reported no casualties, and the tanker's fire is out. The IRGC said two tankers on \"unauthorized\" routes hit naval mines on Sunday evening, and its spokesman said on Monday that Iran will soon break the US naval blockade. In Saudi Arabia, a projectile hit Jazan port on Sunday, killing a Filipino worker and injuring two other people; the Saudi-led coalition blamed the Houthis, who claimed the attack (Reuters; IANS; JNS; Arab News).\n\nNo non-Iranian source has confirmed the IRGC's mine claim: UKMTO's reports describe projectiles, not mines, and CNBC said it was unclear whether the two sides were describing the same ships. This run found no CENTCOM comment on the new mine claim or on the blockade threat, though CENTCOM rejected similar mine claims on Dec 13. CENTCOM did say early Monday that, as of Dec 20, its blockade had redirected 174 commercial ships and disabled seven (CNBC; Al Arabiya; ANI).",
+  "launches_and_strikes": [
+    {
+      "label": "JINSA count",
+      "text": "JINSA's Dec 17-18 update gives no new launch total, so the latest count is still at least 775 Iranian missile and drone launches since July 7, as of Dec 16 (JINSA)."
+    },
+    {
+      "label": "IRGC launch claim",
+      "text": "IRGC spokesman Hossein Mohebi said on Monday that Iran launched 500 missiles over the past week and is still producing more. He named no targets, and this run found no non-Iranian source that supports the figure. JINSA counted 17 missile and drone launches for Dec 14-16 (News.az; 1news.az; JINSA)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of new Iranian missile or drone launches at Gulf states, or of US strikes on Iran, in this window."
+    },
+    {
+      "label": "Iraq",
+      "text": "An unidentified drone hit the tanker SHT2 off Basra at about 1:55 PM local time on Sunday, a few hours before this window opened, and Reuters reported it within the window. Iraqi authorities did not say who launched it (Reuters via gCaptain; The National)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "The Saudi-led coalition said a Houthi drone hit the Khazeen gas company in Jeddah on Sunday, and blamed the Houthis for the projectile that hit Jazan port. The Houthis also claimed strikes on Jeddah port and on an East-West pipeline pumping station near Riyadh, which Saudi authorities have not confirmed (AFP via Malay Mail; Arab News; Xinhua)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi military spokesman Yahya Saree claimed 146 Saudi air strikes across Yemen in 24 hours. This run found no coalition response to that figure (Gulf News; Khaleej Times)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Hormuz strikes",
+      "text": "UKMTO said a projectile hit the bulk carrier on its starboard quarter and started a fire; the report reached it at 2145 UTC on Sunday. In a separate incident, a projectile hit the tanker's bow. UKMTO named neither ship and did not say who fired (Gulf News; Reuters via Business Insurance)."
+    },
+    {
+      "label": "IRGC mine claim",
+      "text": "The IRGC Navy said the two tankers exploded and caught fire on Sunday evening, one north of Oman's Al Ghanam island and one west of the strait. It gave no ship names and no casualty figures. Iranian state TV also aired video that it said shows IRGC mine-laying in the strait; this run found no independent verification of it (IANS via AP7AM; Shabtabnews)."
+    },
+    {
+      "label": "Basra",
+      "text": "The drone struck the funnel of the Marshall Islands-flagged SHT2 in the ship-to-ship transfer area, and debris fell on the Panama-flagged Ophelia1 nearby. UKMTO said a projectile damaged a tanker about 22.5 nautical miles south of Al Faw, and Reuters said it was not clear whether that was the same attack (Reuters via gCaptain)."
+    },
+    {
+      "label": "US blockade",
+      "text": "CENTCOM said that, besides the 174 ships it redirected and the seven it disabled, it let 122 through for humanitarian reasons. IRGC deputy commander Mostafa Izadi said Iran can act against the blockade \"whenever we decide to do so\" (8am Media; ANI; LaPresse, citing Fars)."
+    },
+    {
+      "label": "Traffic",
+      "text": "UKMTO said on Sunday that the US had facilitated more than 100 transits of the strait in the past 72 hours (CNBC Africa)."
+    },
+    {
+      "label": "Red Sea",
+      "text": "India's shipping minister said a projectile hit the Mozambique-flagged gas tanker Ruha Gas on Dec 19 as it lay moored at Houthi-held Ras Isa, and that all 19 Indian crew are safe. He did not say who fired it (Gulf News; The National)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent futures stood at $90.08 a barrel at 1211 GMT on Monday, up 6 cents. The chart uses the EIA spot price, whose latest figure is $83.33 on Dec 15 (Reuters via Business Recorder; US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Jazan",
+      "text": "The attack on the port killed one Filipino worker and injured two other people. The Saudi Energy Ministry said it hit a marine berth and caused a limited fire, which did not affect operations (Arab News; The National)."
+    },
+    {
+      "label": "Ships",
+      "text": "UKMTO reported no casualties from the two Hormuz strikes. All 21 Indian crew on SHT2 are safe, India's shipping minister said (Reuters via Business Insurance; Gulf News)."
+    },
+    {
+      "label": "Jeddah",
+      "text": "The coalition said authorities were responding at the Khazeen gas plant. This run found no reports of casualties there (AFP via Malay Mail)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi media said Saudi strikes killed nine people and wounded five: five dead at a home in Hodeidah, three at a home in Taiz and one in Sanaa. This run found no independent confirmation (Gulf News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi said on Sunday that the blockade and sanctions have hurt Iranians but that no one in Iran will kneel before the enemy. Iran announced gas rationing and shorter office hours because of energy shortages. Chief of staff Ali Abdollahi said Iran has replaced almost all the weapons it has fired since Feb 28 (Al Jazeera)."
+    },
+    {
+      "label": "United States",
+      "text": "The Senate voted on Sunday against advancing a $1.15 trillion defense bill. Most Democrats objected that it does not limit military operations against Iran (Al Jazeera)."
+    },
+    {
+      "label": "Saudi-led coalition",
+      "text": "Spokesman Turki al-Malki said the coalition will respond to Houthi attacks on civilians and civilian infrastructure (The National; Turkiye Today)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran talks in this window."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 169 to 171 (IMO, as of Dec 17, reported by Engine on Dec 18). Engine gave no figure for seafarer deaths, so the latest is still 27. This run could not open the IMO's own pages.",
+    "Launches: unchanged at 775 (Dec 16). JINSA's Dec 17-18 update gives no new total.",
+    "Casualties: no new JINSA casualty table; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Reuters (via Business Insurance)",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "url": "https://www.businessinsurance.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
+      "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Houthis attack Saudi port as two ships hit in Strait of Hormuz",
+      "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+    },
+    {
+      "outlet": "CNBC (via CNBC Africa)",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "url": "https://www.cnbcafrica.com/2026/rubio-confirms-u-s-is-not-close-to-resolving-iran-war-as-attacks-in-hormuz-continue"
+    },
+    {
+      "outlet": "IANS (via AP7AM)",
+      "title": "Iran's IRGC says two 'violating' tankers explode after hitting mines in Hormuz Strait",
+      "url": "https://www.ap7am.com/en/141877/irans-irgc-says-two-violating-tankers-explode-after-hitting-mines-in-hormuz-strait"
+    },
+    {
+      "outlet": "Al Arabiya",
+      "title": "US denies any ships hit after Iran claims mines hit five tankers in Strait of Hormuz",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "ANI",
+      "title": "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
+      "url": "https://www.aninews.in/news/world/europe/us-forces-divert-174-vessels-disable-7-attempting-to-breach-iran-blockade-centcom20261221060132/"
+    },
+    {
+      "outlet": "8am Media",
+      "title": "CENTCOM Redirects 174 Ships Under Iran Naval Blockade",
+      "url": "https://8am.media/eng/centcom-redirects-174-ships-under-iran-naval-blockade/"
+    },
+    {
+      "outlet": "JNS",
+      "title": "IRGC vows to break US naval blockade in 'hybrid and multifaceted' effort",
+      "url": "https://www.jns.org/news/world/irgc-vows-to-break-us-naval-blockade-in-hybrid-and-multifaceted-effort"
+    },
+    {
+      "outlet": "LaPresse",
+      "title": "Iran, Tehran: 'Plans are in place to break the US naval blockade'",
+      "url": "https://uk.lapresse.it/world-en/2026/12/21/iran-tehran-plans-are-in-place-to-break-the-us-naval-blockade/"
+    },
+    {
+      "outlet": "News.az",
+      "title": "IRGC spokesman says Iran will soon break US naval blockade",
+      "url": "https://news.az/news/irgc-spokesman-says-iran-will-soon-break-us-naval-blockade"
+    },
+    {
+      "outlet": "1news.az",
+      "title": "IRGC announces intention to \"break\" the U.S. naval blockade in the near future",
+      "url": "https://1news.az/en/news/20261221171007906-IRGC-announces-intention-to-break-the-U-S-naval-blockade-in-the-near-future"
+    },
+    {
+      "outlet": "Shabtabnews",
+      "title": "Iran Airs Images of IRGC Mine-Laying as U.S. Naval Blockade Continues",
+      "url": "https://english.shabtabnews.com/2026/12/21/iran-airs-images-of-irgc-mine-laying-as-u-s-naval-blockade-continues/"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "One dead, two injured in Houthi attack on Jazan port",
+      "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
+    },
+    {
+      "outlet": "The National",
+      "title": "Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    },
+    {
+      "outlet": "Turkiye Today",
+      "title": "Filipino worker killed as projectile hits Saudi Jazan port",
+      "url": "https://www.turkiyetoday.com/region/filipino-worker-killed-as-projectile-hits-saudi-jazan-port-3234967"
+    },
+    {
+      "outlet": "AFP (via Malay Mail)",
+      "title": "Houthis claim fresh strikes on Saudi ports and energy facilities as Yemen conflict flares",
+      "url": "https://www.malaymail.com/news/world/2026/12/21/houthis-claim-fresh-strikes-on-saudi-ports-and-energy-facilities-as-yemen-conflict-flares/247964"
+    },
+    {
+      "outlet": "Xinhua",
+      "title": "Yemen's Houthis claim strikes on Saudi ports, energy facilities",
+      "url": "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "Two vessels struck, set ablaze in Strait of Hormuz: UKMTO (live blog)",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-21-2026"
+    },
+    {
+      "outlet": "Reuters (via gCaptain)",
+      "title": "Two Oil Tankers Struck By Drone At Iraq's Basra Ports",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+    },
+    {
+      "outlet": "Reuters (via Business Recorder)",
+      "title": "Oil prices stable as caution remains over Middle East backdrop",
+      "url": "https://www.brecorder.com/news/40454580/oil-prices-stable-as-caution-remains-over-middle-east-backdrop"
+    },
+    {
+      "outlet": "Engine",
+      "title": "Middle East war: Strait of Hormuz faces year-end as active flashpoint",
+      "url": "https://www.engine.online/news/middle-east-war-strait-of-hormuz-faces-year-end-as-active-flashpoint-85c0"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 17-18, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.18.2026.pdf"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 15-16, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.16.26.pdf"
+    }
+  ]
+}
