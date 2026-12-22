@@ -100,5 +100,11 @@
     "confirmed_incidents": 171,
     "seafarer_deaths": null,
     "source": "IMO confirmed incidents as of Dec 17, via Engine (Dec 18, 2026); correction to the 169 reported Dec 17"
+  },
+  {
+    "date": "2026-12-21",
+    "confirmed_incidents": 175,
+    "seafarer_deaths": null,
+    "source": "IMO confirmed incidents as of Dec 21, via Engine (Dec 22, 2026)"
   }
 ]

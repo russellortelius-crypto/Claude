@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-22",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 22, 2026",
+  "window": "6:00 AM PT Dec 21 to 6:00 AM PT Dec 22, 2026",
+  "generated_at": "2026-12-22T06:30:00-08:00",
+  "top_line": "Iran's IRGC said early Tuesday that it fired surface-to-surface missiles at a US Patriot missile defense site at Kuwait's Ali Al Salem air base, in retaliation for what it called a US violation of Iranian airspace and a failed US incursion near Jask. On Monday evening, a drone hit a vehicle on Iraq's Baghdad-Basra highway in Dhi Qar province and killed four people; Iran's consul in Basra said three were Iranian nationals, and Kataib Hezbollah said all four were its fighters. Also on Monday, an unknown projectile struck a tanker 8 nautical miles north of Sohar, Oman, the third merchant ship hit near Hormuz since Sunday (Reuters via TBS News; Al Jazeera; gCaptain; Seatrade Maritime).\n\nKuwait's army confirmed that its air defenses were engaging hostile missiles and drones, and it attributed the explosions to interceptions, but it named no attacker and reported no damage or casualties. CENTCOM did not immediately comment on the IRGC's claim, and this run found no US response to the claimed Jask incursion. Axios reported that the US carried out the Iraq strike; CENTCOM and the Pentagon declined to comment to Al Jazeera (The National; Al Jazeera; Nacionale).",
+  "launches_and_strikes": [
+    {
+      "label": "Kuwait",
+      "text": "The IRGC said its aerospace force hit the Patriot site at Ali Al Salem with surface-to-surface missiles and said Iran reserves the right to respond without geographic limits. Kuwait's army said it was responding to hostile missile and drone threats, and sirens sounded nationwide, according to KUNA. No source gave a count of missiles or drones fired or intercepted. Al Jazeera called it the fourth attack on Kuwait since mid-November (Al Jazeera; The National; Times of Israel)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The latest JINSA count is still at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA posted a Dec 21 update, but this run could not open it (JINSA)."
+    },
+    {
+      "label": "Iraq",
+      "text": "The drone hit a civilian vehicle in al-Batha district and set it on fire; Iraqi security forces recovered four charred bodies. No one has claimed the strike. Kataib Hezbollah blamed the US and Israel, and Axios reported a US strike (Al Jazeera; Reuters via TBS News)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "Coalition spokesman Turki al-Malki said Saudi air defenses destroyed a ballistic missile fired at the Eastern Province and three drones, two aimed at the Riyadh region and one at the west of the kingdom. Coalition aircraft then struck Houthi supply sites and fighters in Taiz early Tuesday (Al Arabiya; Arab News; Al Jazeera)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi military spokesman Yahya Saree claimed 124 air strikes on Sanaa and seven other governorates in 24 hours. This run found no coalition response to that figure (Al Jazeera)."
+    },
+    {
+      "label": "Gulf states and Iran",
+      "text": "This run found no report of other Iranian launches at Gulf states, or of US strikes inside Iran, in this window."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Sohar",
+      "text": "UKMTO said an unknown projectile struck a tanker 8 nautical miles north of Sohar at 0955 UTC on Monday. All crew are safe, and UKMTO did not yet know the extent of the damage. Security firm Vanguard Tech identified the ship as the Liberian-flagged Bani Yas of ADNOC Logistics & Services, which has not commented. UKMTO did not say who fired (Seatrade Maritime; Middle East Eye; Sabq)."
+    },
+    {
+      "label": "Hormuz tally",
+      "text": "gCaptain counted three merchant ships hit by unidentified projectiles in the Strait of Hormuz and Gulf of Oman since Sunday: the Sohar tanker, plus the tanker and bulk carrier hit on Sunday. JMIC kept the Hormuz threat level at severe, and gCaptain reported 14 vessels struck in the strait since Dec 1 (gCaptain)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "JMIC said no official or national authority has confirmed Iranian claims that tankers hit naval mines. CENTCOM maintains that it has cleared mines from the internationally recognized primary routes (gCaptain)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO has recorded 175 confirmed incidents involving ships in the region since the war began, as of Dec 21, up from 171 as of Dec 17 (Engine)."
+    },
+    {
+      "label": "Blockade and traffic",
+      "text": "CENTCOM's latest blockade figures, as of Dec 20, remain 174 ships redirected, seven disabled and two boarded. Windward counted 12 vessels crossing the strait in the 24 hours to 18:00 GMT on Monday, 10 of them with transponders off. US military data showed about 33 US-facilitated transits a day on Dec 17-19 (Engine; gCaptain)."
+    },
+    {
+      "label": "Oil",
+      "text": "The latest EIA Brent spot price in the chart is still $83.33 on Dec 15 (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Iraq",
+      "text": "The Dhi Qar strike killed four people and injured the driver, according to the Iraqi News Agency. Iran's consul general in Basra said three of the dead were Iranian nationals but did not say whether they belonged to the IRGC. Kataib Hezbollah named four of its fighters as the dead, and a security source told Al Jazeera that a senior Kataib Hezbollah commander was among them (Al Jazeera; Reuters via TBS News)."
+    },
+    {
+      "label": "Kuwait",
+      "text": "Neither Kuwait nor the US military has reported damage or casualties from the IRGC attack (Nacionale; The National)."
+    },
+    {
+      "label": "Ships",
+      "text": "UKMTO reported no casualties on the Sohar tanker (Seatrade Maritime)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi health officials said a strike on Ahfad Bilal, a camp of the marginalized Muhamasheen community outside Sanaa, killed 17 people and wounded 30, including women and children. AFP visited the site but did not confirm the cause, and this run found no coalition response. A Yemeni government spokesman said 178 Houthi fighters were killed or wounded in Taiz; this run found no independent confirmation (AFP via The Daily Star; Al Jazeera; Arab News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iraq",
+      "text": "Prime Minister Ali al-Zaidi called the drone strike a flagrant violation of Iraqi sovereignty and international law and ordered an immediate investigation. Iran asked Iraq for an official explanation, according to a source cited by Mehr, and Iranian official Mohsen Rezaei vowed painful revenge (Al Jazeera; The New Arab)."
+    },
+    {
+      "label": "Israel",
+      "text": "Former Prime Minister Benjamin Netanyahu said on Monday that he ordered the military on Dec 9 to prepare to attack Iran within days, and that the new leadership called it off. Prime Minister Gadi Eisenkot accused him of lying, and Defense Minister Avigdor Lieberman called the order illegal. Army Radio reported that the plan failed because it lacked US backing and the support of the IDF chief, and that no attack order was issued (Reuters via Al-Monitor)."
+    },
+    {
+      "label": "Iran",
+      "text": "Iran closed government offices nationwide on Tuesday to save energy during fuel shortages, its third such closure this month (ANI via WebIndia123)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The World Food Programme warned that Taiz could face famine between February and May if the siege continues (Al Jazeera)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran talks in this window."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 171 to 175 (IMO, as of Dec 21, reported by Engine on Dec 22). Engine gave no figure for seafarer deaths, so the latest is still 27.",
+    "Launches: unchanged at 775 (Dec 16). JINSA posted a Dec 21 update, but this run could not open it.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+      "outlet": "The National",
+      "title": "Kuwait says air defences responding to hostile missile and drone threats",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/"
+    },
+    {
+      "outlet": "Times of Israel",
+      "title": "Iran's IRGC says it struck US Patriot missile defense system at Kuwait airbase",
+      "url": "https://www.timesofisrael.com/irans-irgc-says-it-struck-us-patriot-missile-defense-system-at-kuwait-airbase/"
+    },
+    {
+      "outlet": "Reuters (via TBS News)",
+      "title": "4 killed in drone strike in Iraq as Iran claims attack on US Patriot system at Kuwait airbase",
+      "url": "https://www.tbsnews.net/world/4-killed-drone-strike-iraq-iran-claims-attack-us-patriot-system-kuwait-airbase-1639661"
+    },
+    {
+      "outlet": "Nacionale",
+      "title": "Iran claims missile strike on US Patriot site in Kuwait",
+      "url": "https://www.nacionale.com/en/articles/did-iran-attack-us-base-kuwait-patriot-ali-al-salem-iraq-drone-strike-december-21"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iraq orders probe after 'flagrant violation' drone strike kills four",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+    },
+    {
+      "outlet": "The New Arab",
+      "title": "Iran hits air base in Kuwait, Iranians killed in Iraq strike",
+      "url": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"
+    },
+    {
+      "outlet": "Seatrade Maritime",
+      "title": "ADNOC tanker attacked off Sohar",
+      "url": "https://www.seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar"
+    },
+    {
+      "outlet": "Middle East Eye",
+      "title": "UKMTO says tanker struck by projectile north of Oman's Sohar",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar"
+    },
+    {
+      "outlet": "Sabq",
+      "title": "Unknown projectile strikes tanker off Oman's Sohar coast; crew unharmed",
+      "url": "https://sabq.org/en/article/unknown-projectile-strikes-tanker-off-omans-sohar-coast-crew-unharmed"
+    },
+    {
+      "outlet": "gCaptain",
+      "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
+      "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+    },
+    {
+      "outlet": "Engine",
+      "title": "Middle East war: Tanker attacks keep Strait of Hormuz on war footing",
+      "url": "https://www.engine.online/news/middle-east-war-tanker-attacks-keep-strait-of-hormuz-on-war-footing-85e2"
+    },
+    {
+      "outlet": "Al Arabiya",
+      "title": "Saudi-led coalition strikes Houthi positions in Taiz, intercepts missile and 3 drones",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/22/saudiled-coalition-strikes-houthi-positions-in-taiz-intercepts-missile-and-drones"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+      "url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+    },
+    {
+      "outlet": "AFP (via The Daily Star)",
+      "title": "Yemen's Houthis say 17 killed in Saudi strike on Sanaa outskirts",
+      "url": "https://www.thedailystar.net/news/world/middle-east/news/yemens-houthis-say-17-killed-saudi-strike-sanaa-outskirts-4367076"
+    },
+    {
+      "outlet": "Reuters (via Al-Monitor)",
+      "title": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+      "url": "https://www.al-monitor.com/originals/2026/12/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports"
+    },
+    {
+      "outlet": "ANI (via WebIndia123)",
+      "title": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
+      "url": "https://news.webindia123.com/news/Articles/World/20261222/4536057.html"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 17-18, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.18.2026.pdf"
+    }
+  ]
+}
