@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-23",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 23, 2026",
+  "window": "6:00 AM PT Dec 22 to 6:00 AM PT Dec 23, 2026",
+  "generated_at": "2026-12-23T06:10:00-08:00",
+  "top_line": "Iran's navy said early Wednesday that an oil tanker hit a naval mine and caught fire in waters Iran restricts east of the Strait of Hormuz. That makes three such incidents Iranian forces have reported in 24 hours, after the IRGC Navy said on Tuesday that two tankers hit mines on routes Iran had not authorized; neither statement named a ship (Oilprice.com, citing IRNA and Mehr; Al Jazeera). Separately, CENTCOM said US forces disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on Tuesday after its crew tried to breach the US blockade of Iran, and after meeting Israeli Prime Minister Gadi Eisenkot, President Trump said he has no immediate plan for new strikes on Iran (IBTimes UK; Axios).\n\nNo non-Iranian source has confirmed any of the three mine claims, and this run found no response to them from UKMTO, CENTCOM, shipowners or flag states; CENTCOM has rejected earlier IRGC mine claims, saying no ship has hit a mine in the internationally recognized lanes. The IRGC also said four Iranian nationals died in Monday's drone strike in southern Iraq and vowed a decisive and harsh response against the US. Washington has not formally claimed the strike, though US officials told Axios that US forces carried it out; CENTCOM and the Pentagon declined to comment to Al Jazeera, and Al Jazeera and AP put the dead at three Iranians and one Iraqi (Al Jazeera; Seatrade Maritime).",
+  "launches_and_strikes": [
+    {
+      "label": "Iran",
+      "text": "This run found no report of new Iranian missile or drone launches at Gulf states or US forces in this window. The last reported attack was the IRGC's claimed missile strike on the Patriot site at Kuwait's Ali Al Salem air base early Tuesday, before this window opened. The IRGC's new threat of a harsh response to the Iraq strike gave no target or timing (Al Jazeera)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The latest JINSA count is still at least 775 Iranian missile and drone launches since July 7, as of Dec 16. This run could not reach jinsa.org to read the Dec 21 update (JINSA)."
+    },
+    {
+      "label": "Iraq",
+      "text": "No one has formally claimed Monday's drone strike on a vehicle in Dhi Qar province. US officials told Axios that US forces carried it out, and Iran's Foreign Ministry called it a terrorist attack by American criminals (Al Jazeera)."
+    },
+    {
+      "label": "Yemen and Saudi Arabia",
+      "text": "This run found no new coalition or Houthi strike reports in this window."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "Iran's navy said through IRNA that an oil tanker hit a mine and caught fire early Wednesday in restricted waters east of the strait, and blamed the US military presence. On Tuesday, the IRGC Navy said two tankers hit mines on unauthorized routes: one caught fire east of the strait and the other exploded in its western part. Neither statement named the ships, their flags or any casualties (Oilprice.com)."
+    },
+    {
+      "label": "Response",
+      "text": "This run found no UKMTO, JMIC, CENTCOM, shipowner or flag state comment on the three claims. CENTCOM said on Dec 14 that no ship has ever hit a sea mine while transiting the internationally recognized lanes (Seatrade Maritime)."
+    },
+    {
+      "label": "Blockade",
+      "text": "CENTCOM said US forces disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on Tuesday after its crew ignored warnings and tried to breach the blockade. The strike knocked out the ship's propulsion and injured no one. CENTCOM said it has now redirected 175 commercial vessels and disabled eight since the blockade resumed in July, up from 174 and seven as of Dec 20. The ship's operator and Panama have not commented (IBTimes UK; Al Jazeera)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The latest IMO figure is still 175 confirmed incidents involving ships in the region since the war began, as of Dec 21. This run could not reach the IMO's pages."
+    },
+    {
+      "label": "Oil",
+      "text": "Oilprice.com put Brent at about $90 a barrel on Wednesday. The latest EIA Brent spot price in the chart is still $83.33 on Dec 15 (Oilprice.com; US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Iraq",
+      "text": "The IRGC said four Iranian nationals died in Monday's Dhi Qar strike. Al Jazeera and AP reported four dead: three Iranians and one Iraqi. Anonymous Iraqi officials told AP the dead were a Kataib Hezbollah commander and three Iranian advisers linked to the IRGC. Iranian state TV said the bodies crossed back into Iran (Al Jazeera)."
+    },
+    {
+      "label": "Ships",
+      "text": "Iran gave no casualty figures for the three tankers it says hit mines. CENTCOM said the Ken G strike injured none of the crew (Oilprice.com; IBTimes UK)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "This run found no new casualty or damage reports from Kuwait or other Gulf states in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States and Israel",
+      "text": "After a two-hour meeting with Prime Minister Eisenkot at Mar-a-Lago on Tuesday, Trump said the US is not looking for anything immediate on Iran and will decide in January on next steps if Iran does not virtually surrender. Axios reported that Eisenkot sees no imminent threat that would justify new strikes. Asked about former Prime Minister Netanyahu's claim that he ordered a strike before leaving office, Trump said he did not think Netanyahu would have done that (Axios)."
+    },
+    {
+      "label": "Trump's claims",
+      "text": "Trump said Iran has another week of oil left and 301 percent inflation, and gave no evidence. A UN humanitarian update citing Iran's Statistical Centre put annual inflation at 76.8 percent for the period ending Oct 21 (IBTimes UK)."
+    },
+    {
+      "label": "Iran",
+      "text": "Iran's Foreign Ministry demanded an explanation from Baghdad over the Iraq strike and said Iran would use all its capabilities to defend its nationals (Al Jazeera)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran talks in this window."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16). This run could not reach jinsa.org or its Iran War Update PDFs, so JINSA's Dec 21 update is not yet in the chart.",
+    "Ship incidents: unchanged at 175 (Dec 21). This run could not reach the IMO's pages and found no newer count in searches.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Oilprice.com",
+      "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+    },
+    {
+      "outlet": "Oilprice.com",
+      "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran"
+    },
+    {
+      "outlet": "Axios",
+      "title": "Trump says no immediate plan for Iran strikes after meeting Eisenkot",
+      "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+    },
+    {
+      "outlet": "IBTimes UK",
+      "title": "Donald Trump Claims Iran Has 301% Inflation and 'One Week of Oil Left' After Mar-a-Lago Meeting",
+      "url": "https://www.ibtimes.co.uk/trump-unverified-claims-iran-oil-inflation-military-losses-1840571"
+    },
+    {
+      "outlet": "Seatrade Maritime",
+      "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
+      "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+    }
+  ]
+}
