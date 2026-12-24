@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-24",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 24, 2026",
+  "window": "6:00 AM PT Dec 23 to 6:00 AM PT Dec 24, 2026",
+  "generated_at": "2026-12-24T06:40:00-08:00",
+  "top_line": "Iran's military said four more oil tankers hit sea mines and caught fire in the eastern Strait of Hormuz between Wednesday evening and Thursday morning, and the IRGC Navy said it destroyed a US unmanned surface vessel in the strait, the fourth it says it has destroyed or seized (Euronews; Times of Israel, citing Reuters). Off Oman, a projectile hit the Nicaragua-flagged tanker Al Tarf, or a tug attached to it, at anchor off Shinas on Thursday morning; India's shipping minister said two Indian crew are missing and three injured, while UKMTO said the projectile hit only the tug (Gulf News). Drones also hit three tankers off Iraq's Basra on Wednesday and halted Iraqi oil exports for the day, and Qatar and the UAE blamed Iran for the Dec 22 attack on the Qatari LNG carrier Al Shamal (Euronews; Gulf News).\n\nNo non-Iranian source has confirmed either Iranian claim: this run found no comment from CENTCOM, UKMTO, shipowners or flag states on the four mine claims, and none from CENTCOM or other US officials on the drone boat claim. CENTCOM rejected a similar Iranian claim of four mine-struck tankers on Dec 14, saying the recognized shipping lanes remain clear (AirNews). Separately, President Trump said the US would finish Iran off if it does not behave, while telling Israel's Channel 12 that he does not plan to strike Iran in the very near future (Gulf News).",
+  "launches_and_strikes": [
+    {
+      "label": "Iran",
+      "text": "This run found no confirmed Iranian missile or drone launches at Gulf states or US forces in this window. Bahrain and Saudi Arabia's Eastern Province sounded brief alerts early Thursday, Bahrain's first since November, then lifted them without saying what prompted them (Gulf News; Khaleej Times)."
+    },
+    {
+      "label": "Houthis",
+      "text": "The Saudi-led coalition said Saudi air defences destroyed four Houthi drones aimed at the Riyadh region on Wednesday and intercepted a ballistic missile aimed at eastern Saudi Arabia on Thursday. Shrapnel fell in Saudi Arabia and injured no one. The Houthis claimed an attack on a Saudi gas plant, which Saudi authorities have not confirmed (Gulf News; Khaleej Times)."
+    },
+    {
+      "label": "Drone boat",
+      "text": "The IRGC Navy said it destroyed a US GARC autonomous surface vessel in the strait and published footage it says shows the craft burning. It said the US Navy uses such vessels to guide ships through the southern route. No US source has commented (Times of Israel, citing Reuters)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "JINSA's Dec 22-23 Iran War Update, the newest this run found, gives no launch count, so the chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA says its next update is due Jan 4, 2027 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "Iran's military said four tankers that used a prohibited zone with their AIS switched off hit mines and caught fire in the eastern strait, which brings Iran's count to 11 tankers and other craft in two days. The IRGC Navy accused the tankers of smuggling crude through ship-to-ship transfers and warned that ships that do not coordinate with its traffic service will face decisive action. No statement named the ships (Euronews; SBS)."
+    },
+    {
+      "label": "Response",
+      "text": "This run found no UKMTO, CENTCOM, shipowner or flag state comment on the four mine claims or the drone boat claim."
+    },
+    {
+      "label": "Oman",
+      "text": "UKMTO said a projectile struck the tanker Al Tarf at anchor off Shinas at about 0500 UTC Thursday, then corrected its report to say the projectile hit a tug attached to the tanker and the tanker was safe. India's shipping minister said the projectile hit the tanker, and Gulf News said no one has publicly reconciled the two accounts. UKMTO also reported a tanker struck about 22 nautical miles north of Sohar. No one has said who fired either projectile (Gulf News)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Iraqi authorities said drones attacked the tankers Floria, Wildebeest and Stella off Basra on Wednesday, damaging one slightly and injuring no one, and that Iraq could not export oil that day. An Iraqi committee said the attacks did not come from Iraqi territory. Shipping experts quoted by AFP said Iran was likely behind the unclaimed drone attacks on at least nine tankers off Iraq; Iraq has not accused Tehran (Gulf News; Euronews)."
+    },
+    {
+      "label": "Qatar",
+      "text": "UKMTO said an unknown projectile hit an LNG carrier in the Gulf on Dec 22, and Nakilat confirmed the strike on its carrier Al Shamal, which injured none of the crew. Qatar and the UAE blamed Iran, and Kuwait said the attack threatens maritime security. This run found no Iranian response (Gulf News; Khaleej Times)."
+    },
+    {
+      "label": "Ken G",
+      "text": "India's shipping minister said the Indian-flagged ship Desh Mahima rescued 13 of the 23 crew of the Panama-flagged cargo ship Ken G, which US forces disabled in the Gulf of Oman on Dec 22 (Gulf News)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The latest IMO figure is still 175 confirmed incidents involving ships in the region since the war began, as of Dec 21."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent closed at $93.05 a barrel on Dec 22, the latest EIA price (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "India's shipping minister said two Indian crew of the Al Tarf are missing and three are in hospital in Sohar and Shinas, and that eight Indian crew and one Bangladeshi reached shore. Oman's coast guard is searching for the missing. Media close to the IRGC reported at least one dead and four injured on a tanker hit near the Oman coast, which Euronews could not verify (Gulf News; The Tribune; Euronews)."
+    },
+    {
+      "label": "Iraq and Qatar",
+      "text": "The Basra tanker attacks and the Al Shamal strike injured no one (Gulf News)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "This run found no casualty or damage reports from Bahrain, Saudi Arabia or other Gulf states in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "Trump said at Mar-a-Lago that the US would finish Iran off if it does not behave, and told Israel's Channel 12 he does not plan to strike Iran in the very near future. The US Mission to the UAE urged Americans to stay vigilant, citing possible Iranian, Houthi or other attacks on US interests (Gulf News)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Iraq sent officials to Tehran over the tanker attacks off Basra (Gulf News; SBS)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "Qatar's foreign ministry condemned what it called Iran's targeting of the Al Shamal, and the UAE condemned a hostile Iranian attack on the ship (Gulf News)."
+    },
+    {
+      "label": "Media",
+      "text": "The BBC appealed to the UN after an Iranian military official called the broadcaster a military target (Gulf News)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran talks in this window."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 8 days old. JINSA's Dec 22-23 update gives no launch count; this run could not open jinsa.org or the Dec 18 and Dec 21 update files, and searched for December updates.",
+    "Ship incidents: unchanged at 175 (Dec 21). The IMO's Middle East page gives no count, its press briefings page did not load, and searches found no newer figure.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran",
+      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "SBS",
+      "title": "Iran's Revolutionary Guard Claims 4 Tankers Exploded After Hitting Mines in Strait of Hormuz",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008907623"
+    },
+    {
+      "outlet": "Times of Israel",
+      "title": "Iran claims to destroy US drone boat in Hormuz",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-to-destroy-us-drone-boat-in-hormuz/"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Oman tanker attack causes multiple casualties, UAE condemns Iran",
+      "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Two Indian crew missing, three injured after projectile strikes Nicaragua-flagged tanker off Oman",
+      "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+    },
+    {
+      "outlet": "The Tribune",
+      "title": "Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman: Sonowal",
+      "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-projectile-attack-on-oil-tanker-in-gulf-of-oman-sonowal"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "US-Israel-Iran war live updates, December 24, 2026",
+      "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026"
+    },
+    {
+      "outlet": "AirNews",
+      "title": "US Rejects Iran's Claim That Naval Mines Ignited Four Tankers in Strait of Hormuz",
+      "url": "https://www.airnews.in/articles/17a5364c31-us-rejects-iran-s-claim-that-naval-mines-ignited-four-tankers-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 22-23, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+  ]
+}
