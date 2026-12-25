@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-25",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 25, 2026",
+  "window": "6:00 AM PT Dec 24 to 6:00 AM PT Dec 25, 2026",
+  "generated_at": "2026-12-25T06:20:00-08:00",
+  "top_line": "Iran's military said more tankers struck sea mines and caught fire in and east of the Strait of Hormuz on Thursday and Friday, which puts Iran's own count at 12 to 14 vessels in two days, and the IRGC and Iran's army said they downed three US drones, two MQ-9 Reapers and an MQM-170 (Gulf News, citing IRNA; Iran International). Separately, UKMTO said a tanker leaving the strait reported an attack 19 nautical miles northeast of Khasab, Oman, on Thursday afternoon, and that its crew is safe. Kuwait's army said its air defences countered hostile drones overnight (Iran International; Gulf News).\n\nNo non-Iranian source has confirmed the new mine claims or the drone claims. The US military has not commented on the drone claims, Treasury Secretary Scott Bessent rejected Iran's claims and said the strait stays open to ships not linked to the IRGC, and the US-led JMIC said no official or national authority has confirmed any Iranian claim of a mine strike on a tanker (Gulf News; Iran International; Maritime Executive). Iran named none of the ships, and this run found no shipowner or flag state that reported a mine strike.",
+  "launches_and_strikes": [
+    {
+      "label": "Kuwait",
+      "text": "Kuwait's army said early Friday that its air defences were countering hostile drone attacks and that the explosions residents heard were interceptions. It reported no casualties and did not say where the drones came from (Gulf News, citing KUNA). This run found no other confirmed Iranian launches at Gulf states or US forces in this window."
+    },
+    {
+      "label": "Drone claims",
+      "text": "The IRGC said it shot down an MQ-9 south of Jask on Thursday, and that its electronic warfare unit brought down a second MQ-9, call sign WARCAT 33, over the central Gulf, which it said other US drones then destroyed with Hellfire missiles. Iran's army said its air defences shot down an MQM-170 south of Qeshm Island, and Fars published photos it said show the wreckage. The US military has not confirmed any of the losses, and the IRGC offered no verifiable evidence for the WARCAT 33 claim (Gulf News; Iran International)."
+    },
+    {
+      "label": "Houthis",
+      "text": "The Saudi-led coalition said Saudi air defences intercepted and destroyed a Houthi drone heading for the Riyadh region on Friday, with no casualties or damage (Gulf News, citing SPA)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Two security sources told Reuters that an attack on two Kataib Hezbollah vehicles at Jurf al-Sakhar, south of Baghdad, killed at least five people on Thursday. A US official told Iran International that US forces did not carry it out, and no one has said who did (Iran International; Gulf News)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA lists updates dated Dec 18, 21 and 23, but this run could not open them (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "The IRGC Navy said on Thursday that three oil tankers it said were under US aircraft escort exploded and caught fire after hitting mines, one in the eastern strait and two in the western strait. On Friday it said two more tankers caught fire after separate explosions east of the strait, north of Ghanam Island, and accused both of smuggling oil through ship-to-ship transfers. Iran's army said a third vessel hit a mine a few hours earlier. Iranian counts of vessels hit over two days ranged from 12 to 14, and the IRGC warned that its action against violators would not stop at the strait. No statement named the ships (Gulf News, citing IRNA)."
+    },
+    {
+      "label": "Response",
+      "text": "The JMIC said no official or national authority has confirmed Iranian claims of mine strikes on tankers, and Bessent rejected Iran's claims (Maritime Executive; Gulf News). This run found no UKMTO, shipowner or flag state comment on the new claims."
+    },
+    {
+      "label": "Khasab",
+      "text": "UKMTO said a tanker on its outbound passage reported a security incident 19 nautical miles northeast of Khasab at about 1634 UTC Thursday, and UKMTO classed it as an attack. The crew is safe and UKMTO reported no environmental damage. UKMTO did not name the ship or say what struck it (Iran International; APA; Gulf News)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Iran International, citing Shafaq News, reported that attackers targeted another tanker off Basra on Thursday, and Shafaq counts at least nine maritime attacks there since Dec 15. Four port and industry sources told Reuters that Iraq's southern oil exports continued normally (Iran International)."
+    },
+    {
+      "label": "IMO count",
+      "text": "Maritime Executive reported on Dec 24 that the IMO counts 182 incidents and 30 seafarer deaths, but gave no as-of date, so the chart keeps the IMO's 175 confirmed incidents as of Dec 21 (Maritime Executive)."
+    },
+    {
+      "label": "Oil",
+      "text": "Brent closed at $93.05 a barrel on Dec 22, the latest EIA price (US EIA)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "UKMTO said the crew of the tanker attacked off Khasab is safe. The two Indian seafarers missing since Thursday morning's strike on the Al Tarf off Shinas remain missing, and Oman's coast guard is still searching (Gulf News; Maritime Executive)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Reuters reported at least five dead in the Jurf al-Sakhar attack (Iran International)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "Kuwait and Saudi Arabia reported no casualties or damage from Thursday's and Friday's interceptions (Gulf News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "United States",
+      "text": "Trump said late Thursday at Mar-a-Lago that the US controls Iran's oil and the strait and that a tremendous victory is near. On a NORAD Santa-tracking call on Friday he said Iran would not be around very long if it does not behave (Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "An IRGC Christmas message carried by IRNA warned that renewed airstrikes could halt 25 million barrels of oil and 2 billion cubic metres of gas a day of regional output for two to three years. Parliament speaker Mohammad Bagher Ghalibaf told Chinese media that Iran took special measures to ease the passage of Chinese ships through Hormuz (Gulf News)."
+    },
+    {
+      "label": "France",
+      "text": "Macron said he conveyed France's strongest condemnation of Iran's hostile actions against France in a call with President Pezeshkian. Pezeshkian's office said he rejected French allegations of cyberattacks as baseless (Gulf News)."
+    },
+    {
+      "label": "UAE",
+      "text": "The UAE embassy in Beirut urged UAE citizens there to exercise extreme caution (Gulf News)."
+    },
+    {
+      "label": "Talks",
+      "text": "This run found no report of new US-Iran talks in this window."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 9 days old. jinsa.org lists Iran War Updates dated Dec 18, 21 and 23, but this run could not open their PDFs, and searches for December updates found no newer launch count.",
+    "Ship incidents: unchanged at 175 (Dec 21). Maritime Executive reported an IMO count of 182 incidents and 30 seafarer deaths on Dec 24 but gave no as-of date, so this run added no row. The IMO's Middle East page gives no count, and its press briefings and incident list pages did not load.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump claims US controls Iran's oil and Hormuz as Tehran says three US drones downed",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Iran claims 3 US drones downed in Gulf as tensions escalate",
+      "url": "https://gulfnews.com/world/mena/iran-claims-3-us-drones-downed-in-gulf-as-tensions-escalate-1.500795632"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "300 days of US/Israel-Iran war: What happens next - what UAE residents need to know today (Dec. 25, 2026)",
+      "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Tanker reports security incident exiting Strait of Hormuz, UKMTO says",
+      "url": "https://www.iranintl.com/en/202612241188"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Iran's army says it shot down MQM-170 drone near Strait of Hormuz",
+      "url": "https://www.iranintl.com/en/202612246006"
+    },
+    {
+      "outlet": "APA",
+      "title": "UKMTO reports another tanker attack in Strait of Hormuz",
+      "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+    },
+    {
+      "outlet": "Maritime Executive",
+      "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated",
+      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "JINSA Online (Iran War Update list)",
+      "url": "https://jinsa.org/"
+    }
+  ]
+}
