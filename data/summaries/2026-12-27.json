@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-27",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 27, 2026",
+  "window": "6:00 AM PT Dec 26 to 6:00 AM PT Dec 27, 2026",
+  "generated_at": "2026-12-27T06:30:00-08:00",
+  "top_line": "UKMTO said an unknown projectile hit a tanker's engine room 69 nautical miles northeast of Saudi Arabia's Jubail at 22:45 UTC on Saturday and started a fire on the upper deck, the second strike in that area since Friday. The crew are safe and no one has claimed the attack (Defcon Level, citing UKMTO; TASS; The New Arab). In Riyadh, Saudi Civil Defence said debris from an intercepted missile killed two women and injured 24 people on Saturday, the first deaths there from such attacks since October, and the Houthis said they had attacked two power stations in the city (Al Jazeera).\n\nIran's IRGC Navy said two more tankers hit mines and caught fire early Sunday, one north of Oman's Umm al-Ghanam Island and one west of the strait, but no non-Iranian source has confirmed this, and Iran named none of the ships (Iran International; Middle East Monitor, citing Anadolu). This run found no comment on the claim from CENTCOM, UKMTO, Oman, a shipowner or a flag state. About an earlier claim, CENTCOM said on Dec 13 that no ship has ever hit a sea mine in the strait's internationally recognised traffic lanes (Newsage; Shafaq News).",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "Saudi authorities blamed the Houthis for the missile whose debris fell on Riyadh on Saturday. The Houthis said they attacked two power stations in Riyadh, and their spokesperson Yahya Saree warned of further escalation. Neither side gave a count of missiles or drones, and Saudi Arabia gave no interception figures (Al Jazeera)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The Saudi-led coalition said on Saturday that it took action against four vessels it accused of supplying the Houthis, without saying what action. Houthi-affiliated media reported air attacks on two Yemeni ports and a deadly bombing in Sanaa, with no figures (Al Jazeera)."
+    },
+    {
+      "label": "Lebanon",
+      "text": "The IDF said it killed Hezbollah chief of staff Bilal Abu Issa in an air strike near Beirut on Saturday night, and Hezbollah confirmed his death on Sunday. On Sunday the IDF said it struck a missile manufacturing site near Janta in the Beqaa Valley and a weapons depot in Nabi Chit after evacuation warnings (ABC News; Times of Israel)."
+    },
+    {
+      "label": "Iran",
+      "text": "This run found no confirmed Iranian missile or drone launches at Gulf states or US forces in this window, and no CENTCOM report of new US strikes."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA's Dec 22-23 update says its next update is due Jan 4 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Jubail",
+      "text": "In warning 271-26, UKMTO said an unknown projectile struck a tanker's engine room 69 nautical miles northeast of Jubail at 22:45 UTC on Dec 26, causing a fire on the upper deck, and classed it as an attack. All crew are safe and accounted for, UKMTO reported no environmental impact, and it advised ships to transit with caution while authorities investigate. UKMTO did not name the ship. TASS treats it as a new incident, separate from Friday's strike in roughly the same area (Defcon Level, citing UKMTO; TASS; The New Arab)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "The IRGC Navy said two oil tankers exploded and caught fire after hitting naval mines early Sunday while transferring crude between ships, one north of Umm al-Ghanam Island and the other west of the strait. It accused both of oil smuggling and warned that it would punish ships using an alternative southern route, with measures not confined to that area. Middle East Monitor also carried an Iranian army statement, via IRNA, that two tankers caught fire east of the strait after entering a restricted area. It is unclear whether this repeats the army's Friday-night claim in yesterday's summary. Neither statement named a ship (Iran International; Middle East Monitor)."
+    },
+    {
+      "label": "Response",
+      "text": "This run found no CENTCOM, UKMTO, JMIC, shipowner or flag state statement on the new mine claims. Al Jazeera attributed them to Iranian authorities only (Al Jazeera)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The chart keeps 175 confirmed incidents as of Dec 21. The IMO's pages did not load in this run (IMO)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Riyadh",
+      "text": "Saudi Civil Defence said the two women killed were Egyptian and Syrian nationals. Eight of the 24 injured are Saudis and the rest come from seven other countries, and the debris damaged civilian buildings (Al Jazeera)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Government military spokesperson Majed Abdullah al-Nazili said a Houthi attack on a school sheltering displaced people in Taiz killed seven and wounded 60. No other source has confirmed the toll (Al Jazeera)."
+    },
+    {
+      "label": "Ships",
+      "text": "UKMTO said the crew of the tanker struck off Jubail are safe. Iran gave no casualty figures for the tankers it said hit mines (Defcon Level, citing UKMTO; Middle East Monitor)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iraq",
+      "text": "Kataib Hezbollah told residents within 250 metres of the US embassy in Baghdad to leave, said Prime Minister Ali al-Zaidi had crossed red lines by arresting its members, and urged people to withdraw deposits from a bank it said al-Zaidi owns within three days. The prime minister's office said it raised combat readiness to the highest level (ABC News, citing AP)."
+    },
+    {
+      "label": "Iran on Iraq",
+      "text": "Iranian MPs Esmail Kowsari and Fadahossein Maleki urged al-Zaidi to stop arresting Kataib Hezbollah and other commanders, and Maleki warned of possible civil war in Iraq. MP Alireza Salimi said Tehran had prepared retaliation for a rise in assassinations and dismissed talks with Washington (Iran International)."
+    },
+    {
+      "label": "Nuclear",
+      "text": "Atomic Energy Organization of Iran head Mohammad Eslami said Iran is not negotiating to send its enriched uranium stockpile abroad, that nuclear work continues, and that the IAEA needs an agreed protocol before it inspects bombed sites (Iran International, citing IRNA)."
+    },
+    {
+      "label": "Lebanon",
+      "text": "President Joseph Aoun called the Israeli strikes a dangerous escalation and a violation of Lebanon's sovereignty (ABC News)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 11 days old. This run opened JINSA's Dec 22-23 update, but its text did not include the launch total. jinsa.org itself did not load, and searches for December updates found no newer count. JINSA says its next update is due Jan 4.",
+    "Ship incidents: unchanged at 175 (Dec 21). The IMO's pages did not load, and searches found no newer IMO count with a date, so this run added no row.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+    },
+    {
+      "outlet": "Defcon Level",
+      "title": "United Kingdom Maritime Trade Operations: Tanker Struck by Unknown Projectile Northeast of Jubail, Saudi Arabia",
+      "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-struck-by-unknown-projectile-northeast-of-jubail-saudi-arabia"
+    },
+    {
+      "outlet": "TASS",
+      "title": "UKMTO reports new attack on tanker off coast of Saudi Arabia",
+      "url": "https://tass.com/world/2241631"
+    },
+    {
+      "outlet": "The New Arab",
+      "title": "Tanker struck by unknown projectile off Saudi Arabia",
+      "url": "https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Live - Iran's nuclear chief says no slowdown in nuclear work, no uranium transfer talks",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+      "outlet": "Middle East Monitor",
+      "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+      "url": "https://www.middleeastmonitor.com/20261227-iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/"
+    },
+    {
+      "outlet": "Newsage",
+      "title": "IRGC says more tankers hit naval mines in Hormuz, US military rejects claim",
+      "url": "https://www.newsage.in/naval-mines-hormuz-irgc-tankers-centcom-denies/"
+    },
+    {
+      "outlet": "Shafaq News",
+      "title": "IRGC: Two tankers hit mines in Hormuz",
+      "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+      "outlet": "Times of Israel",
+      "title": "Liveblog, December 27, 2026",
+      "url": "https://www.timesofisrael.com/liveblog-december-27-2026/"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 22-23, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+  ]
+}
