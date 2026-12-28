@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-28",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 28, 2026",
+  "window": "6:00 AM PT Dec 27 to 6:00 AM PT Dec 28, 2026",
+  "generated_at": "2026-12-28T06:08:00-08:00",
+  "top_line": "UKMTO reported two more tankers hit by unknown projectiles in the Strait of Hormuz: one 18 nautical miles northeast of Oman's Khasab at 19:02 UTC on Sunday, and one in a late report of a strike at 06:00 UTC on Dec 26, and both crews are safe (Defcon Level, citing UKMTO; The Tribune, citing ANI). On Sunday the JMIC kept its Hormuz threat level at severe, counted 251 incidents since March 1, and said further attacks on tankers are highly likely (Gulf News; gCaptain). Axios and the New York Times reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a letter dated Dec 5 proposing direct talks within days, and that Tehran has not replied (CBS News).\n\nIran's army said, in a statement on state broadcaster IRIB, that three tankers caught fire overnight after they entered a restricted zone east of the strait and hit naval mines, and, through Mehr, that its air defences took control of a US MQM-170 drone by electronic warfare and downed it south of Qeshm Island (The Tribune, citing ANI; A News, citing Anadolu). This run found no comment on the tanker claim from CENTCOM, UKMTO, a shipowner or a flag state, and Iran named none of the ships. The US military has not confirmed the drone claim (Tilt).",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia",
+      "text": "Coalition spokesman Maj. Gen. Turki al-Maliki said a Houthi attack hit a transformer at a power transmission station in Jeddah on Sunday and promised a firm response. He gave no damage or casualty figures (TASS; Gulf News). Saudi air defences intercepted three Houthi drones, two heading for western Saudi Arabia and one for Riyadh (Gulf News). An earlier coalition statement carried by the Saudi Press Agency gave two (Defcon Level)."
+    },
+    {
+      "label": "Houthi claims",
+      "text": "The Houthis said they struck Power Plant No. 8 and another site in Riyadh, four targets at Jeddah port and the 18th Brigade headquarters in Jizan, without naming the weapons used. The coalition has confirmed only the Jeddah transformer (tafs.uz)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi-run Al Masirah TV said a Saudi air strike on a market in Taiz governorate killed 11 people and wounded 21 on Sunday, and Saudi Arabia did not comment (The Nation). A later Khaleej Times report, citing Houthi-run TV, put the toll from a Saudi strike at 18 or more. It is unclear whether this is the same strike. Houthi-run Saba also reported Saudi strikes on the presidential palace in Sanaa, a power plant and a warehouse, and the coalition released footage of strikes it said hit Houthi military assets (The Nation; Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Apart from the drone claim, this run found no confirmed Iranian missile or drone launches at Gulf states or US forces in this window, and no CENTCOM report of new US strikes."
+    },
+    {
+      "label": "Lebanon",
+      "text": "Three explosions shook Beirut's southern suburbs on Monday. The Israeli military denied carrying out strikes, and Hezbollah blamed a fire at a shoe factory (Khaleej Times; The National). Gulf News reported fresh Israeli strikes on the southern suburbs, which conflicts with the Israeli denial."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA's Dec 17-18, Dec 19-21 and Dec 22-23 updates do not give the total, and its next update is due Jan 4 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Khasab",
+      "text": "In warning 273-26, UKMTO said the master of an inbound tanker reported an unknown projectile strike 18 nautical miles northeast of Khasab, Oman, at 19:02 UTC on Dec 27. All crew are safe, UKMTO reported no damage or environmental impact, and authorities are investigating. UKMTO did not name the ship (Defcon Level, citing UKMTO)."
+    },
+    {
+      "label": "Strait of Hormuz",
+      "text": "In warning 274-26, UKMTO said a verified source gave a late report of an unknown projectile striking an outbound tanker in the strait at 06:00 UTC on Dec 26. The ship continued its voyage and all crew are safe (Defcon Level, citing UKMTO; The Tribune, citing ANI)."
+    },
+    {
+      "label": "JMIC",
+      "text": "The JMIC's Dec 27 advisory counted 251 maritime security incidents since March 1, including six attacks in the previous 79 hours, and 16 ships struck in the strait since Dec 1. It kept the threat level at severe (Gulf News; Iran International)."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO's tally stood at 184 confirmed incidents and 32 seafarer deaths as of Dec 26, up from 175 incidents on Dec 21 (gCaptain; Marine Insight)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "Iran's army said three tankers caught fire between 9 pm and the next morning east of the strait after they switched off their tracking systems, ignored Iranian warnings and hit naval mines. Iran's navy told shipowners to follow the transit rules set by Iran's armed forces. Iran named no ship, and no non-Iranian source has confirmed the fires (The Tribune, citing ANI and IRIB). Gulf News notes that no one has independently verified Iran's earlier claims of four tankers hitting mines (Gulf News)."
+    },
+    {
+      "label": "Transits",
+      "text": "Gulf News, citing CENTCOM, said US forces escorted 105 ships through the strait from Dec 24 to 26, about 35 a day against about 138 a day before the war, and that about 310 ships sat at monitored anchorages on Dec 27 (Gulf News)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "The IMO confirmed that two seafarers died and three were injured on the Nicaragua-flagged tanker Al Tarf, struck off Oman on Dec 24. UKMTO said all crew are safe on both tankers struck this window (Marine Insight; gCaptain; Defcon Level, citing UKMTO)."
+    },
+    {
+      "label": "Lebanon",
+      "text": "Lebanon's Health Ministry said Saturday's Israeli strike at Dawhet al-Hoss, south of Beirut, killed three people, including Hezbollah military chief Mohammad Ali Sharaf, known as Hajj Abu Issa, the man the Israeli military called Bilal Abu Issa. The strike also killed a General Security warrant officer and a woman, and wounded a child and his mother (L'Orient Today; Al Jazeera)."
+    },
+    {
+      "label": "Yemen",
+      "text": "Houthi-run media give 11 killed and 21 wounded in the Taiz market strike, a figure no other source has confirmed (The Nation)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition gave no damage or casualty figures for the Jeddah transformer attack (TASS; Gulf News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "US letter",
+      "text": "According to Axios, the letter was dated Dec 5 and reached Tehran around Dec 10. It said the US would no longer talk through mediators, asked Iran to name its representative, and offered no immediate relief on sanctions or the blockade. Officials told the New York Times the effort appears to have petered out. Iran's Fars agency said Tehran ignored the letter, which gave a WhatsApp number for direct contact. Foreign Ministry spokesman Esmail Baghaei accused the US of leaking the story to paint Iran as rejecting diplomacy and said Iran is committed to diplomacy (CBS News; Iran International)."
+    },
+    {
+      "label": "Trump",
+      "text": "President Trump told Fox News that Iran is treading on very dangerous territory (CBS News), and questioned Tehran's claim that its nuclear programme is advancing faster (Gulf News)."
+    },
+    {
+      "label": "Iran budget",
+      "text": "Iran unveiled a budget of 110,162 trillion rials (about $38bn, by Al Jazeera's figures) and said it will spend almost 13 percent on defence (Al Jazeera; The National)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Iraq appointed new navy and air defence commanders after Kataib Hezbollah threatened Prime Minister Ali al-Zaidi's business partners and residents near the US embassy in Baghdad (Gulf News; The National)."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 175 to 184 confirmed incidents, with 32 seafarer deaths (IMO tally as of Dec 26, via gCaptain and Marine Insight).",
+    "Launches: unchanged at 775 (Dec 16), now 12 days old. This run checked JINSA's reports page and opened its Dec 17-18, Dec 19-21 and Dec 22-23 updates, none of which gives the launch total. The jinsa.org home page did not load. JINSA says its next update is due Jan 4.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Defcon Level",
+      "title": "UKMTO: Tanker Struck by Unknown Projectile Northeast of Khasab, Oman",
+      "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+    },
+    {
+      "outlet": "Defcon Level",
+      "title": "UKMTO: Tanker Struck by Unknown Projectile in Strait of Hormuz",
+      "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "The Tribune",
+      "title": "Tanker hit by projectile in Strait of Hormuz, UKMTO reports crew safe",
+      "url": "https://www.tribuneindia.com/news/world/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe/"
+    },
+    {
+      "outlet": "A News",
+      "title": "Iranian army says it downed US drone near Strait of Hormuz",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+    },
+    {
+      "outlet": "Tilt",
+      "title": "Iran Claims It Downed 13th US MQM-170 Drone and Intercepted Others Near Strait of Hormuz",
+      "url": "https://tilt.now/news/story/2026-12-27-iran-claims-it-downed-13th-us-mqm-170-drone-and-intercepted-1q17lfwdq0kgykus2npw36vwt"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "US/Israel-Iran War: 10 things UAE residents need to know today (Dec. 28, 2026)",
+      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
+    },
+    {
+      "outlet": "gCaptain",
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+    },
+    {
+      "outlet": "Marine Insight",
+      "title": "IMO Confirms Death Of 2 Seafarers Aboard Oil Tanker Al Tarf Struck Off Oman",
+      "url": "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "Maritime security incidents in Middle East waters reach 251 since March",
+      "url": "https://www.iranintl.com/en/202612275953"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "US push for diplomacy goes unanswered amid Iran's taboo on direct talks",
+      "url": "https://www.iranintl.com/en/202612273098"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded",
+      "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+    },
+    {
+      "outlet": "TASS",
+      "title": "Houthis attack power substation in Saudi Arabia's Jeddah - coalition",
+      "url": "https://tass.com/world/2241711"
+    },
+    {
+      "outlet": "Defcon Level",
+      "title": "Saudi-led Coalition: Air Defenses Intercept Two Houthi Drones Headed Toward Western Saudi Arabia",
+      "url": "https://www.defconlevel.com/alert/2026-12-27-saudi-led-coalition-air-defenses-intercept-two-houthi-drones-headed-toward-western-saudi-arabia"
+    },
+    {
+      "outlet": "tafs.uz",
+      "title": "Houthis claim four attacks on sites in Riyadh, Jeddah and Jizan",
+      "url": "https://tafs.uz/en/2026/12/28/houthis-claim-four-attacks-on-sites-in-riyadh-jeddah-and-jizan"
+    },
+    {
+      "outlet": "The Nation",
+      "title": "11 killed in reported Saudi strike on Yemen market",
+      "url": "https://www.nation.com.pk/28-Dec-2026/11-killed-reported-saudi-strike-yemen-market"
+    },
+    {
+      "outlet": "Khaleej Times",
+      "title": "US asked Iran for direct talks to break diplomatic stalemate: Iranian official",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026"
+    },
+    {
+      "outlet": "The National",
+      "title": "Iran war latest: US 'sought direct talks in letter ignored by Tehran'",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-us-letter-whatsapp-number/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Israeli strike kills Hezbollah's chief of staff near Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    {
+      "outlet": "L'Orient Today",
+      "title": "What we know about slain Hezbollah military chief Mohammad Ali Sharaf",
+      "url": "https://today.lorientlejour.com/article/1558938/what-we-know-about-killed-hezbollah-military-chief-mohammad-ali-sharaf.html"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 22-23, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+  ]
+}

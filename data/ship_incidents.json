@@ -106,5 +106,11 @@
     "confirmed_incidents": 175,
     "seafarer_deaths": null,
     "source": "IMO confirmed incidents as of Dec 21, via Engine (Dec 22, 2026)"
+  },
+  {
+    "date": "2026-12-26",
+    "confirmed_incidents": 184,
+    "seafarer_deaths": 32,
+    "source": "IMO tally as of Dec 26, via gCaptain (Dec 27, 2026) and Marine Insight (Dec 28, 2026)"
   }
 ]
