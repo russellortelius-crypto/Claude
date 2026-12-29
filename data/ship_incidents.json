@@ -112,5 +112,11 @@
     "confirmed_incidents": 184,
     "seafarer_deaths": 32,
     "source": "IMO tally as of Dec 26, via gCaptain (Dec 27, 2026) and Marine Insight (Dec 28, 2026)"
+  },
+  {
+    "date": "2026-12-28",
+    "confirmed_incidents": 187,
+    "seafarer_deaths": 32,
+    "source": "IMO incident register as of Dec 28, via Business Upturn (Dec 29, 2026) and Iran International (Dec 29, 2026)"
   }
 ]

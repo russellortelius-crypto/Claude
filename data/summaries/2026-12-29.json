@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-29",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 29, 2026",
+  "window": "6:00 AM PT Dec 28 to 6:00 AM PT Dec 29, 2026",
+  "generated_at": "2026-12-29T06:06:00-08:00",
+  "top_line": "An Indian seafarer, Tudar Bellarmine Fernando, died after an attack that India's shipping minister called a drone strike on the Antigua and Barbuda-flagged bulk carrier Ocean Freedom, which UKMTO said a projectile hit 9 nautical miles east of Kumzar, Oman, on Monday (Business Upturn; Baird Maritime). Qatar's Nakilat said several unidentified objects hit and damaged its LNG carrier Bu Samra in the Strait of Hormuz the same day, without injuring the crew, and UKMTO reported a third ship, a tanker, hit 7 nautical miles north of Khasab (The Peninsula; Express Tribune). CENTCOM said a US aircraft destroyed an IRGC sea drone that it suspected was trying to lay mines in the strait, and the IMO's tally rose to 187 confirmed incidents and 32 seafarer deaths (Fox News; Iran International).\n\nThe IRGC Navy said, in a statement carried by Iranian state media, that three tankers using unauthorised routes under US air cover struck sea mines and caught fire, one north of Khasab and two in the western part of the strait. It named none of the ships (Iran International; Express Tribune). No non-Iranian source has confirmed the mine claim: this run found no comment on it from CENTCOM, UKMTO, a shipowner or a flag state, UKMTO described the strikes it recorded near Khasab as unidentified projectiles, and CENTCOM did not answer the Daily Caller's questions about the latest strikes (Kayhan Life, citing Reuters; Daily Caller).",
+  "launches_and_strikes": [
+    {
+      "label": "US and Iran",
+      "text": "CENTCOM said a US military aircraft used precision munitions to destroy an Iranian sea drone on Dec 28 after the IRGC launched it from Iran's central coast. CENTCOM suspected the drone of trying to lay mines in the Strait of Hormuz and did not say whether it had laid any (Fox News; Gulf News). This run found no confirmed Iranian missile or drone launches at Gulf states or US forces in this window, and no report of new US strikes on Iran."
+    },
+    {
+      "label": "Saudi Arabia and Yemen",
+      "text": "This run found no coalition report of new Houthi launches after the three drones it said it intercepted on Monday morning, covered in yesterday's summary. Coalition spokesman Maj. Gen. Turki al-Maliki called false a Houthi claim that coalition forces hit the Republican Palace in Sanaa. Yemen's government said its forces attacked Houthi positions on the Taiz, Lahij and Marib fronts, and a Houthi military spokesman said Houthi forces recorded 136 air raids on Sanaa and five other provinces in 24 hours, a figure no other source has confirmed (Al Jazeera)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA's newest update covers Dec 22-23 and does not give the total (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Ocean Freedom",
+      "text": "In warning 275-26, UKMTO said a projectile hit the outbound bulk carrier, which it first called a tanker, on the starboard side of the bridge at 10:10 UTC on Dec 28, about 9 nautical miles east of Kumzar. The master reported one crew member injured, and the ship continued under its own power. TradeWinds reported that Dubai-based Ozellar Ship Management confirmed that a seafarer died (Baird Maritime). India's shipping minister Sarbananda Sonowal said a drone attack targeted the ship, which had 17 Indian seafarers aboard, and that it diverted to Khor Fakkan, UAE (Business Upturn; Gulf News)."
+    },
+    {
+      "label": "Khasab",
+      "text": "In warning 276-26, UKMTO said an unknown projectile struck a tanker sailing out of the Gulf about 7 nautical miles north of Khasab, Oman, late on Monday. All crew are safe and UKMTO reported no environmental impact. UKMTO did not name the ship (Express Tribune; Kayhan Life, citing Reuters; Gulf News)."
+    },
+    {
+      "label": "Bu Samra",
+      "text": "Nakilat said several unidentified objects hit its LNG carrier Bu Samra while it was transiting the Strait of Hormuz on Monday. The ship is damaged, no crew were injured, and Nakilat is still assessing the damage and any pollution. Nakilat named no attacker and called any action that endangers seafarers and shipping unacceptable (The Peninsula; TASS)."
+    },
+    {
+      "label": "Iraq",
+      "text": "UKMTO said a tanker reported an unidentified projectile exploding near its starboard side about 42 nautical miles south of Al Faw, Iraq, on Dec 29, with no damage, casualties or environmental impact (Gulf News)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "The IRGC Navy said three tankers struck sea mines and caught fire while trying to transit the strait. It gave no ship names, flags, cargoes or casualties (Express Tribune; Iran International). This is a separate statement from the army's claim of three tanker fires east of the strait reported in yesterday's summary. No non-Iranian source has confirmed either claim."
+    },
+    {
+      "label": "IMO count",
+      "text": "The IMO's incident register listed 187 confirmed incidents and 32 seafarer deaths as of Dec 28, up from 184 incidents on Dec 26. The register listed Ocean Freedom with one injured seafarer, so the 32 may not yet include the Indian sailor's death (Business Upturn; Iran International)."
+    },
+    {
+      "label": "Blockade",
+      "text": "UANI said at least 53 tankers carrying Iranian oil remain off Iran's coast under the US naval blockade, and that US forces have redirected 175 ships and disabled eight since the blockade resumed in July (UANI; Iran International)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "One Indian seafarer, Tudar Bellarmine Fernando, died on Ocean Freedom, and India's Foreign Ministry said the other 16 Indian crew are safe. Bu Samra is damaged, with no crew hurt. UKMTO reported all crew safe on the tanker hit off Khasab and no damage to the tanker off Al Faw (Business Upturn; The Peninsula; Gulf News)."
+    },
+    {
+      "label": "Yemen",
+      "text": "The government-affiliated Taiz Siege Affairs Office said Houthi shelling of Taiz and its outskirts killed at least two civilians and wounded five on Monday (Al Jazeera)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "This run found no new casualty or damage reports in Saudi Arabia."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Trump",
+      "text": "At a Palm Beach news conference on US strikes on Cuba, President Trump said the US has total control of the Strait of Hormuz and that Iran is in its final period. He said the US has not fought Iran for months, that he is open to striking Iran again, and that the US has seen no activity at the Pickaxe Mountain nuclear site (ABC News; Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi called the US a significant and urgent threat to global peace after the strikes on Cuba (Al Jazeera). Foreign Ministry spokesman Esmaeil Baghaei said Iran will not negotiate unless the US lifts sanctions, ends its naval blockade and stops hostilities on all fronts, and Araghchi discussed developments by phone with Omani Foreign Minister Badr Albusaidi, according to IRNA (Gulf News, citing Reuters and IRNA)."
+    },
+    {
+      "label": "India",
+      "text": "India's Foreign Ministry spokesman Randhir Jaiswal condemned the attack on Ocean Freedom in the strongest terms, called for an end to attacks on commercial shipping and for safe passage through international waterways, and said India's mission in the UAE is arranging to bring the sailor's remains home (Business Upturn; Gulf News)."
+    }
+  ],
+  "chart_updates": [
+    "Ship incidents: 184 to 187 confirmed incidents, with seafarer deaths unchanged at 32 (IMO register as of Dec 28, via Business Upturn and Iran International).",
+    "Launches: unchanged at 775 (Dec 16), now 13 days old. This run checked jinsa.org, JINSA's reports page and searches for December updates. The newest update covers Dec 22-23 and does not give the launch total.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Business Upturn",
+      "title": "'Attacks on ships must stop, safe passage must be restored': India condemns Hormuz strike that killed Indian sailor",
+      "url": "https://businessupturn.com/nation/indian-sailor-killed-in-strait-of-hormuz-attack-india-condemns-strike-on-mv-ocean-freedom/"
+    },
+    {
+      "outlet": "Baird Maritime",
+      "title": "Seafarer killed after projectiles strike at least four vessels in Strait of Hormuz over three-day period",
+      "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump claims 'total control' of Hormuz as tankers hit off Oman, US destroys suspected Iranian sea drone",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
+    {
+      "outlet": "The Peninsula",
+      "title": "Qatar's LNG carrier hit by multiple unidentified objects in Strait of Hormuz",
+      "url": "https://thepeninsulaqatar.com/article/29/12/2026/qatars-lng-carrier-hit-by-multiple-unidentified-objects-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "TASS",
+      "title": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
+      "url": "https://tass.com/world/2242643"
+    },
+    {
+      "outlet": "Express Tribune",
+      "title": "Iran's Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz",
+      "url": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz",
+      "url": "https://www.iranintl.com/en/202612299619"
+    },
+    {
+      "outlet": "Iran International",
+      "title": "At least 53 tankers carrying Iranian oil remain off Iran's coast, UANI says",
+      "url": "https://www.iranintl.com/en/202612298442"
+    },
+    {
+      "outlet": "Kayhan Life",
+      "title": "Two Tankers Struck by Projectiles Near Oman While Transiting Hormuz",
+      "url": "https://kayhanlife.com/news/iran/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/"
+    },
+    {
+      "outlet": "Daily Caller",
+      "title": "Seems Like Ships Can't Stop Getting Hit In Strait Of Hormuz",
+      "url": "https://dailycaller.com/2026/12/28/ships-struck-strait-hormuz-iran-ukmto-centcom"
+    },
+    {
+      "outlet": "Fox News",
+      "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+      "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Yemeni government forces advance in Taiz, Lahij: What's the latest?",
+      "url": "https://www.yahoo.com/news/world/articles/yemeni-government-forces-advance-taiz-144010451.html"
+    },
+    {
+      "outlet": "UANI",
+      "title": "Iran Shipping Update: December 28, 2026",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-28-2026"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 22-23, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+  ]
+}
