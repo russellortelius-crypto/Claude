@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-30",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 30, 2026",
+  "window": "6:00 AM PT Dec 29 to 6:00 AM PT Dec 30, 2026",
+  "generated_at": "2026-12-30T06:40:00-08:00",
+  "top_line": "Iran's navy said four tankers caught fire east of the Strait of Hormuz after hitting mines between Tuesday and early Wednesday, and the IRGC Navy said two more tankers on unauthorized routes hit mines and caught fire, one near Oman's Musandam Peninsula and one in the western strait. Neither force named the ships or reported casualties (The Defense Post; Trend). UKMTO said an unknown projectile struck an inbound tanker in the strait at 20:30 UTC on Dec 29, and another struck a tanker at Saudi Arabia's Jazan refinery early on Dec 30, with all crew safe in both cases (Gulf News).\n\nNo non-Iranian source has confirmed the latest mine claims: this run found no comment on them from CENTCOM, UKMTO, JMIC, a shipowner or a flag state, and UKMTO described the inbound tanker strike as an unknown projectile without naming a cause or an attacker (The Defense Post; Gulf News). JMIC said on Dec 27 that earlier Iranian mine claims remained uncorroborated, and CENTCOM maintains that US forces have cleared the main shipping lanes of mines (gCaptain).",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia and Yemen",
+      "text": "The Saudi-led coalition said its air defenses intercepted and destroyed two Houthi drones launched toward southern and western Saudi Arabia and two Houthi cruise missiles on Wednesday, Dec 30. Spokesman Maj. Gen. Turki al-Maliki said the coalition would respond militarily against the sources of the threats, and the coalition gave no details of targets or damage (Asharq Al-Awsat; Anadolu Agency; The Gulf Observer). Houthi military spokesman Yahya Saree claimed attacks on energy facilities in Najran and Jazan, an Aramco pumping station near Yanbu and Abha International Airport, and told ships to leave seven Saudi Red Sea ports. Saudi authorities have not confirmed those attacks (Gulf News)."
+    },
+    {
+      "label": "US and Iran",
+      "text": "This run found no confirmed Iranian missile or drone launches at Gulf states or US forces, and no new US strike on Iran, in this window. Yesterday's summary covered CENTCOM's destruction of an IRGC sea drone on Dec 28."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. This run could not open JINSA's site or its update PDFs, and searches found no newer total."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Inbound tanker",
+      "text": "In warning 279-26, UKMTO said an unknown projectile struck a tanker on an inbound transit of the Strait of Hormuz at 00:30 Gulf time on Dec 30 (20:30 UTC Dec 29), citing a verified source. All crew are safe and UKMTO reported no environmental impact. UKMTO did not name the ship or say who fired (Gulf News; The Defense Post). Gulf News counted 11 tanker-related UKMTO reports from the strait in December."
+    },
+    {
+      "label": "Jazan",
+      "text": "In warning 280-26, UKMTO said an unidentified projectile struck a tanker at the Jazan refinery in Saudi Arabia at 4:46 AM Saudi time on Dec 30. All crew are safe, and UKMTO named neither the tanker nor anyone responsible. Saudi Civil Defence issued and then lifted an emergency warning for Jazan within minutes, without saying what the threat was (Gulf News)."
+    },
+    {
+      "label": "Mine claims",
+      "text": "Iran's regular navy said, via state broadcaster IRIB, that one tanker hit a mine on Tuesday and that three more hit mines in a prohibited area between 10:30 PM Tuesday and early Wednesday while sailing with navigation and identification systems off. The IRGC Navy separately said two tankers on unauthorized routes hit mines and caught fire early Wednesday, and warned shipowners that it would not treat moving oil through the strait without its permission as a violation limited to the place it occurred (The Defense Post; Trend). Neither force named a ship, flag or casualty, and The Defense Post could not independently verify the claims."
+    },
+    {
+      "label": "Incident counts",
+      "text": "This run found no IMO count newer than 187 confirmed incidents and 32 seafarer deaths as of Dec 28. JMIC's separate tally of confirmed vessel-related incidents since March 1 stood at 251 in its Dec 27 advisory (gCaptain)."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "UKMTO reported all crew safe on the tankers struck in the strait and at Jazan. Iran reported no casualties on the six tankers it said hit mines (Gulf News; The Defense Post)."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition gave no damage details for Wednesday's interceptions. This run found no other new casualty or damage reports in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Arab League",
+      "text": "Arab League Secretary-General Nabil Fahmy on Tuesday proposed a regional ceasefire covering Yemen and the Iran conflict, to begin on Feb 8, 2027, with negotiations from Feb 10, and asked mediators to engage from Dec 31 (Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Army spokesman Brig. Gen. Mohammad Akraminia said Iran would not accept new US military action in the strait and that the armed forces would respond forcefully (The Daily Spokesman). Foreign Minister Abbas Araghchi discussed regional developments by phone with UAE Foreign Minister Sheikh Abdullah bin Zayed (Gulf News)."
+    },
+    {
+      "label": "US",
+      "text": "Gulf News, citing Reuters and Axios, reported that Vice President JD Vance met Israeli National Security Adviser Nitzan Alon in Cincinnati on Tuesday and that President Trump is weighing renewed major combat against Iran. A US security advisory for Americans across the Middle East cited Iranian attacks affecting US assets in Bahrain and Kuwait and Houthi attacks on Saudi civilian airports and infrastructure, and warned of possible airspace closures (Gulf News)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 14 days old. This run could not open jinsa.org or JINSA's update PDFs, and searches for December JINSA updates found no newer total.",
+    "Ship incidents: unchanged at 187 confirmed incidents and 32 seafarer deaths (Dec 28). This run could not open the IMO's press briefings page, and searches found no newer IMO count.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "The Defense Post",
+      "title": "Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
+      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+      "outlet": "Trend",
+      "title": "IRGC reports explosions, fires aboard two oil tankers in Strait of Hormuz",
+      "url": "https://www.trend.az/iran/4262798.html"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Another tanker hit in Hormuz: UKMTO issues fresh warning as Gulf shipping risks mount",
+      "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+      "outlet": "gCaptain",
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+    },
+    {
+      "outlet": "Asharq Al-Awsat",
+      "title": "Coalition Destroys Houthi Drones, Missiles Fired at Saudi Arabia, Vows Retaliation",
+      "url": "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation"
+    },
+    {
+      "outlet": "Anadolu Agency",
+      "title": "Saudi-led coalition intercepts 2 Houthi drones, 2 cruise missiles targeting Saudi Arabia",
+      "url": "https://www.usmuslims.com/saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-390090h.htm"
+    },
+    {
+      "outlet": "The Gulf Observer",
+      "title": "Houthi Drones and Cruise Missiles Destroyed as Coalition Air Defences Foil Wednesday Morning Attack",
+      "url": "https://thegulfobserver.com/houthi-drones-cruise-missiles-coalition/"
+    },
+    {
+      "outlet": "The Daily Spokesman",
+      "title": "Iran Warns US of Crushing Response to Any New Military Action in Strait of Hormuz",
+      "url": "https://dailyspokesman.net/2026/12/30/iran-strait-of-hormuz-warning/"
+    }
+  ]
+}
