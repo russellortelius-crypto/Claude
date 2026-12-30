@@ -1984,5 +1984,23 @@
     "articles": 1,
     "all_articles": 4436,
     "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-27",
+    "articles": 103,
+    "all_articles": 56382,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-28",
+    "articles": 328,
+    "all_articles": 133909,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
+  },
+  {
+    "date": "2026-12-29",
+    "articles": 507,
+    "all_articles": 168486,
+    "source": "GDELT DOC 2.0 (global news in 65 languages, machine translated), query \"strait of hormuz\""
   }
 ]
