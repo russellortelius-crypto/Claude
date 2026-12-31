@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "title": "Persian Gulf hostilities - 24-hour summary - December 31, 2026",
+  "window": "6:00 AM PT Dec 30 to 6:00 AM PT Dec 31, 2026",
+  "generated_at": "2026-12-31T06:05:00-08:00",
+  "top_line": "Iran's army said via state broadcaster IRIB that seven oil tankers caught fire after hitting naval mines in the eastern Strait of Hormuz between 11:30 PM Wednesday and 2:00 AM Thursday local time (20:00 to 22:30 UTC Dec 30), and said the ships had entered a restricted zone without coordinating with Iran. Neither the army nor the navy, which gave a separate count of six such incidents in 24 hours, named a ship or reported casualties (Reuters via Kayhan Life and Anewz; The Express Tribune). Early Thursday the Saudi-led coalition said it intercepted a Houthi ballistic missile fired toward the Riyadh region after the Houthis declared the Majdoul commercial tower a legitimate target, and an AFP journalist heard an explosion in central Riyadh but saw no damage at the tower (The Defense Post; Business Recorder).\n\nNo non-Iranian source has confirmed the seven-tanker claim: Reuters said it could not verify the report, and this run found no comment on it from CENTCOM, UKMTO, JMIC, a shipowner or a flag state. CENTCOM said earlier this month that US forces had cleared the main shipping lanes of mines, and on Thursday it said US air assets had helped protect more than 4,500 commercial ships transiting Hormuz, without addressing the new claim (Kayhan Life; Gulf News).",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia and Yemen",
+      "text": "Coalition spokesman Maj. Gen. Turki al-Maliki said air defenses intercepted and destroyed a ballistic missile that the Houthis launched toward the Riyadh region early Thursday, Dec 31. Saudi Civil Defense sent residents an aerial threat warning and then an all-clear, and the coalition gave no damage or casualty details (The Defense Post; Gulf News). The Houthis had told people in and near the 54-story Majdoul Tower on King Fahd Road to leave. On Wednesday they claimed strikes on Riyadh's Power Station No. 8, the ports of Jeddah and Jazan, including a tanker at Jazan, and Abha International Airport. Saudi authorities have not confirmed these claims (The Defense Post)."
+    },
+    {
+      "label": "US and Iran",
+      "text": "This run found no confirmed Iranian missile or drone launches at Gulf states or US forces, and no new US strike on Iran, in this window. One site relaying unverified Telegram posts said Iran fired about 30 missiles and drones at ships in the strait on Dec 30. No official source or established outlet has confirmed it (Hamer Intel)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. This run could not open JINSA's site or its update PDFs, and searches found no newer total."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "In a statement carried by IRIB, Iran's navy said another non-compliant tanker caught fire after hitting a mine in a restricted area east of the strait on Wednesday, its sixth such incident in 24 hours. It warned shipowners that safe passage through both parts of the strait remains under direct Iranian supervision and requires prior coordination with Iran's armed forces (The Express Tribune). Iranian officials say 13 tankers have caught fire in the eastern strait over the past two nights (Anewz). Iran named no ship, flag or casualty, and Reuters could not verify the claims."
+    },
+    {
+      "label": "UKMTO",
+      "text": "This run found no new UKMTO warning in this window. Just before it, and not covered in yesterday's summary, UKMTO warning 281-26 reported that an unknown projectile hit a vehicle carrier 5 nautical miles east of Fujairah at 07:00 UTC Dec 30 and started a fire onboard. UKMTO did not name the ship, give crew status or say who fired (DefconLevel)."
+    },
+    {
+      "label": "Incident counts",
+      "text": "This run found no IMO count newer than 187 confirmed incidents and 32 seafarer deaths as of Dec 28. It could not open the IMO's pages."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Saudi Arabia",
+      "text": "The coalition reported no damage or casualties from the Riyadh interception. The AFP journalist saw no smoke or damage at Majdoul Tower, which stayed lit (Business Recorder)."
+    },
+    {
+      "label": "Ships",
+      "text": "Iran reported no casualties on the tankers it says hit mines. This run found no other new casualty or damage reports in this window."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi, speaking Thursday at a cemetery in Minab for victims of a February US strike on a school, said Iran is ready for war and has capabilities that will surprise its enemies (The Express Tribune, citing IRIB). President Masoud Pezeshkian wrote on X that his people's security is non-negotiable and that disruption serves no one (Gulf News)."
+    },
+    {
+      "label": "US",
+      "text": "Senior US officials met at Mar-a-Lago on Wednesday to discuss next steps, and President Trump is weighing a return to large-scale strikes on Iran without a final decision, according to Reuters, Axios and The New York Times (Benzinga; Anewz). Iran has rejected a reported US proposal for direct talks and demands an end to US sanctions and the naval blockade first (Benzinga)."
+    },
+    {
+      "label": "Markets",
+      "text": "Oil rose about 5% on Thursday (The Express Tribune). The latest EIA figure in the chart data is a Brent close of $93.05 on Dec 22 (US EIA)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 15 days old. This run could not open jinsa.org or JINSA's update PDFs, and searches for December JINSA updates found no newer total.",
+    "Ship incidents: unchanged at 187 confirmed incidents and 32 seafarer deaths (Dec 28). This run could not open the IMO's press briefings page, and searches found no newer IMO count.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "Kayhan Life (Reuters)",
+      "title": "Seven Tankers Catch Fire After Hitting Naval Mines in Hormuz Amid Iran War",
+      "url": "https://kayhanlife.com/news/iran/seven-tankers-catch-fire-after-hitting-naval-mines-in-hormuz-amid-iran-war/"
+    },
+    {
+      "outlet": "Anewz (Reuters)",
+      "title": "Iran's army says 7 tankers caught fire after striking mines in Hormuz",
+      "url": "https://anewz.tv/middle-east-conflict/news/28672/irans-army-says-7-tankers-caught-fire-after-striking-mines/news"
+    },
+    {
+      "outlet": "The Express Tribune",
+      "title": "Iran 'ready for war,' has capabilities that will surprise adversaries, Araghchi warns",
+      "url": "https://tribune.com.pk/story/2648261/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz"
+    },
+    {
+      "outlet": "Benzinga",
+      "title": "Iran Reports 7 Oil Tankers Hit Naval Mines in Strait of Hormuz as Trump Weighs Renewed Military Strikes Against Tehran",
+      "url": "https://www.benzinga.com/news/politics/26/12/64523841/iran-mines-strait-hormuz-trump"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+    },
+    {
+      "outlet": "The Defense Post",
+      "title": "Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh",
+      "url": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/"
+    },
+    {
+      "outlet": "Business Recorder (AFP)",
+      "title": "Saudis say intercepted missile after blast heard, Houthi threat",
+      "url": "https://www.brecorder.com/news/40456185/saudis-say-intercepted-missile-after-blast-heard-houthi-threat"
+    },
+    {
+      "outlet": "DefconLevel",
+      "title": "UKMTO: Vehicle Carrier Reported Hit by Projectile Off Fujairah",
+      "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah"
+    },
+    {
+      "outlet": "Hamer Intel",
+      "title": "Iran Reportedly Fires About 30 Missiles and Drones at Ships in Strait of Hormuz",
+      "url": "https://hamerintel.com/data/articles/28162"
+    }
+  ]
+}
