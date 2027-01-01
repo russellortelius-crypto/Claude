@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-01",
+  "title": "Persian Gulf hostilities - 24-hour summary - January 1, 2027",
+  "window": "6:00 AM PT Dec 31, 2026 to 6:00 AM PT Jan 1, 2027",
+  "generated_at": "2027-01-01T06:40:00-08:00",
+  "top_line": "Iran's army and IRGC navies said Friday that four more tankers caught fire after hitting naval mines in and around the Strait of Hormuz, one of them north of Oman's Al Ghanam Island, and Iran now claims 13 tankers hit mines east of the strait over two nights; it has named no ship and reported no casualties (OMMCOM News, citing IANS and Xinhua; Anadolu Agency). Separately, UKMTO warning 283-26 reported that an unknown projectile struck a tanker 9 nautical miles north of Sohar, Oman, late Dec 31, with no casualties reported (Gulf News; Rudaw). India's shipping minister said three crew, two of them Indian, are missing after a projectile hit the Liberia-flagged supertanker MT Al Faya on Dec 31 as it headed for Fujairah (The National; Arab News).\n\nNo non-Iranian source has confirmed any of Iran's mine claims: Reuters said it could not verify them, the JMIC's Dec 31 advisory called them unconfirmed (Rudaw), and this run found no comment from CENTCOM, a shipowner or a flag state. CENTCOM rejected a similar IRGC claim about five tankers earlier this month, saying US forces had cleared the main transit routes of mines (Nacionale, citing Reuters). President Trump said late Thursday that renewed US strikes are not imminent but that Iran is misbehaving (ABC News).",
+  "launches_and_strikes": [
+    {
+      "label": "Saudi Arabia and Yemen",
+      "text": "Coalition spokesman Maj. Gen. Turki al-Maliki said early Friday, Jan 1, that Saudi air defenses intercepted a Houthi cruise missile launched toward the Riyadh region and destroyed a drone heading for Riyadh and a second drone aimed at western Saudi Arabia. Coalition naval forces also destroyed an explosives-laden Houthi boat in the southern Red Sea. The coalition gave no casualty or damage details (Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Reports overnight described explosions near Bandar Abbas and off Qeshm Island. Fars said the blasts were at sea off Qeshm, the IRGC navy had warned of controlled explosions in western Bandar Abbas, and Hormozgan province authorities denied that anything hit Bandar Abbas airport. CENTCOM officials told The Jerusalem Post that US forces carried out no strikes in Iran that night; this run could not check that report directly (Gulf News; Horseed Media; Rudaw)."
+    },
+    {
+      "label": "US and Iran",
+      "text": "This run found no confirmed Iranian missile or drone launches at Gulf states or US forces, and no confirmed US strike on Iran, in this window."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16. JINSA's Dec 22-23 update gives no launch total, this run could not open its Dec 18 and Dec 21 updates, and JINSA says its next update comes on Jan 4 (JINSA)."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Mine claims",
+      "text": "In a statement on Sepah News carried by Xinhua, the IRGC navy said two supertankers that it accused of oil smuggling exploded and caught fire after hitting mines, one east of the strait and one north of Al Ghanam Island. Iran's army navy said Friday that two more tankers caught fire east of the strait, and on Thursday it said two tankers hit mines there after midday, on top of the seven it claimed overnight. Iran says its armed forces now manage the strait and that Trump's promises offer shipowners no guarantee of safe passage (OMMCOM News; Anadolu Agency)."
+    },
+    {
+      "label": "UKMTO",
+      "text": "UKMTO warning 283-26 reported that an unknown projectile struck or detonated near a tanker about 9 nautical miles north of Sohar, Oman, late Dec 31, causing an explosion on its port side. UKMTO reported no casualties, did not name the ship and did not say who fired (Gulf News; Rudaw)."
+    },
+    {
+      "label": "MT Al Faya",
+      "text": "India's Shipping Minister Sarbananda Sonowal said a projectile struck the Liberia-flagged VLCC MT Al Faya on Dec 31 as it sailed toward Fujairah to transit the strait. The ship carried 13 Indian seafarers, and firefighting and search and rescue continue (The National; Arab News). No source has said who fired, or whether the Al Faya is the tanker in the UKMTO warning."
+    },
+    {
+      "label": "Red Sea mines",
+      "text": "The coalition said it found and removed 26 drifting naval mines in the southern Red Sea and blamed the Houthis for laying them. Yemen's government found four mines washed ashore near the port of Midi, Reuters reported, and it is unclear whether they are among the 26 (Gulf News)."
+    },
+    {
+      "label": "Incident counts",
+      "text": "This run found no IMO count newer than 187 confirmed incidents and 32 seafarer deaths as of Dec 28, and it could not open the IMO's pages. Arab News, citing IMO data, said December was the deadliest month this year for seafarers in the region, with at least seven killed."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Ships",
+      "text": "Three Al Faya crew members, two of them Indian, remain missing, and India's foreign ministry said the other Indian seafarers aboard are safe (The National). UKMTO reported no casualties on the tanker hit off Sohar, and Iran reported none on the tankers it says hit mines."
+    },
+    {
+      "label": "Iran",
+      "text": "No source has confirmed damage or casualties from the explosions near Bandar Abbas and Qeshm (Horseed Media)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "US",
+      "text": "Arriving at Mar-a-Lago for a New Year's Eve party, Trump told reporters there was nothing imminent but that Iran was misbehaving, declined to discuss strikes, and said of possible Israeli strikes that reporters would be hearing about it (ABC News). CENTCOM commander Adm. Brad Cooper said the US seized nearly $475 million in Iran-linked cryptocurrency in 2026 (Gulf News)."
+    },
+    {
+      "label": "Iran",
+      "text": "Foreign Minister Abbas Araghchi wrote on Thursday that Iran's armed forces are locked and loaded and that any aggression will get a prompt and decisive response, turning Trump's own phrase back on Washington; Trump replied that Iran had copied his term (ABC News; Rudaw). Araghchi also called UAE Foreign Minister Sheikh Abdullah bin Zayed to exchange New Year greetings and discuss the region (Gulf News)."
+    },
+    {
+      "label": "Regional talks",
+      "text": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran this week for talks on regional security (Al Jazeera). Axios reported that the ministers will visit on Sunday (Rudaw)."
+    },
+    {
+      "label": "Markets",
+      "text": "The latest EIA figure in the chart data is a Brent close of $88.09 on Dec 29 (US EIA)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 16 days old. JINSA's Dec 22-23 update on jinsa.org gives no launch total, this run could not open the Dec 18 and Dec 21 update PDFs, and searches for December updates found no newer total. JINSA's next update is due Jan 4.",
+    "Ship incidents: unchanged at 187 confirmed incidents and 32 seafarer deaths (Dec 28). This run could not open the IMO's pages, and searches found no newer IMO count.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "OMMCOM News (IANS, Xinhua)",
+      "title": "Iran's Army, IRGC Say Four 'Violating' Oil Tankers Caught Fire In Hormuz Strait",
+      "url": "https://ommcomnews.com/world-news/irans-army-irgc-say-four-violating-oil-tankers-caught-fire-in-hormuz-strait/"
+    },
+    {
+      "outlet": "Anadolu Agency",
+      "title": "Iranian navy says 2 more tankers hit sea mines in eastern Strait of Hormuz",
+      "url": "https://www.aa.com.tr/en/middle-east/iranian-navy-says-2-more-tankers-hit-sea-mines-in-eastern-strait-of-hormuz/4177156"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump says Iran 'misbehaving' as Tehran turns 'locked and loaded' threat on US; tanker explosion off Oman",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "US-Iran war: 7 things UAE residents need to know today (Jan 1, 2027)",
+      "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Houthi cruise missile, 2 drones and bomb boat intercepted: Saudi-led coalition",
+      "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
+    },
+    {
+      "outlet": "Rudaw",
+      "title": "Trump says 'nothing imminent' on Iran as tanker comes under attack off Oman",
+      "url": "https://www.rudaw.net/english/categories/world/1080863/trump-says-nothing-imminent-on-iran-as-tanker-comes-under-attack-off-oman"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Iran live updates: Trump says 'nothing imminent' on Iran",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+      "outlet": "The National",
+      "title": "Indian consulate in Dubai focuses on safety of sailors after tanker attack in Strait of Hormuz",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/"
+    },
+    {
+      "outlet": "Arab News",
+      "title": "Two more Indian crew members missing after tanker struck near Strait of Hormuz",
+      "url": "https://www.arabnews.pk/world/two-more-indian-crew-members-missing-after-tanker-struck-near-strait-of-hormuz-3011667"
+    },
+    {
+      "outlet": "Horseed Media",
+      "title": "US and Iran deny strikes after blasts reported in southern Iran",
+      "url": "https://horseedmedia.net/en/us-iran-deny-strikes-bandar-abbas/429900/"
+    },
+    {
+      "outlet": "Nacionale",
+      "title": "Did seven tankers hit mines in the Strait of Hormuz? Iran says so, but no one has confirmed it",
+      "url": "https://www.nacionale.com/en/articles/did-seven-tankers-hit-mines-strait-of-hormuz-iran-claim-13-ships-unverified"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+      "outlet": "JINSA",
+      "title": "Iran War Update: December 22-23, 2026",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+  ]
+}
