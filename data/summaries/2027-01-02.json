@@ -1,0 +1,161 @@
+{
+  "date": "2027-01-02",
+  "title": "Persian Gulf hostilities - 24-hour summary - January 2, 2027",
+  "window": "6:00 AM PT Jan 1 to 6:00 AM PT Jan 2, 2027",
+  "generated_at": "2027-01-02T06:30:00-08:00",
+  "top_line": "The US and Israel resumed major combat operations against Iran overnight: the IDF said it began a joint operation with the US military, which it calls Operation True Alliance, at 1:18 AM Israel time on Jan 2, and that more than 200 Israeli aircraft hit hundreds of targets, including missile sites, air defenses and the Natanz enrichment site (IDF; ABC News). CENTCOM said it had begun major combat operations against the IRGC, and the US military said it dropped a GBU-43 Massive Ordnance Air Blast bomb on an island the IRGC uses, which ABC News and Fox News identified as Farsi Island. Iran fired missiles and drones at Israel, Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Jordan; Saudi Civil Defense said debris from two intercepted missiles killed 12 people and injured 13 in Riyadh, and the Saudi Defense Ministry said two Iranian drones hit the US Embassy in Riyadh (Xinhua; Gulf News).\n\nIran's Health Ministry says the strikes killed at least 97 people and wounded 389 across Iran (Al Jazeera); no non-Iranian source has confirmed or contradicted that toll. The IRGC said on Iranian state TV that it would bar tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5:00 PM Tehran time on Jan 2 and could attack ports that do not comply (Citi Newsroom, citing Reuters); this run found no CENTCOM or Gulf government comment on the ban itself, but QatarEnergy suspended port operations, Oman's Sohar port told ships to move to international waters, and Bloomberg reported that the US military suspended security support for ships transiting Hormuz (ABC News; LB.ua, citing Bloomberg).",
+  "launches_and_strikes": [
+    {
+      "label": "US and Israeli strikes",
+      "text": "The IDF said it struck military commanders, missile launch sites and air defenses in central and western Iran, later announced an extensive strike on Natanz, and said it had hit hundreds of targets (IDF; ABC News). CENTCOM said it had begun major combat operations against the IRGC, and the US military said it used a GBU-43 on an IRGC-held island in the Gulf (Fox News; Gulf News). Trump posted a map showing 159 strike locations; ABC News said the map came from a Telegram channel and it could not verify it."
+    },
+    {
+      "label": "Leadership targets",
+      "text": "An Israeli military spokesperson said Israel targeted Supreme Leader Mojtaba Khamenei and is following the results, and Trump put the chance that the strikes killed both Khamenei and the IRGC commander at 50-50, maybe 70-30 (ABC News, citing Reuters). No source has confirmed Khamenei's fate. Iranian media said the strikes killed former nuclear negotiators Ali Bagheri Kani and Saeed Jalili; no non-Iranian source has confirmed this (Gulf News)."
+    },
+    {
+      "label": "Nuclear sites",
+      "text": "The IAEA, citing Iran's nuclear regulator, said aerial and missile attacks hit Fordow and that off-site radiation did not rise (ABC News; Fox News)."
+    },
+    {
+      "label": "Iranian launches",
+      "text": "The IRGC said it fired a first wave of missiles and drones at Israeli and US targets, and Press TV and Tasnim claimed heavy strikes on US bases across the region; The Defense Post said it could not verify the claims and the US military had not confirmed any hits. The IDF logged 13 alerts for missiles launched from Iran toward Israel between 1:20 AM and 7:28 AM, and ABC News's reporter in Jerusalem counted at least 20 interceptions in the fifth salvo. No source has given an overall launch count."
+    },
+    {
+      "label": "Interceptions",
+      "text": "Saudi Arabia's Defense Ministry said it destroyed five ballistic missiles fired from Iran toward Al Kharj, and Jordan's military said it destroyed seven ballistic missiles fired toward its territory (Gulf News). Kuwait, Qatar, Bahrain and the UAE reported intercepting Iranian missiles or drones but gave no counts (Gulf News; The Defense Post)."
+    },
+    {
+      "label": "Iraq",
+      "text": "Iraq's commander-in-chief's office said five drone attacks hit the US Embassy in Baghdad (Fox News). The Popular Mobilization Forces said strikes, including one on their Baghdad headquarters, killed at least 10 people and wounded 10, without saying who carried them out (ABC News)."
+    },
+    {
+      "label": "JINSA count",
+      "text": "The chart still shows at least 775 Iranian missile and drone launches since July 7, as of Dec 16; this run found no newer JINSA total."
+    }
+  ],
+  "maritime_and_shipping": [
+    {
+      "label": "Tanker ban",
+      "text": "The IRGC announced on state TV that it would bar tankers from docking at oil facilities in the Gulf and the Gulf of Oman from 5:00 PM Tehran time on Jan 2 and warned that ports that do not comply could come under attack (Citi Newsroom, citing Reuters). A senior Iranian official told Reuters that Iran would target ports, oil terminals and undersea internet cables if US strikes continue (ABC News)."
+    },
+    {
+      "label": "Ports",
+      "text": "QatarEnergy suspended port operations until further notice and told carriers to leave Ras Laffan and Mesaieed, and Sohar port urged ships at its oil terminals to move to international waters (ABC News, citing Reuters). Bloomberg, citing people familiar with the situation, reported that tanker transits out of the Gulf have stopped, that Sohar and Fujairah suspended loading, and that the US military told shipowners it advises against the route and cannot guarantee their safety (LB.ua, citing Bloomberg)."
+    },
+    {
+      "label": "UKMTO",
+      "text": "UKMTO warned on Jan 2 of significant military activity in the Strait of Hormuz and of possible electronic interference with navigation, communications and ship tracking (Gulf News). This run found no UKMTO report of a ship hit in this window."
+    },
+    {
+      "label": "Incident counts",
+      "text": "This run found no IMO count newer than 187 confirmed incidents and 32 seafarer deaths as of Dec 28, and it could not open the IMO's pages."
+    }
+  ],
+  "casualties_and_damage": [
+    {
+      "label": "Iran",
+      "text": "Iran's Health Ministry says the strikes killed at least 97 people and wounded 389 (Al Jazeera). State broadcaster IRIB reported 13 killed and 20 wounded in Fars province, and Iranian media said strikes on Bandar Abbas killed four people, including a baby (ABC News; Gulf News). Iranian media also said strikes destroyed bridges on a northwest highway, and NetBlocks reported a near-total internet blackout (Gulf News). No non-Iranian source has confirmed the Iranian figures."
+    },
+    {
+      "label": "Saudi Arabia",
+      "text": "Saudi Civil Defense said debris from two intercepted Iranian ballistic missiles killed 12 people and injured 13 in Riyadh and damaged furniture workshops in the south of the city. The Defense Ministry said two drones from Iran hit the US Embassy in Riyadh, causing a limited fire and minor damage, with no casualties (Xinhua; Gulf News)."
+    },
+    {
+      "label": "UAE",
+      "text": "The Dubai Media Office said interception debris killed one Indian national and injured 12 in Nad Al Sheba; its first statement had reported one dead and two injured (ABC News; The Defense Post)."
+    },
+    {
+      "label": "Kuwait and Qatar",
+      "text": "Kuwait's Defense Ministry said falling debris killed three Egyptian nationals and injured three (ABC News). Qatar's Interior Ministry said a drone caused material damage at the US Embassy in Doha, with no injuries (Fox News)."
+    },
+    {
+      "label": "Israel",
+      "text": "Magen David Adom said it treated 108 people for mild injuries overnight and took 67 to hospital (Fox News)."
+    }
+  ],
+  "diplomacy_and_statements": [
+    {
+      "label": "US",
+      "text": "Trump said the US and Israel have resumed strikes on Iran and scheduled a news conference at Mar-a-Lago for 9:00 AM ET on Jan 2 (Al Jazeera; Fox News). The White House released declassified intelligence on what it called IRGC assassination plots, including against Trump (Fox News). Rep. Jim Himes said he had seen no evidence of an imminent threat, and Democratic leaders Hakeem Jeffries and Chuck Schumer said they will pass binding legislation to end the war early next week (ABC News)."
+    },
+    {
+      "label": "Iran",
+      "text": "President Masoud Pezeshkian said any aggression against Iran will meet a crushing response, Foreign Minister Abbas Araghchi said Iran will defend itself, and Iran called for an emergency UN Security Council meeting (ABC News; Gulf News)."
+    },
+    {
+      "label": "Gulf states",
+      "text": "Saudi Arabia condemned the Iranian attacks on itself, the UAE, Bahrain, Qatar, Kuwait and Jordan, reserved the right to respond and called for an immediate halt. Qatar voiced deep concern and offered to keep mediating, and Jordan and the UAE condemned the attacks (Gulf News; ABC News)."
+    },
+    {
+      "label": "Others",
+      "text": "EU leaders Antonio Costa and Ursula von der Leyen urged maximum restraint, French President Emmanuel Macron urged Iran not to widen the war, and UK Prime Minister Andy Burnham's office said he urged restraint (ABC News; Fox News)."
+    },
+    {
+      "label": "Travel and markets",
+      "text": "The UAE partly closed its airspace for a time, Israel closed Ben Gurion airport for the day, and Iraq closed its airspace for 24 hours (Gulf News; ABC News). Bloomberg said Brent futures traded at $97.10 on Hyperliquid, about 7.5% above the last weekly close, in thin volume; the latest EIA figure in the chart data is a Brent close of $88.09 on Dec 29 (LB.ua, citing Bloomberg; US EIA)."
+    }
+  ],
+  "chart_updates": [
+    "Launches: unchanged at 775 (Dec 16), now 17 days old. This run could not open jinsa.org, and searches for December and January updates found no newer total.",
+    "Ship incidents: unchanged at 187 confirmed incidents and 32 seafarer deaths (Dec 28). This run could not open the IMO's pages, and searches found no newer IMO count.",
+    "Casualties: no new JINSA casualty table found; unchanged."
+  ],
+  "sources": [
+    {
+      "outlet": "IDF",
+      "title": "Live Updates Iran-Israel War 2027: January 2",
+      "url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/"
+    },
+    {
+      "outlet": "ABC News (Australia)",
+      "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+      "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+      "outlet": "Fox News",
+      "title": "US military resumes 'major combat operations' against Iran",
+      "url": "https://www.foxnews.com/live-news/us-launches-new-strikes-against-iran-escalating-pressure-on-tehran"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: Trump's US, Israel launch attacks on Iran; IRGC hits back",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+    },
+    {
+      "outlet": "Xinhua",
+      "title": "12 killed, 13 injured by debris from intercepted Iranian missiles in Riyadh: Saudi civil defense",
+      "url": "https://english.news.cn/20270102/1290eb16029643f689ce4e2ba745a2c8/c.html"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Saudi Arabia: 12 killed, 13 injured by falling missile debris in Riyadh",
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-12-killed-13-injured-by-falling-missile-debris-in-riyadh-1.500803526"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Qatar reports attack as Iran retaliates across region",
+      "url": "https://gulfnews.com/world/gulf/iran-fires-missiles-at-saudi-arabia-kuwait-and-israel-as-qatar-reports-attack-1.500802968"
+    },
+    {
+      "outlet": "Gulf News",
+      "title": "Middle East war: 7 UAE updates today, January 2, 2027",
+      "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+      "outlet": "The Defense Post",
+      "title": "Gulf States, Jordan Report Incoming Missiles as Iran Retaliates",
+      "url": "https://thedefensepost.com/2027/01/02/gulf-states-jordan-report-incoming-missiles-as-iran-retaliates/"
+    },
+    {
+      "outlet": "Citi Newsroom (Reuters)",
+      "title": "Iran bars oil tankers from docking at Gulf terminals",
+      "url": "https://www.citinewsroom.com/2027/01/iran-bars-oil-tankers-from-docking-at-gulf-terminals/"
+    },
+    {
+      "outlet": "LB.ua (Bloomberg)",
+      "title": "Bloomberg: Shipping Through Strait of Hormuz Halts After Fresh US Strikes on Iran",
+      "url": "https://en.lb.ua/news/2027/01/02/57304_bloomberg_shipping_through.html"
+    }
+  ]
+}
